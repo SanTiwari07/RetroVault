@@ -1,0 +1,195 @@
+"""User entry points. The host selects content and mirrors the phone."""
+import argparse
+import datetime
+import msvcrt
+import os
+import subprocess
+import sys
+import time
+import zipfile
+from pathlib import Path
+
+from vault import (BIN, CACHE, LOCAL, PKG, REMOTE, ROOT, Device, bridge, digest,
+                   import_game, library, prepare, read, safe_member, settings,
+                   starter, sync, write)
+
+DATA = ("Saves","SaveStates","Favorites","Configurations","Playlists","BIOS","Artwork","Screenshots","Licenses")
+
+
+def stamp():
+    return datetime.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+
+
+def backup(base, games=False, phone=True):
+    stage = base / "Backups" / ("phone-" + stamp())
+    if phone:
+        device = Device()
+        if device.shell("cat", REMOTE+"/.retrovault-v1",check=False) or device.shell(f"[ -f {REMOTE}/.retrovault-v1 ] && echo yes",check=False) != "yes":
+            raise ValueError("Run Setup on the selected phone first.")
+        stage.mkdir()
+        for folder in ("Saves","SaveStates","Favorites","Configurations","Playlists"):
+            device.call("pull",REMOTE+"/"+folder,stage)
+    path = base/"Backups"/("RetroVault-"+stamp()+".zip")
+    folders = list(DATA) + (["Games"] if games else [])
+    with zipfile.ZipFile(path.with_suffix(".partial"),"x",zipfile.ZIP_DEFLATED) as archive:
+        for folder in folders:
+            for item in (base/folder).rglob("*"):
+                if item.is_file() and not item.is_symlink():
+                    archive.write(item,"host/"+item.relative_to(base).as_posix())
+        if (base/"game-library.json").exists():
+            archive.write(base/"game-library.json","host/game-library.json")
+        for item in stage.rglob("*"):
+            if item.is_file():
+                archive.write(item,"phone/"+item.relative_to(stage).as_posix())
+    path.with_suffix(".partial").rename(path)
+    print(path)
+    return path
+
+
+def restore(base, path):
+    destination = base/"Backups"/("restored-"+stamp())
+    with zipfile.ZipFile(path) as archive:
+        entries=archive.infolist()
+        if len(entries)>25000 or sum(i.file_size for i in entries)>8*1024**3:
+            raise ValueError("Backup exceeds restore limits.")
+        seen=set()
+        for entry in entries:
+            parts=entry.filename.split("/")
+            if (not safe_member(entry) or len(parts)<2 or parts[0] not in ("host","phone")
+                    or parts[1] not in (*DATA,"Games","game-library.json") or "\\" in entry.filename
+                    or any(not p or p in (".","..") or p.endswith((" ",".")) or Path(p).is_reserved() for p in parts)
+                    or entry.filename.casefold() in seen):
+                raise ValueError("Unexpected backup path.")
+            seen.add(entry.filename.casefold())
+        if archive.testzip():
+            raise ValueError("Archive integrity check failed.")
+        archive.extractall(destination)
+    # Merge missing host files only. Keep divergent versions in the recovery folder.
+    import shutil
+    for source in (destination/"host").rglob("*"):
+        if source.is_file():
+            target=base/source.relative_to(destination/"host")
+            if not target.resolve().is_relative_to(base):
+                raise ValueError("Destination leaves library.")
+            if not target.exists():
+                target.parent.mkdir(parents=True,exist_ok=True)
+                with target.open("xb") as out, source.open("rb") as src:
+                    shutil.copyfileobj(src,out)
+    print("Recovered files and conflicting versions:",destination)
+    return destination
+
+
+def mirror(device):
+    opts=settings()
+    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--fullscreen","--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--no-clipboard-autosync","--max-size=1280","--video-bit-rate=8M","--max-fps=60"]
+    audio=opts.get("audio","phone")
+    cmd.append("--no-audio" if audio=="phone" else "--audio-source="+audio)
+    if "x" in opts:
+        cmd.extend(["--window-x="+str(int(opts["x"])),"--window-y="+str(int(opts["y"]))])
+    if opts.get("screen_off"):
+        cmd.append("--turn-screen-off")
+    env=dict(os.environ,ADB=str(BIN/"adb.exe"),SDL_VIDEO_MINIMIZE_ON_FOCUS_LOSS="0")
+    # scrcpy output can contain the device serial. Keep the console private.
+    with (LOCAL/"mirror-session.tmp").open("w",encoding="utf8") as out:
+        rc=subprocess.run(cmd,env=env,stdout=out,stderr=out).returncode
+    tmp=LOCAL/"mirror-session.tmp"
+    summary=[line.replace(device.serial,"[device]") for line in tmp.read_text(encoding="utf8",errors="replace").splitlines() if any(token in line for token in ("ERROR","WARN","Texture:","Renderer:"))]
+    tmp.unlink(missing_ok=True)
+    write(LOCAL/"mirror-report.json",{"exit":rc,"messages":summary})
+    if rc:
+        raise ValueError("Mirror ended. Check the USB cable and local/mirror-report.json.")
+
+
+def doctor(base):
+    failed=[]
+    index=read(base/"game-library.json",{})
+    for key,game in index.items():
+        path=base/"Games/NES"/(key+".nes")
+        if not path.resolve().is_relative_to(base/"Games/NES") or not path.is_file() or digest(path)!=key:
+            failed.append(game["name"])
+    print(f"{len(index)} indexed cartridges; {len(failed)} missing or changed.")
+    if failed:
+        raise ValueError("Repair from your original copy: "+", ".join(failed))
+    p=Device().profile()
+    print(p["model"],"Android",p["android"],"Thermal status",p["thermal"])
+    print("Emulator: JSNES 3.1.0 in Android Chrome")
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("action")
+    parser.add_argument("paths",nargs="*")
+    parser.add_argument("--games",action="store_true")
+    args=parser.parse_args()
+    base=library()
+    LOCAL.mkdir(exist_ok=True)
+    if args.action=="setup":
+        bridge()
+        device=Device()
+        profile=device.profile()
+        if not device.shell("pm","path","com.android.chrome",check=False):
+            raise ValueError("Android Chrome is required for this edition.")
+        starter(base)
+        prepare(base,device)
+        sync(base,device)
+        from phone_web import engine
+        engine()
+        write(LOCAL/"installation.json",{"engine":"JSNES 3.1.0","bridge":"scrcpy 5.0.1","phone_folder":REMOTE,"library":str(base)})
+        if any(int(v.split(":")[-1])>=3 for v in profile["thermal"]):
+            raise ValueError("Android reports high thermal load. Let the phone cool before the setup test.")
+        from phone_web import session
+        with session(base,device,smoke=True) as done:
+            if not done.wait(60):
+                raise ValueError("Setup test timed out. Unlock the phone, open Chrome and retry Setup.")
+            time.sleep(2)
+        print("USB gaming library ready. The phone rendered 120 NES frames.")
+    elif args.action=="profile":
+        print(Device().profile())
+    elif args.action=="starter":
+        starter(base)
+    elif args.action=="sync":
+        device=Device()
+        prepare(base,device)
+        sync(base,device)
+    elif args.action=="play":
+        device=Device()
+        from phone_web import session
+        prepare(base,device)
+        sync(base,device)
+        with session(base,device):
+            mirror(device)
+    elif args.action=="import":
+        for path in (list(map(Path,args.paths)) or sorted((base/"Imports").iterdir())):
+            print("Indexed:",import_game(base,path)["name"])
+        device=Device()
+        prepare(base,device)
+        sync(base,device)
+    elif args.action=="doctor":
+        doctor(base)
+    elif args.action=="backup":
+        backup(base,args.games)
+    elif args.action=="restore":
+        archives=sorted((base/"Backups").glob("RetroVault-*.zip"))
+        if not args.paths and not archives:
+            raise ValueError("Choose a RetroVault backup ZIP.")
+        restore(base,Path(args.paths[0]) if args.paths else archives[-1])
+    elif args.action=="update":
+        bridge()
+        starter(base)
+        print("Verified pinned bridge and starter games.")
+    elif args.action=="library":
+        print(base)
+    else:
+        raise ValueError("Unknown command.")
+
+
+if __name__=="__main__":
+    try:
+        LOCAL.mkdir(exist_ok=True)
+        with (LOCAL/"command.lock").open("a+b") as lock:
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
+            main()
+    except (OSError, ValueError, KeyError, zipfile.BadZipFile) as exc:
+        print("RetroVault:",exc,file=sys.stderr)
+        sys.exit(1)

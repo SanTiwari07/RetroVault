@@ -1,0 +1,15 @@
+/local/
+/runtime/
+/downloads/
+/dist/
+/RetroVault-Library/
+__pycache__/
+*.pyc
+*.nes
+*.apk
+*.sav
+*.srm
+*.state*
+*.zip
+*.so
+*.lnk

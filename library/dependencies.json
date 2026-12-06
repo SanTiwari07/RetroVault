@@ -1,0 +1,19 @@
+{
+  "bridge": {
+    "version": "5.0.1",
+    "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-win64-v5.0.1.zip",
+    "sha256": "b12a2c4ee8be317422451fc7dcf8ee20a71b5ea7ef9ad73ddd825a25316227a5",
+    "file": "scrcpy.zip"
+  },
+  "engine": {
+    "version": "3.1.0",
+    "url": "https://registry.npmjs.org/jsnes/-/jsnes-3.1.0.tgz",
+    "sha256": "5a7a528ae72130e8034699e6972a55754a869fd64a5b0784ffc0eec13513046b",
+    "file": "jsnes.tgz"
+  },
+  "python": {
+    "version": "3.12.10",
+    "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+    "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3"
+  }
+}

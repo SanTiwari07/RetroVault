@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Super Tilt Bro.",
+    "id": "tilt",
+    "platform": "NES",
+    "genre": "Fighting",
+    "developer": "Sylvain Gadrat",
+    "license": "WTFPL-2.0",
+    "source": "https://github.com/sgadrat/super-tilt-bro",
+    "url": "https://raw.githubusercontent.com/libretro/libretro-content/8bd0ddf57bc487edd3e45ddb53dea849a9e8e4a8/Nintendo%20-%20Nintendo%20Entertainment%20System/Super%20Tilt%20Bro%20(USA).nes",
+    "sha256": "cd5aa1cd306c07fdf22ace164070dc7a7afe72c561e34945c2a0f5eefb6d1c20",
+    "size": 40976,
+    "core": "JSNES 3.1.0",
+    "verification": "source license reviewed; binary hash pinned"
+  },
+  {
+    "name": "Nova the Squirrel",
+    "id": "nova",
+    "platform": "NES",
+    "genre": "Platformer",
+    "developer": "NovaSquirrel",
+    "license": "GPL-3.0-or-later (code), CC BY-NC-SA 4.0 (assets)",
+    "source": "https://github.com/NovaSquirrel/NovaTheSquirrel",
+    "url": "https://raw.githubusercontent.com/libretro/libretro-content/8bd0ddf57bc487edd3e45ddb53dea849a9e8e4a8/Nintendo%20-%20Nintendo%20Entertainment%20System/Nova%20the%20Squirrel.nes",
+    "sha256": "b7cf50596f2f7ec1a1b7f77e033c9a52f743bb15e9ef15ae0cb0cf6ce9609a98",
+    "size": 262160,
+    "core": "JSNES 3.1.0",
+    "verification": "source license reviewed; binary hash pinned"
+  }
+]

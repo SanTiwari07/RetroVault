@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1b201e">
+<title>RetroVault</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="icon.png" alt=""><b>RetroVault</b></a><nav aria-label="Collection"><button data-view="all" aria-pressed="true">Shelf</button><button data-view="favorites">Favorites</button><button data-view="recent">History</button></nav><button id="options" class="utility">Controls</button></header>
+<main id="library">
+<section class="feature" aria-labelledby="featureName" hidden id="feature"><div class="jacket" id="jacket"><div class="jacket-lines"></div><div class="jacket-caption"><span>RETROVAULT</span><span>NES</span></div></div>
+<div class="feature-copy"><div class="meta" id="featureMeta"></div><h1 id="featureName"></h1><p id="description"></p><div class="actions"><button id="primary"></button><button id="details">Cartridge info</button></div></div></section>
+<section class="collection"><div class="section-title"><div><h2 id="title">Your shelf</h2><span id="count"></span></div><div class="browse"><button id="classic" aria-pressed="false">Classic list</button><button id="random">Surprise me</button></div></div>
+<div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" aria-label="Find a cartridge" placeholder="Find a cartridge"></label><select id="genre" aria-label="Genre"><option>All genres</option></select></div>
+<div id="games"></div><p id="empty" hidden></p></section></main>
+<dialog id="mapping"><h2>Player controls</h2><dl><dt>Move</dt><dd>Arrow keys</dd><dt>A / B</dt><dd>Z / X</dd><dt>Start / Select</dt><dd>Enter / Shift</dd><dt>Save / Resume</dt><dd>F5 / F8</dd><dt>Return to shelf</dt><dd>Esc</dd></dl><label>Movement preset <select id="layout"><option value="arrows">Arrow keys</option><option value="wasd">WASD</option></select></label><p id="controllers"></p><button id="closeOptions">Done</button></dialog>
+<dialog id="info"><div class="meta">Cartridge info</div><h2 id="infoTitle"></h2><dl id="infoFields"></dl><button id="closeInfo">Back to shelf</button></dialog>
+<main id="player" hidden><div id="screen"></div><div class="controls"><button id="back">Shelf</button><button id="save">Save state</button><button id="load">Resume</button><button id="touch">Touch controls</button></div><div id="pad" hidden></div></main>
+<p id="notice" role="status"></p><script src="jsnes.js"></script><script src="app.js"></script></body></html>

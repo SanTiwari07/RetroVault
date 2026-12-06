@@ -1,0 +1,33 @@
+name: Verify RetroVault
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Validate source and run unit tests
+        run: |
+          python -m compileall -q scripts tests packaging
+          node --check frontend/app.js
+          node --check frontend/offline.js
+          python -m unittest discover -s tests -v
+      - name: Parse Windows launch scripts
+        shell: pwsh
+        run: |
+          $errors = $null
+          [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path scripts/windows.ps1), [ref]$null, [ref]$errors)
+          if ($errors.Count) { throw ($errors | Out-String) }
+      - name: Verify upstream file hashes
+        run: |
+          python -c "import sys;sys.path.insert(0,'scripts');import vault as v;[v.download(item,item.get('file',key+'.zip')) for key,item in v.dependencies().items()];[v.download(game,game['id']+'.nes') for game in v.read(v.ROOT/'library/catalog.json')]"
+      - name: Package and validate extracted source
+        run: |
+          python packaging/build.py
+          Expand-Archive dist/RetroVault-v0.1.0-Windows.zip "$env:RUNNER_TEMP/RetroVault QA"
+          Set-Location "$env:RUNNER_TEMP/RetroVault QA"
+          python -m unittest discover -s tests -v
