@@ -13,3 +13,8 @@ __pycache__/
 *.zip
 *.so
 *.lnk
+
+/android/build/
+/android/.gradle/
+/android/.kotlin/
+/android/local.properties

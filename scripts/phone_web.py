@@ -30,8 +30,13 @@ def session(base,device,smoke=False):
     prefix="/"+key+"/"
     index=read(base/"game-library.json",{})
     assets={name:((ROOT/"frontend"/name).read_bytes(),mime) for name,mime in {"index.html":"text/html","app.js":"text/javascript","offline.js":"text/javascript","style.css":"text/css","manifest.json":"application/manifest+json"}.items()}
-    for name in ("nova.png","tilt.png"):
-        assets[name]=((ROOT/"frontend"/name).read_bytes(),"image/png")
+    artwork=read(base/"Metadata/nes-artwork.json",{})
+    for ident in index:
+        if not re.fullmatch("[a-f0-9]{64}",ident):continue
+        capture=base/"Artwork/TitleScreens"/(ident+".png")
+        if capture.is_file() and ident in artwork:
+            assets["art/"+ident]=(capture.read_bytes(),"image/png")
+            index[ident]={**index[ident],"art":"art/"+ident}
     assets[""]=assets["index.html"]
     assets["icon.png"]=((ROOT/"assets/icon.png").read_bytes(),"image/png")
     assets["jsnes.js"]=(engine(),"text/javascript")

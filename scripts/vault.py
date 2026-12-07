@@ -83,31 +83,71 @@ def safe_member(info):
     return bool(parts) and not name.startswith("/") and ".." not in parts and ":" not in name and not info.flag_bits & 1
 
 
+SYSTEM_EXTS = {
+    ".nes": ("NES", "fceumm"),
+    ".sfc": ("SNES", "snes9x2010"),
+    ".smc": ("SNES", "snes9x2010"),
+    ".md": ("SegaGenesis", "picodrive"),
+    ".gen": ("SegaGenesis", "picodrive"),
+    ".sms": ("SegaMasterSystem", "picodrive"),
+    ".a26": ("Atari2600", "stella2014"),
+    ".gb": ("GameBoy", "mgba"),
+    ".gbc": ("GameBoyColor", "mgba"),
+    ".gba": ("GameBoyAdvance", "mgba"),
+    ".ch8": ("CHIP-8", "jaxe"),
+}
+
+
+def valid_rom_for_ext(ext, data):
+    if ext == ".nes":
+        return valid_nes(data)
+    if ext in (".gb", ".gbc"):
+        return len(data) >= 0x150 and data[0x104:0x108] == bytes.fromhex("ceed6666")
+    if ext == ".gba":
+        return len(data) >= 192 and data[0xB2] == 0x96
+    if ext in (".sfc", ".smc"):
+        return 32768 <= len(data) <= LIMIT
+    if ext in (".md", ".gen"):
+        return 2048 <= len(data) <= LIMIT
+    if ext == ".sms":
+        return 8192 <= len(data) <= LIMIT
+    if ext == ".a26":
+        return len(data) in (2048, 4096, 8192, 16384, 32768, 65536)
+    if ext == ".ch8":
+        return 2 <= len(data) <= 65024
+    return False
+
+
 def import_game(base, path, meta=None):
-    if path.suffix.lower() == ".zip":
+    ext = path.suffix.lower()
+    if ext == ".zip":
         with zipfile.ZipFile(path) as archive:
             entries = archive.infolist()
-            roms = [i for i in entries if i.filename.lower().endswith(".nes")]
+            roms = [i for i in entries if PurePosixPath(i.filename).suffix.lower() in SYSTEM_EXTS]
             if len(entries) > 128 or len(roms) != 1 or not all(safe_member(i) for i in entries) or sum(i.file_size for i in entries) > LIMIT:
-                raise ValueError("Use a safe ZIP containing one NES cartridge, under 8 MiB.")
+                raise ValueError("Use a safe ZIP containing one supported ROM cartridge, under 8 MiB.")
             data = archive.read(roms[0])
-            title = PurePosixPath(roms[0].filename).stem
-    elif path.suffix.lower() == ".nes" and path.stat().st_size <= LIMIT:
+            rom_path = PurePosixPath(roms[0].filename)
+            ext = rom_path.suffix.lower()
+            title = rom_path.stem
+    elif ext in SYSTEM_EXTS and path.stat().st_size <= LIMIT:
         data, title = path.read_bytes(), path.stem
     else:
-        raise ValueError("Supported imports are iNES .nes files and single-cartridge ZIPs.")
-    if not valid_nes(data):
-        raise ValueError("Invalid or unsupported iNES header or cartridge length.")
+        raise ValueError("Supported imports: .nes, .sfc, .smc, .md, .gen, .sms, .a26, .gb, .gbc, .gba, .ch8, or single-ROM ZIP.")
+    if not valid_rom_for_ext(ext, data):
+        raise ValueError("Invalid or unsupported cartridge header or size.")
+    platform, core = SYSTEM_EXTS[ext]
     ident = hashlib.sha256(data).hexdigest()
-    rel = "Games/NES/" + ident + ".nes"
+    rel = f"Games/{platform}/{ident}{ext}"
     dest = base / rel
     if dest.exists() and digest(dest) != ident:
         raise ValueError("Library copy differs from its hash. Run Game Doctor.")
     if not dest.exists():
+        dest.parent.mkdir(parents=True, exist_ok=True)
         with dest.open("xb") as out:
             out.write(data)
     index = read(base / "game-library.json", {})
-    index[ident] = {**index.get(ident, {"name": title.replace("_", " "), "origin": "local import"}), **(meta or {}), "path": rel, "platform": "NES", "core": "JSNES 3.1.0", "size": len(data), "sha256": ident}
+    index[ident] = {**index.get(ident, {"name": title.replace("_", " "), "origin": "local import"}), **(meta or {}), "path": rel, "platform": platform, "core": core, "size": len(data), "sha256": ident}
     write(base / "game-library.json", index)
     return index[ident]
 

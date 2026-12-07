@@ -1,0 +1,51 @@
+diff --git a/libretrodroid/src/main/cpp/audio.cpp b/libretrodroid/src/main/cpp/audio.cpp
+index c6e721a..6514ca9 100644
+--- a/libretrodroid/src/main/cpp/audio.cpp
++++ b/libretrodroid/src/main/cpp/audio.cpp
+@@ -51,6 +51,12 @@ bool Audio::initializeStream() {
+     }
+ 
+     oboe::Result result = builder.openManagedStream(stream);
++    if (result != oboe::Result::OK) {
++        // Some devices reject their AAudio output route but support OpenSL ES.
++        builder.setAudioApi(oboe::AudioApi::OpenSLES);
++        builder.setPerformanceMode(oboe::PerformanceMode::None);
++        result = builder.openManagedStream(stream);
++    }
+     if (result == oboe::Result::OK) {
+         baseConversionFactor = (double) inputSampleRate / stream->getSampleRate();
+         fifoBuffer = std::make_unique<oboe::FifoBuffer>(2, audioBufferSize);
+@@ -98,7 +104,8 @@ void Audio::stop() {
+ }
+ 
+ void Audio::write(const int16_t *data, size_t frames) {
+-    fifoBuffer->write(data, frames * 2);
++    // A device with no output route still has a usable video and input path.
++    if (fifoBuffer) fifoBuffer->write(data, frames * 2);
+ }
+ 
+ void Audio::setPlaybackSpeed(const double newPlaybackSpeed) {
+diff --git a/libretrodroid/src/main/cpp/rumble.h b/libretrodroid/src/main/cpp/rumble.h
+index 354ec2f..6f5751e 100644
+--- a/libretrodroid/src/main/cpp/rumble.h
++++ b/libretrodroid/src/main/cpp/rumble.h
+@@ -18,6 +18,7 @@
+ #ifndef LIBRETRODROID_RUMBLE_H
+ #define LIBRETRODROID_RUMBLE_H
+ 
++#include <functional>
+ #include <array>
+ 
+ #include "rumblestate.h"
+diff --git a/libretrodroid/src/main/cpp/utils/javautils.h b/libretrodroid/src/main/cpp/utils/javautils.h
+index 3ff492a..91b0bb9 100644
+--- a/libretrodroid/src/main/cpp/utils/javautils.h
++++ b/libretrodroid/src/main/cpp/utils/javautils.h
+@@ -18,6 +18,7 @@
+ #ifndef LIBRETRODROID_JAVAUTILS_H
+ #define LIBRETRODROID_JAVAUTILS_H
+ 
++#include <functional>
+ #include "unordered_map"
+ #include "string"
+ 

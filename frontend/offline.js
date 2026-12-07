@@ -1,8 +1,8 @@
-const cacheName="retrovault-v2-"+self.registration.scope;
+const cacheName="retrovault-v3-"+self.registration.scope;
 self.addEventListener("install",event=>event.waitUntil((async()=>{
- const cache=await caches.open(cacheName);await cache.addAll(["./","style.css","app.js","jsnes.js","catalog.json","manifest.json","icon.png","nova.png","tilt.png"]);
+ const cache=await caches.open(cacheName);await cache.addAll(["./","style.css","app.js","jsnes.js","catalog.json","manifest.json","icon.png"]);
  const games=await (await cache.match("catalog.json")).json();
- for(const game of games)await cache.add("rom/"+game.sha256);
+ for(const game of games){await cache.add("rom/"+game.sha256);if(game.art)await cache.add(game.art)}
  await self.skipWaiting();
 })()));
 self.addEventListener("activate",event=>event.waitUntil(self.clients.claim()));

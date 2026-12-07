@@ -89,7 +89,7 @@ try {
         Add-Type -AssemblyName System.Windows.Forms
         $dialog=New-Object Windows.Forms.OpenFileDialog
         $dialog.Multiselect=$true
-        $dialog.Filter='NES cartridges|*.nes;*.zip'
+        $dialog.Filter='Supported ROMs|*.nes;*.sfc;*.smc;*.md;*.gen;*.sms;*.a26;*.gb;*.gbc;*.gba;*.ch8;*.zip'
         if ($dialog.ShowDialog() -ne 'OK') {exit 0}
         $Paths=$dialog.FileNames
     }

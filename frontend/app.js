@@ -22,15 +22,15 @@ function tell(text) {
 let selected=null;
 let compact=false;
 const sleeves={
-  nova:{image:"nova.png",description:"Explore a colorful NES platformer and borrow abilities from the enemies you meet."},
-  tilt:{image:"tilt.png",description:"Knock your rival off the arena in a homebrew platform fighter for the NES."}
+  nova:{description:"Explore a colorful NES platformer and borrow abilities from the enemies you meet."},
+  tilt:{description:"Knock your rival off the arena in a homebrew platform fighter for the NES."}
 };
 function showFeature(game){
   selected=game;
   $("feature").hidden=!game;
   if(!game)return;
   const sleeve=sleeves[game.id];
-  $("jacket").style.backgroundImage=sleeve?"url("+sleeve.image+")":"none";
+  $("jacket").style.backgroundImage=game.art?"url("+game.art+")":"none";
   $("featureMeta").textContent=[game.platform,game.genre].filter(Boolean).join("  /  ");
   $("featureName").textContent=game.name;
   $("description").textContent=sleeve?.description || "A cartridge from your local collection.";
@@ -70,7 +70,7 @@ function render() {
     num.textContent=String(i+1).padStart(2,"0"); name.textContent=g.name; sub.textContent="NES · "+(g.genre || "Imported cartridge");
     play.title=[g.developer,g.license].filter(Boolean).join(" · ");
     const art=document.createElement("span");art.className="thumb";art.setAttribute("aria-hidden","true");
-    if(sleeves[g.id])art.style.backgroundImage="url("+sleeves[g.id].image+")";
+    if(g.art)art.style.backgroundImage="url("+g.art+")";
     details.append(name,sub); play.append(num,art,details); play.onclick=()=>start(g);play.onfocus=()=>showFeature(g);
     fav.textContent=favorites.includes(g.sha256)?"★":"☆";fav.setAttribute("aria-label","Favorite "+g.name);
     fav.onclick=()=>{remember("favorites",favorites.includes(g.sha256)?favorites.filter(x=>x!==g.sha256):[...favorites,g.sha256]);render()};
@@ -147,6 +147,28 @@ document.addEventListener("keydown",e=>{
 },true);
 addEventListener("resize",()=>emulator?.fitInParent());
 document.addEventListener("visibilitychange",()=>{if(emulator){if(document.hidden){save();emulator.stop()}else emulator.start()}});
+async function captureMissing(game){
+  const r=await fetch("rom/"+game.sha256);
+  if(!r.ok)return;
+  const rom=new Uint8Array(await r.arrayBuffer());
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",rom)),x=>x.toString(16).padStart(2,"0")).join("");
+  if(hash!==game.sha256)return;
+  let pixels;
+  const core=new jsnes.NES({emulateSound:false,onFrame:frame=>{pixels=frame}});
+  core.loadROM(rom);
+  for(let batch=0;batch<12;batch++){
+    for(let i=0;i<20;i++)core.frame();
+    await new Promise(resolve=>setTimeout(resolve,0));
+  }
+  if(new Set(pixels).size<3)return;
+  const canvas=document.createElement("canvas");canvas.width=256;canvas.height=240;
+  const ctx=canvas.getContext("2d"),img=ctx.createImageData(256,240);
+  pixels.forEach((v,i)=>{img.data.set([v&255,(v>>8)&255,(v>>16)&255,255],i*4)});
+  ctx.putImageData(img,0,0);game.art=canvas.toDataURL();
+  const row=document.querySelector('.row[data-id="'+game.sha256+'"] .thumb');
+  if(row)row.style.backgroundImage="url("+game.art+")";
+  if(selected===game)showFeature(game);
+}
 async function boot(){
   games=await (await fetch("catalog.json")).json();
   for(const key of ["favorites","recent"]){
@@ -167,6 +189,7 @@ async function boot(){
     await fetch("setup-result",{method:"POST",body:JSON.stringify({game:game.sha256,frames,colors:pixels})});
     history.replaceState(null,"","./");
   }
+  for(const game of games.filter(g=>!g.art && sleeves[g.id]))await captureMissing(game);
   if("serviceWorker" in navigator){await navigator.serviceWorker.register("offline.js");await navigator.serviceWorker.ready}
 }
 boot().catch(e=>tell("Library could not open: "+e.message));

@@ -1,0 +1,842 @@
+{
+  "3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/2048gb/1.png",
+    "sha256": "cdceafbd925296ab895c190a5f4d0089f2f2e592c0d7162ad8288e36ca02a400",
+    "credit": "Sanqui",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "4cb6a4a021056164dfad11ba041cb1c36d7453d2ebe6bb7fa9fe4b3eadbc4c60": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/5-mazes/5_mazes.jpg",
+    "sha256": "b2119fee2d83ff1775afc682453b44549c591e75db9e82f60644df538c3624dc",
+    "credit": "godai / Gniazdo Światów",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "a92919a1e0d78683f0a245de55d3fc1a0fc07df74a758084ab2e552cb3bc115c": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/a-slime-travel/aslimetravel0.png",
+    "sha256": "11b18a46009e750031e03427622388677f40b430228df29174304f0cd870d876",
+    "credit": "Dribble Studios",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "fd8fe6e023d9969935e05e7469c0f687f34a430d1a71fdeb5bb30183ce1ea2dd": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/airaki/screenshot.png",
+    "sha256": "54e84e2fc24409a9d7d7efd547f221ed9dd54c766c92438ec28e9143e86d7e50",
+    "credit": "furrtek",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "736b821e17f5509d9b0088289977e1232e18338cad923f3e5588300d8622a662": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/airplanz/screenshot.png",
+    "sha256": "976cc2f424b796e3ced4258a6345136842f6a7a01d167d9fe355e8c07f3062cd",
+    "credit": "NotImplementedLife",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/big2small/screenshot1.png",
+    "sha256": "c09b98501caf1c9576739e702abcdc453ad20b4286b0a9068cf9cfc6d8445ad8",
+    "credit": "mdsteele",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "2a4e25370cab3fa7b76a7ca630321b585be70aa4030ac776228c0641154c7735": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/bit_bang/bit_bang_logo.png",
+    "sha256": "1ea4e919eb52201fc0add749dfb73ce61149533241e3630f28158108b170e1c1",
+    "credit": "StudioGuma",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "e46dc09ce51b0bf3ca5c4539350ab7e2d4ea4d428329540605aa0a978ac3ece8": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/brekstascat/cover.png",
+    "sha256": "edf8452df72d17d7b28033e2eaeafb68a7d63c17eb502c00ef1467dd2172aef2",
+    "credit": "NotImplementedLife",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "eef9dea9ecba15be7b21f3495e8c8bad937a0b2245cac09eec8baf61dfc91fb5": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/carazu/screenshot01.bmp",
+    "sha256": "9a201da2efeff9f2fd7beddd35a005579c86df6699befe2ec7aa234738a38856",
+    "credit": "Martin Holtkamp",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "9ef17859e70db0adb10f4e7b843f4228a4369acc51ec4b8142515937d7a58ff8": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/corrib75/hF1TSm.png",
+    "sha256": "0886ef9ed17ddeef67d5b33fad3fd142d1f72331af0021cfc939bdc3598b416d",
+    "credit": "gearfo",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "5465e7b4aa37ee0d630d2e63a026f282e8d17c213a2bd9f087417e68061e8b95": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/crossconnect/title.png",
+    "sha256": "a18d09d709211954f1b140d2bb6712e77f794f66b804d888e411ab95598deb5c",
+    "credit": "quinnp",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "1688e11265c729eecbd26e46c4090dfcdcb79637800b8ca92d6c3170684826c5": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/crystal-lake/crystallake-1.png",
+    "sha256": "0fb8d47770e0ff3ad4394fa7e2a9534fd82defd193ea09194e97f24d93edc2a1",
+    "credit": "VHVS",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "102e04c6559afec6d007c1ded5c32c14492a1fa680b86384e3fb8100e189bdf1": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/dashy-no-witch/bgb00002.bmp",
+    "sha256": "d565c0f7f764a8f8682b5e88e3bfb11c94b8e2565e26795c6bd12f99c879ee72",
+    "credit": "voxel",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/dawn-will-come/JOo2Kj.png",
+    "sha256": "3e5cbc3c448fd920b4ca3972d644046c67cb4d2ab6007d32593fedc248cba9a7",
+    "credit": "eishiya",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "86922a48308031d5ca7e79cecbfbe3b4d41c8f094e0c2a5f90b6ced362d708f8": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/deved_potion-panic/cover.png",
+    "sha256": "3efd60ac3da82caf78d93e79b010366e8a16c13dddc07873b89eea859d3621fa",
+    "credit": "DevEd",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "3e87c6be7de03ecb97690a5dbcffac312344807eaae31ceaec71df9d24c0c133": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/domination/domination-screenshot-1.bmp",
+    "sha256": "ab79007e9e93465549a6171cbda305b7afcde5127a541b54622705ebcf884e0b",
+    "credit": "Graham Coulby (IonicLimb)",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "e57c333cbddee9e47ee078936be9804a1d9fb95c3fd7a36d2689e26d526f4428": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/dusky-dungeon/cover.gif",
+    "sha256": "0ee46e3487d93155afb00ecb6903df17c2deb30d3ef481d0e4e9ae8cb6b9f846",
+    "credit": "invertedHat",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "21b8c78aec985c9c9335db154b186adde9e2aaba32fc7ed76c9cf37cb8ffcf3c": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/el-dueloroso/b_JIo3.png",
+    "sha256": "154e0642a9a2817399bac26a4734835b3df413d624b5d6700e1b8b7b35e27e1f",
+    "credit": "Adrián JG",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7784d2e829ece4c6da154701051c1881f49c9c069667f7b6a65e666849750e81": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/escape-obliterizer-dx/ESCAPE_OBLITERIZER_DX.png",
+    "sha256": "949e59d9dd0b105288993f2e84abbb1a1cc47a9e9989e7740e2fc6bbc75c9f1f",
+    "credit": "João Godinho",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "96ed044ab6bb97683bd4369a749e8f07679feb1b02decb92f14e9b79afc6b82c": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/europa-rescue/spaceship.jpg",
+    "sha256": "b1ce9afcf61f2510040bd0c55301e806a4a2ff8ffa4f069ed65973cabcb570e0",
+    "credit": "godai / Gniazdo Światów",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "fc5b3c68dc9a8685eabe3dc69f937a0e703a236821b3d710bc60c797a85957e4": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/flooder/1.png",
+    "sha256": "072248dc5d7c9166224be78f63c2823a3bbb7d511f9b78746ab55c7fc4d9235e",
+    "credit": "Oliver Balfour",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "5a39926a23ff50448859b2d924d8bba5a8c68db91563783f0c593a3aa8e7bad3": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/gb-corp/RlyOn7.gif",
+    "sha256": "5ad6c69bb8251cce771260157afa2c035fd3c4897ba492b866e8b51681851ed7",
+    "credit": "Dr. Ludos",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "acc12e3e920e0c432606846da60a5ca9bba21f8012304e8de4a26f88273d14de": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/gb-wordyl/1.png",
+    "sha256": "0c91fa5e866cd9f2523ff4b2d079e3b63fda799f185457013fa093de32c96385",
+    "credit": "bbbbbr",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "f93a27e8b6272771bbba96105a2754f27ffc3f8317d71c063bdbd60dd0d74527": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/gbhack/cover.png",
+    "sha256": "b3f7bd47f27d3196734aeb39df29645fd2e456150ea25e55a256fd9beb9e2bd8",
+    "credit": "statico",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "f13575af6bf87003c3eef8c2cab67a49ca6b02aa23ff6a31a38beb96d6eb1795": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/geometrix/screenshot01.bmp",
+    "sha256": "082dcb8e045d84705c3769397322c30d73894099949c74f4d0a651d82567d0a7",
+    "credit": "AntonioND",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7cb3d8ae5dd5d042436982f0e78a5daab4d99620eb50adb260cab9b37221b9c0": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/grub-glide/1.png",
+    "sha256": "0265afd19ab1740d65c1fb1712d60456664b36d692c627a614394753af02bd41",
+    "credit": "Ethan Hazel",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "d63f596767594c20bd276d5422b80f95304d35ede11271e0d54d8d968d6fbcfc": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/gunpey/namihey-0.png",
+    "sha256": "5d06089f8136adbb980f0977b9075b9c2fcc70ef356082d548397e655aef14f6",
+    "credit": "TeamKNOx",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "417fa2e7287fb26f27bc90f51e36c3edb7f5a6745654af870b2cb6fa587bdc8a": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/jp/jp-screenshot-1.bmp",
+    "sha256": "69578beb2ad785b65b76e7fbe5fc0158ea7e2bdd0c7336a5129b6aad3b4eebd9",
+    "credit": "Graham Coulby (IonicLimb)",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "b0a2efc53c9d1770e75cbdbb410e96fdf2bc6ea049249ea269bc1da0f4d92f8a": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/labirinth/potatoes.jpg",
+    "sha256": "ab1d98da57d55174031c345a8614fe352de763c8492600b349d6f5d3f6e8ecc3",
+    "credit": "godai / Gniazdo Światów",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "079d161bf2bff4f3baec01339b4f6f02ff6f966c69456885a165b97aac11fa12": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/libbet/libbet6x4.png",
+    "sha256": "c8352c8226b5777bead02a18ac320edfa198e29f15f690c3ab5ffde99e3480b0",
+    "credit": "Damian Yerrick",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "6aa0bfb4223def21034226ce61550ed1efb64da72a2b41a2f7d702a902ece4f3": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/madpews-battlegrounds/title.png",
+    "sha256": "d8783defa306fd07c20d723b70aafa49d7d3b7365d17c01954d8f79268e741f2",
+    "credit": "madpew",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "c2868703b46215ca13fec107a02875dab04e0ee639515fb116a48d07d34e5a15": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/mateusdigital_el-jamon-volador/cover.gif",
+    "sha256": "e5c7f1db967486b9bda9fecb03aa5dc3335d53542b7fcb357db7642d1d980068",
+    "credit": "mateus.digital",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "ade748a976cc87d382cf538daf441a3545c324c81d5fcda1f89ec0511b227d7a": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/maxpirate/cover.png",
+    "sha256": "a1383402c96618638cff2ffee07a9f40c56300b18da6ccf2d65441a4e54ea032",
+    "credit": "Lemmy Hawkins",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "4b62569dfa8eda20912166b66306ff71885282916e78d760e2a7e3ec4ab3aa01": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/plantboy/screenshot01.bmp",
+    "sha256": "18a3506ed72c5473004040d58d7b0a0a4ff029c63183f27c135d75f7ba083a4f",
+    "credit": "exezin",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "bd133d953b54a86b75464e766ba767182758b1eb14399b8b0aac22ff16d3ee5a": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/plyr0_qulqy/cover.png",
+    "sha256": "d7401be58fa05d70a963d80e1f30ed9afc21c2a980401cc7456b0697566dec3e",
+    "credit": "plyr0",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "94d39dfb37aa46c4d7d2523d0d518b0a9d2acbc1bc2d7c5fe73f990566896ff4": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/pocket-dragster/title.png",
+    "sha256": "7f1469b51dcbc1229fca9f859fdc9c69ed4e2db1c761b02930bbec3aa01b8f41",
+    "credit": {
+      "name": "Jaensche",
+      "link": "https://github.com/Jaensche"
+    },
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "d4ee86833a580c92aa789aef03407b90a6cc6eb27e70d3477c41c970d0cf3f11": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/porklike-gb/1oZHTl.gif",
+    "sha256": "bf05397c9904de47e71c34fb42fb1c37c4ad3a8c03f764a0d15dcc8d4aad5e23",
+    "credit": "binji",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "65824d3d7df8003f19923b38055a0660c20542cc363894091da661d9d49d13ad": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/postbot/screenshot1.bmp",
+    "sha256": "b719a21f8e6648b4d67a2194fb9206d48d31d74e9199861b5baa028521375bbc",
+    "credit": "Tobias Rojahn",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/postie/cover.png",
+    "sha256": "6dcb06cc5b8753648f20e90b302f9622dbe252e6bafd6372d0d9ee9f838370bf",
+    "credit": "invertedHat",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "195765b8ca3b0fb7d37b7b92d0242d6c7e01ec71f27f93e565fa081e449cbb92": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/rebound/reb.png",
+    "sha256": "12baa2dbfabc6f0ed99d8cc26b21087a9010adc532caa65ca615ab4d5a4906d4",
+    "credit": "DevEd",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "0511a3de1bb59a5bd8bcf4e1463df7ea03a2aae66f30542b85ee51aa25f527a6": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/renegade-rush/1.png",
+    "sha256": "8e308383c263d5c2ce60e500550397759598288996a86f41c48b4c12fe2983a4",
+    "credit": "quinnp",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "9e074f66648f709528e4fc908dd979d098d74ab54cb24d09a75fa69d674eccaf": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/rex-run-v1-0/rex-run-v1.0.png",
+    "sha256": "95f48498a481c0a66a959fc21e3467b2c6ac8828141fcee0a365d473998fccca",
+    "credit": "el_seyf",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "91bd12159d30e86cf4eb0312f28ff1c394e701085d6a8ca641ed92b2bcc8429c": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/rex-runner-gb/screenshot_00.png",
+    "sha256": "ea7af682505b7ad0e7004f18b8e71bc59f93deb879986f086a4669e46fd635fb",
+    "credit": "The Void",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "f14efd0340903b1b00d7e8b4b39687d4bc33355ac7742267ccfddfe92f54a611": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/shock-lobster/sh.png",
+    "sha256": "4ac82a8b281a19750956eaaa30c540faa94437fe78ef5e20df3a81bfc63601de",
+    "credit": "tbsp",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "eda9a5a9455ed13e496abca8fff765122c0f79b624fab736b407fd68c29adf7e": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/snake/screenshot.png",
+    "sha256": "6f8942d6291872ccd7b4b8e28cd29ea463a301c263066e84cdfd8cb8dac687d6",
+    "credit": "Yvar de Goffau",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "ac1e2eff95cdcf71ed931bd16c88f080038977b8b9dcde433bc023ee6b86c021": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/squishy-the-turtle/squishy.png",
+    "sha256": "40d7bcba32d3006deb5b992057b38f3402462e0c86cd992fa24856e438673735",
+    "credit": "Cppchriscpp",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "5b3203e60e8815acf75e25c5ae369815da047c0f46b81ad3bcc8513ce7167e25": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/sushi-nights/su.png",
+    "sha256": "b0ad92fc6276aec679c9611ae39c4d9ae949fcaf7afd34497325e58b0a266c4a",
+    "credit": "Zalo",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/tobutobugirl/screenshot1.bmp",
+    "sha256": "9ac19bda718500d39899e99a6f1341fe500228a608abac1c449dc862855a9c13",
+    "credit": "Tangram Games",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "d8d89d8972b1282ca30d3d3603bed462ba2bd704d9e767769c373f713d858127": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/trabant/cover.png",
+    "sha256": "13a597436eb88b886983df8487869d487b645d5b3eff9e2b0005d87fbdfeba2c",
+    "credit": "NotImplementedLife",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "ca28220f7f04460cef5d652a6298989ff00efe92e2a08a67f874bc865d98f7a6": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/tuff/1.png",
+    "sha256": "529d18b625d4c79ddaa9024ab3bf257ed03c62d4e32034920c7ac5175c47fd82",
+    "credit": "BonsaiDen",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "0d608db175dd8ba22780be5df5fc17bf135876f6964f58ee141e4f8d81c62947": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/ucity/screenshot1.png",
+    "sha256": "f17e624f6534be0c2a883fce3bc9c58f81dac467fd4dac65fb9707557d71d380",
+    "credit": "AntonioND",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "42637b68a3d2806062ba410eb848e7ff2c021829a0fb616d15e3b56643f241fc": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/unstoppable-knight/cover.png",
+    "sha256": "6a9b3192080a21857b066674deab0137707503302353441771c94b79762276d1",
+    "credit": "Rafagars",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "76bfa37e0db237d5d50a3084fca9a876592aaabfd6a9533adadd2d356998423d": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/waternet/title_gbc.png",
+    "sha256": "1313d727543e22510f6486e705a07f37693b9e07740bebaaf0ad6bc37d19632f",
+    "credit": [
+      {
+        "name": "Willems Davy",
+        "link": "https://github.com/joyrider3774",
+        "role": "Code, graphics, music"
+      }
+    ],
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "a5e07f89119ee9c93aa50ec1ff828b2441781fa9b1a137f03af7b6c53ce03252": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/wyrmhole/cover.png",
+    "sha256": "263f7efac64b7c989a5c2c598c9e11c7a794c164f234399da3003951addfb417",
+    "credit": "quinnp",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "40ae5e447079216af2a95ff446039aa3b65d42edaffee9e113305d1a4bf5ed33": {
+    "url": "https://raw.githubusercontent.com/gbdev/database/5a3138f7cb668677411b70e9f6237661bc4c48b9/entries/zone-booth_pizza-palace/cover.png",
+    "sha256": "b9d52358f2e1ae3a38ae8d93d2881781029fd34832c12bba74c45bbf31670e71",
+    "credit": "Zone Booth",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "2a4986bdf6bd65601f1ae08f471d0aafc3e23d57f594162f77f351a1150e43eb": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/afska_beat-beast/cover.gif",
+    "sha256": "b138e8abbed58afb7ccf562b7951a7705b4d5bcc61cdf6b13d09eca5224e7de0",
+    "credit": "Multiple authors",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "e5e7b124407d97cb1268b3bde4239bd2f018e133b1cb7990a635fc01937e78f6": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/apotris/cover.gif",
+    "sha256": "0f6a7bddc59c03c8895cbb762b3c7e68878d47b6ecf478a93f5b4d7baf1f5884",
+    "credit": "akouzoukos",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "9522f3e7a89640616c5397cf259785a85839692df9099a6caf73cc8a422a80ec": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/attack-on-voxelburg/cover.png",
+    "sha256": "0be69d0e5ea231ea9e2eb32b01fbff9c79903eb4016793d00a8c80099f42bc51",
+    "credit": "nuclear",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "607ba9f6ad2a3b7af9863bc8ee979fe77c77619119c22e8ab04cfa4729255c67": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/gbatris/gameplay.png",
+    "sha256": "a38f2abc0ac5f83d6001404d3a7b8c459220795a75e50e19e382b0d92539ddc1",
+    "credit": [
+      {
+        "name": "John Tsiombikas",
+        "link": "http://nuclear.mutantstargoat.com",
+        "role": "code, graphics"
+      },
+      {
+        "name": "Greig Stewart",
+        "link": "https://thereminhero.bandcamp.com",
+        "role": "music"
+      }
+    ],
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "440759f57cde56652713421c1d537c9742363981fe5a3190960962a46f6f8132": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/grimlight/title.png",
+    "sha256": "560b7b6aff1e7a117b23a12d7b0f4436a4c3ec349303847b26ed4d518e5d371d",
+    "credit": "retroromrunner",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "0dffc8fadf30fad67942c35aa5996a2d0aa92da66be585ea52e3b5961770ca36": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/jeremyelkayam_trogba/cover.png",
+    "sha256": "6b399a3b4cbd3dc67cda5aaa9441f672ce32ec49965a95aacbf29cbb63b428fa",
+    "credit": "Jeremy Elkayam",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "ce45d4624c385bf2aa4545aee8613cfff5f4b1f3879a0c704dfc5e349f64798d": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/meteorain-gba-jam-2021/cover.gif",
+    "sha256": "d837790e52c89e663c8c1c506c08cb1ce835ca42a9f0f74a3c71969558248b2a",
+    "credit": "Dr. Ludos",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "fc998703b8abd960e718c76facab75ed89fa4e7eb3ff8fad6ebf9ea23475770a": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/origamiscienceguy_galactic-quest/cover.png",
+    "sha256": "ab5a3e560f8dfbceff5340dd2b8584c24a78d7029927da3f902e949014e0c6d1",
+    "credit": "origamiscienceguy",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "1446735f17c00d4a2d369160e7716a0c66ea9ea292f89fdf998783682a044044": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/skyland/windmill.gif",
+    "sha256": "a19368a97cd217a523fa18aec8fbad1baa53122828848a3a509fb16d7f880f46",
+    "credit": "evanbowman",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "cfd07990e0fa05611fb36b3230d68cea4b65ae11482e822b5b6f97a32a8b88b0": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/solar-guard/cover.png",
+    "sha256": "0604b9cb8cb21df5fc84137f45358eff71c4f20960a411c5774d1c3bdb54262a",
+    "credit": "Deft Spade",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "77d180e4d4668256e7af39403d107ff522bdaa0ede27a206772ac05d5b36a066": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/the-hat-chooses-the-wizard/1.png",
+    "sha256": "e7bc55a9cf10329ae15b7ff0d40bf27d4b53cfc9245306507506c8cb7f6bdc2e",
+    "credit": "Corwin Kuiper and Gwilym Kuiper",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "646c2a5d3405c82c7f165bfdff99e3ffd372b02f861017da9ec1f623cdfb3edc": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/the-purple-night/1.png",
+    "sha256": "76d4542a49df3f30ea34179dc8586b0b81056aa44389b5f218fb9006b1f41e34",
+    "credit": "Corwin Kuiper and Gwilym Kuiper, with music by Sam Williams",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "49da35070ebfc3760a07354a0f90a68c16bd0590046cc99d8a7dfcd947563cc1": {
+    "url": "https://raw.githubusercontent.com/gbadev-org/games/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/xniq/cover.png",
+    "sha256": "a6b654f43a788bcde7d267744612f5a50ee908b48d7b6fe669deb6bd6a6535e4",
+    "credit": [
+      "exelotl",
+      "Rik",
+      "Pyro_Pyro"
+    ],
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "697ab21a6c03a3ceb011f0be984fbfd5c1f9efff656ebfe70125cfca417fddf2": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/garlicscape/recording.gif",
+    "sha256": "4b4575a81913b1e6873e904cac5689c9dd8dae5dd98e98068fe7c99ae3b3db83",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "fde2a2c9e4c20a90409b704c0896a93935f6aab256be6867d31f431e2ef87892": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/superneatboy/recording.gif",
+    "sha256": "9d00427bc4793a9a9f35658c94104a5835022753569f86029186e29febfc6f0a",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "de0f7bdd3c0e500d92770dde97bdfd335c7c15b360e329bae7998d7fe9c00d74": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/eaty/eaty.gif",
+    "sha256": "7846f277dac162c0a826f51515bbb5272e98b6dcca117f31f9440cdebe7c3078",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "15741b8a4bf581ce4e3bfc2d7fc8a79080a20b68c1d06c24f28f8a0072a327c6": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/fuse/fuse.gif",
+    "sha256": "22a2e6789c2c4409e55e2d80bdd81ba3b9da593d3566b0f08bc210f969e4396a",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "e8ce4ecff1a7da44a431f4f33e8e71a9cb7fe21c60a1f9993d8d581165ed396e": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/blackrainbow/blackrainbow.gif",
+    "sha256": "45fb5610517b874fc0e5d618157cccb69bda4d159f4167fd0777feca01bba743",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "9b41321353363bea616d51e1d63435e583c6ca8772ec78d6ceea33f21c89169d": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/slipperyslope/slipperyslope.gif",
+    "sha256": "d1d2c0c0fb3ade3780c5a9c40d3629e12a2eb0df6958e4910920517b94d333d3",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "a1eef7d9d4fd18df301a2b70e2ff8082d133796bb30c090797ed03107c5a5784": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/chipwar/chipwar.gif",
+    "sha256": "11a2c10e4641f7576ed083f789b31c1864dbe81ca2864b867ed33e344d2eb6c6",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "45e7470121c0700d105e6149b53fecdeb467aebe19a9f39deb74f7b32adadf12": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/caveexplorer/cave1.gif",
+    "sha256": "7f5b084ac96f66b56b494f7958ce44f37683d62bc5fc278fbe64646e56957308",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "27aa4f147a6a12c956fc1df3c5bdc887a70d2cef99d016ff973115f779925809": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/sweetcopter/sweetcopter.gif",
+    "sha256": "7da56d5b8c17198f420418a7304c3ec33e94faaef9e6e88de396451cf475fbb6",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "8bf6ee42086fdb5fafb3d308fe578f9e5636b268a499f91990eb681d660f572f": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/wonkypong/wonkypong.gif",
+    "sha256": "8470650d208e063e4cf52eb8bfab5de5ccd2c2f8d9f45162755d28d59c8aadab",
+    "credit": "TomRintjema",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "44ced9c3a14b3b60ab6223e50a6752a8b1a581e128fde745cae7a44ecc3d4b95": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/gradsim/gradsim.gif",
+    "sha256": "bf5426af457b7f3b6843163e14b2a40875e7aa3abb88523f20cc4c5638fc5417",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7e45f3eeeafd3cb825f150b51020df4a49212a556e095387382970636c6be0dc": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/outlaw/outlaw.gif",
+    "sha256": "a0d77375ac62ed5e521d9114feaaa563f848c0355036392523bb8281e3f4f2a1",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "9ffb79961b47bca8f14f56227581842f437ffe717174dc557b9301e87f6f3855": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/octoachip8story/octoachip8story.gif",
+    "sha256": "d8e092698a04ae849dbb4f0cc5a32ebc7d5be9d37a203d16c9d96468e20c0199",
+    "credit": "SystemLogoff",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "27853797c78ff6fc0bc33cb6d5ccd42c2e2ac8ed35b7400f36398bff13f1bbcd": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/pumpkindressup/pumpkindressup.gif",
+    "sha256": "d8b7ac5bf35afbbed54f781265a9f1593669184843751d756f045bae5159ff8e",
+    "credit": "SystemLogoff",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "9948c67c0d6b883112da9d1321ceddcd1f650f557728e87044005272986bde55": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/DVN8/DVN8.gif",
+    "sha256": "05fe019f38e847171f969842eb636f5dac05e680d8479896cc7e19e3e0206e6f",
+    "credit": "SystemLogoff",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "61c76586b85a8289fae78c89f8326327fc01bcb7b9f98b37f8579df305e736d8": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/octorancher/octorancher.gif",
+    "sha256": "67bc4ea7dc2ea07863f8fbb28accecb8f00067ae352df008aed07387d94da0dc",
+    "credit": "SystemLogoff",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7ad2da93a858564fc54d2d233a4e7bfb93b3dc2e70e77d236bb87d2173fb49b0": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/tank/tank.gif",
+    "sha256": "ec60b4d5ee6c4df0da8ba172c39084db3a69ab8f37ecb3c719df7ae338d08e7c",
+    "credit": "Rectus",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "c81318283dc7d3abb91329254f909e523e81ad01ae05e3dedb523dda6a666917": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/rockto/rockto.gif",
+    "sha256": "6ed0bdc99745946ec5f29136eab28f7a43bbefca06ff4f791195d5cd4a4e9a66",
+    "credit": "SupSuper",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "982b4799ec822369ea26f0884669fd23caeec805d10e5e9caff434e0851b2e5e": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/flightrunner/flightrunner.gif",
+    "sha256": "6c0fd86470bf1bbcff29c48e547d67d86040e30d490ffbec25b317901c3c4627",
+    "credit": "TodPunk",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "017f4d82026928beface2bcf17dce62dffde1ff6f168469db97c06e7ec303e42": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/turnover77/turnover.gif",
+    "sha256": "38f850d040ddcc2bb619b4ecf44c5562adfba7f780319c5af4562851b32b93bb",
+    "credit": "your name here",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "4ceca535049733ddd45c10ec121a8f249d683756a955459e9c0331c80a618d42": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/ultimatetictactoe/tictac.gif",
+    "sha256": "fb3faa93863fb50f31170f83580c96c18455ba0ee404f459e8f0263bb07623e0",
+    "credit": "your name here",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "778e9e4794bc9126b4d15dad4d9875c2b2616413bd40d3f4612a136e40a82a1a": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/t8nks/tanks.gif",
+    "sha256": "6395e38a263d74ed34adca11299694700ad71fa7dea45f6f5935e5c2f742ac92",
+    "credit": "your name here",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "40741b3e782fab4d896319d944c56f0da016bc081129f908df42abf43e01e685": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/sub8/sub8.gif",
+    "sha256": "d13201e780e588356f199b9c7e9e6e4fcd272d0e5e37271ffb9a02581802d83b",
+    "credit": "your name here",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "3f12cccceacf4545005a876c0959cf3ab1a24143fafa2e1081fce54d0a6439ed": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/octopeg/octopeg.gif",
+    "sha256": "e2919357888adf60383c582a27b2534ce9e5031ba91023e7b5bab7b76109565d",
+    "credit": "Chromatophore",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7a5214ffb0891945efe395e1333618fb3c0fbd95bfa827bd0109df94e6c10020": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/masquer8/masquer8.gif",
+    "sha256": "256961adfcb52e5650ceb27d2637c5b06b0a4b3f4682c35218be85794d8d90f8",
+    "credit": "Chromatophore",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "8ae8367fea4b90cd11e3d2fde9d6844ef273e4e9e8ea86a8cd1b24efffadda0c": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/sens8tion/sens8tion.gif",
+    "sha256": "3240b6b6725a065a579be6da2f4b810296799e9608dde32aef44fe4f41eeced9",
+    "credit": "Chromatophore",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "8ca9074c554d48ebf61242132a58f88c5f7508a1330b5ea16bbb4234a83cbd80": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/BadKaiJuJu/kaiju.gif",
+    "sha256": "d985448e3bf0f20a6fef89e84c8669c935634b6e398a3c15c583f24b4425f134",
+    "credit": "MattBooth",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "218be109e02a8fe91310b4f48f7075e8e90063a0aacc92da3576ce5c19db18e0": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/piper/piper.gif",
+    "sha256": "c58ea38e9d6f7d1746c0392b31c1aac100efe3515367f6d5f160764ff669486e",
+    "credit": "Aeris, JordanMecom, LillianWang",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "5a5eb761cde4e2350a1b82fe3a100db355472e819b186a9300adb894bf39eafe": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/supersquare/square.png",
+    "sha256": "d384931ff0742c52270a1186f4d769ca4a50a9e76ec54b3e999ed284b5646094",
+    "credit": "tann",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "129fa941164b2ff71640b19a97a663c5f2229dc6b3e590be233c7e415856843d": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/civiliz8n/civiliz8n.png",
+    "sha256": "eb4f76b942627369afefbf90f530bc8901bf3b15bfcd15846ef300b0a38c8a1f",
+    "credit": "tann",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "669693fd366ab7772838cc0d1238aa9216aafa1be0cc6fd5584cfaac1fab8aa8": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/skyward/skyward.png",
+    "sha256": "6b2bf162a3bcf76a0d0182780f8f118afa122774c758f9cfe8c902e7c891c647",
+    "credit": "tann, JackieKircher",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "4a26361e2e0ec7693f8d56b0cbce47f5f39413a5a7e47b2d895cdf4148c04358": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/mini-lights-out/mini-lights-out.gif",
+    "sha256": "932bf4599b340d42110bd6058f6e4e46f021f7e5439e2be07547b5e024de865b",
+    "credit": "tobiasvl",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "e6799a6fba5e1c462bddd6d3803646af096d2815f41629e6a20fdfd3c15c3acf": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/anEveningToDieFor/murder.gif",
+    "sha256": "76e1579b9166331a6c3fe2119d30ce9ee47e2e16073d9a5267df5f41fee3923b",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7e99f4560d8a00001b82dad994b47da4534d183802aba7d7da59044af112f9d5": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/horseyJump/jump.gif",
+    "sha256": "82783568e0a263b545492bec136a132e5face91ecada734c047c084d55210d87",
+    "credit": "LarissaR",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "3d214461666880fd60adb7b1563f769de714e891eed0b54b83794fcb7e30e47c": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/ghostEscape/ghostescape.gif",
+    "sha256": "115b62119413901f2cc4b84724c9f413be6e53c5bd37ef1683174db9510076b7",
+    "credit": "TomRintjema",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "f3d2e3590aa69c0d98804087c400f5847f956e1aca880effdbdec06b4eac5c41": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/tombstontipp/tomb.gif",
+    "sha256": "8f93ffeebf15b8982013067ac44581b362cfa8eb3ef8540dc7ca9997a3adc315",
+    "credit": "TomRintjema",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "dee18e875172c52b4dbbc8119a5f171c73784296e58bb35b365ba2c08268c726": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/flutterby/flutterby.gif",
+    "sha256": "290c7823a7bbec382a52a8ff3b33db71045d44cb911b3359a231b5956a09fd16",
+    "credit": "TomRintjema",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "a1589caa2cd48904a5f77bae12c6887b7ba196d130daecfc2f4d230d20cb1f6b": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/br8kout/breakout.gif",
+    "sha256": "6d3aa058fec350d92cd62833d26093f93efff2c7c3d4f73f26cfbf76d083cd2d",
+    "credit": "SharpenedSpoon",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "093ba86058da957440a3e2f0749b86852272ab88bdb969616a23778f9898f14d": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/redOctober/title.gif",
+    "sha256": "df016616792864a92e8f189bd810428444ab6431b5b552d2ea609c34b852ef2e",
+    "credit": "Kesha",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "421f4f252765278a3044cb57b6a194015c378823645d2e03b7345c777255036a": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/sk8/sk8.gif",
+    "sha256": "a95776011f04feee09e45fc9fac04f2c33ffc8249de761945e2296d4db07b25b",
+    "credit": "Willfor",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "8931d9a3b3da181eeadd720d940ee339f36c1a759738aed2a4b6770047017472": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/snake/snake.gif",
+    "sha256": "965104b6937ea212f28889ec59de22243ecce187b8b91b19cc8d81b7cd47b783",
+    "credit": "TimoTriisa",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "483005486c5590d90810c41e3bc85fd5519cf7c75502f7f2be74e9235aea2faa": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/spacejam/title.gif",
+    "sha256": "ad4363fa03da9e446ef0cd249370af073e29cb6b5cf8aeb4af71710837b3b44a",
+    "credit": "WilliamDonnelly",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "eb5328ad73cd25a668befe786ed433a4bf33df5c1907d1d81a1c636c05db6a87": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/mastermind/title.gif",
+    "sha256": "114ac4bac7b07b60e263c0450350d8de53b8d0294b389c7a2e13387d91ca92b3",
+    "credit": "WilliamDonnelly",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "409a67b70a0e7d8bde7e38cc4ec5ceb6570b707bded7541f1682c6e7e53c9b90": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/spaceracer/title.gif",
+    "sha256": "368defcdfc88d5010b05817e9677406e89f5a88f2b391075baa372aae8a54c84",
+    "credit": "WilliamDonnelly",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "6dd03fda825d52ed42c4e7699cad721658eb1d3fc6ab82b8c7cd6963c6fec566": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/down8/down8.gif",
+    "sha256": "76ea53c6723851bbef6325efcee52e4359343185cd38334a76a875f17d3780ce",
+    "credit": "tinaun",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "18f76f594637b3ce651129627267bc4c0e94a2488bc5916e60a9798f50b2fef2": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/trucksimul8or/truck.gif",
+    "sha256": "2693ce07f70b9c8d803ca8435329e8f67d942152b3a0c5446fc1bdfb8df30e99",
+    "credit": "buffi",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "def42689eb25e332302827320c4491d30df4a24b437ec2bc31c0dfddaa0be0ad": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/danm8ku/title.gif",
+    "sha256": "36e15d652dfc5e54ae2028b440ae1a4eba01c83a9f1a09a71c61bfe2c5bfa192",
+    "credit": "buffi",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "3912bc5273d53a19bf95064dd57452ba422d3ad8f5453f4cad4786eda0a623cd": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/chipcross/chipcross.gif",
+    "sha256": "25123a5b693d456320783ebf5d67547781d5fc319d2951d289cd61b5808748fd",
+    "credit": "buffi",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "47f9dfd486a82818d7bd5182674da514a2f669cd124ad912935f496ebde8286a": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/knight/knight.gif",
+    "sha256": "30ab9b60e4db30c0ef0e2eb3c6d3d9cca73ca189e9ca4e490e3450f79f748002",
+    "credit": "simonpacis",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "233e35651ce2815de3b46e9079ae04d61f648bedf71954946efb624892d812d6": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/chipquarium/chipquarium.gif",
+    "sha256": "e9329c9684955a546f66a9185ce96894c6361e6631be41ad7c4e75accc454a6b",
+    "credit": "mattmik",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "2ca92a710e20eff20fe806364afcb9b137bf4787ebfae15df89211148fc45ff0": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/glitchGhost/glitchGhost.gif",
+    "sha256": "62a937ef4851e7900260d73aa7099d210efc1eb65a36e78f50564a281d61835b",
+    "credit": "JackieKircher",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "e7f920caa5b993acc8edfb563ba6bd37034fedff47cac8e4e85c390ad164c119": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/octovore/octovore.gif",
+    "sha256": "284da012ea21eaa6a058fb78e13c522bcf7a4adff696766ae09ed53a48d77e2e",
+    "credit": "JackieKircher",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "943cacf9e7af3e999102cfe253c7b9617ec5668ec4ae4dac2a899231f1a4afca": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/businessiscontagious/business.gif",
+    "sha256": "2cbfdadb205cc748045d260d74909b6dcbefcc9dca0b64145a7fbdbdc1f9bc1b",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "10bb4b3e190005e14e24acb21dbda44b010e6a9e6dc06226ee71a3a8ba0ae54f": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/expedition/recording.gif",
+    "sha256": "6b0b5c261c15021d43302960f13d5316d3badf5ff87bc35fed053f827dcc49fb",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "b5edd1928e4b12d7e67cbc1b5b78e7fcebbd549c5d79ac4046b88f7e717fc88f": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/OctoPartyMix/recording.gif",
+    "sha256": "328c214e1ce0ed57577d2e50eb42757ec2c27ecb638b4b07f95e5e73c0c8440a",
+    "credit": "Cratmang",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "ee3edc3897f5a0fc260dba77ec9672687f7690b8b0534c4cce01e91587945550": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/chickenScratch/gameplay.gif",
+    "sha256": "0213bd1898314ba56956fe00e093ef113001465b1f82bb6cdf522819f42197e1",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "f797a0645d771a7d82a92c5da76b6fad9376746775f987442ed22ce367f62f02": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/spockpaperscissors/spockpaperscissors.gif",
+    "sha256": "ce7a840443be2e2faf352e041ae26a157aaae4642e72c79015ff874233b0268b",
+    "credit": "fontz",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "3609d0a0827009799b4d5a02e1013523406559a16129229f634d66b099943933": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/dodge/dodge.gif",
+    "sha256": "932f45b7c899a4588372bb59f7bf871850dd5048a9d0990372637379842740b3",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "09f67a5ef6f3cd9a65edc1e73786bf31a524e279bc1607e1953c6eb80c33b6ee": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/snek/snek.gif",
+    "sha256": "f0b8312ee230967c3f59b72f0332b1902f99f5786d9c6b4795389aa4a48d0ebf",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "694e53a93610a293bb3a28dccc409e32a0f0654b41d02af229902c1837b52689": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/ordinaryidlegarden/recording.gif",
+    "sha256": "4d9a189bbadf571509a8229e15442cae5139cebb3fdec4b598728438b4420f15",
+    "credit": "Cratmang",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "fc74f38127c285711536f1df3c6874655a43c43ce733db7a15957a94aa3af45b": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/octoma/recording.gif",
+    "sha256": "561d4c2367c7c3ad8f3f2c1394e61d173e1fe00a92538d8a68e12084e6a34edc",
+    "credit": "Cratmang",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "98e64a4728f15e969148a503d4176fe803df72307d86f353f2bb472cc3287899": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/superpong/superpong.gif",
+    "sha256": "a3366c04914034135807c1460dc0cc246e125347c7b5870d32e32298d0ef9ba7",
+    "credit": "offstatic",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "63f9c2180ec780e7106d316492a655f52e9a5bfe5bee87338af3ec7ff5148123": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/wdl/wdl.gif",
+    "sha256": "6700b5bac7c11c18e17aa5737d5b4802fb6378338fb7cdf7aaadbb244ab20d9a",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "c9da4677a9d81f4a3df15c1b984cab30a181e19029cf6245090bd7778a7bb697": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/knumberknower/knumberknower.gif",
+    "sha256": "4840e0b2adffc98754d51ee20ad677b41e02ddf460f018e497513e5af34a00e7",
+    "credit": "JohnEarnest",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "7663be25d36d057c278ea29f614ccf4a931f82cb57ab7cde0d2ac953932e6c9b": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/dinorun/screenshot.gif",
+    "sha256": "b3c3aa4a77fe9285da4a6240d19aeee2d4240d5d0e712f405d8c2b14cd34a66d",
+    "credit": "Andrezinrc",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "4b6eef53b6261fc57d76766bdd4daa84cba7d715ccf8717b618e747c62a8e132": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/tick/recording.gif",
+    "sha256": "0a544812cf6c3efca09295e0d8036aa2a278e77475db55c05e00a97fb874c33f",
+    "credit": "StanislavDidus",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "271fafca898f34d250c31a076299e6de780372969b58082ac4fcb7da6d934a21": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/mato8/itch-image.png",
+    "sha256": "522de9f55b97f2335a324a9fc10a934c412d09c70cb2bfada412266ce097928c",
+    "credit": "nortti",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  },
+  "70fabd963e66c7a43d3119da72928f256d4d6629d0cbc2fc40b3618af1378300": {
+    "url": "https://raw.githubusercontent.com/JohnEarnest/chip8Archive/761e3ffc63f43e6a849e80714122feff2afca208/src/mrworm/mrworm.gif",
+    "sha256": "897bd09bbdc1464781fb1ca79e0279505731428d158572346e9aca8fce5f6476",
+    "credit": "rmmh",
+    "policy": "Local gallery copy; separate rights review required for publication"
+  }
+}

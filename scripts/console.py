@@ -24,11 +24,21 @@ def backup(base, games=False, phone=True):
     stage = base / "Backups" / ("phone-" + stamp())
     if phone:
         device = Device()
-        if device.shell("cat", REMOTE+"/.retrovault-v1",check=False) or device.shell(f"[ -f {REMOTE}/.retrovault-v1 ] && echo yes",check=False) != "yes":
+        has_chrome = device.shell(f"[ -f {REMOTE}/.retrovault-v1 ] && echo yes",check=False) == "yes"
+        has_native = device.shell("pm","path",NATIVE_PACKAGE,check=False).startswith("package:")
+        if not has_chrome and not has_native:
             raise ValueError("Run Setup on the selected phone first.")
-        stage.mkdir()
-        for folder in ("Saves","SaveStates","Favorites","Configurations","Playlists"):
-            device.call("pull",REMOTE+"/"+folder,stage)
+        stage.mkdir(parents=True, exist_ok=True)
+        if has_chrome:
+            for folder in ("Saves","SaveStates","Favorites","Configurations","Playlists"):
+                device.call("pull",REMOTE+"/"+folder,stage,check=False)
+        if has_native:
+            native_stage = stage / "native"
+            native_stage.mkdir(parents=True, exist_ok=True)
+            out_tar = native_stage / "saves.tar"
+            proc = subprocess.run([str(device.adb), "-s", device.serial, "exec-out", "run-as", NATIVE_PACKAGE, "tar", "-cf", "-", "files/saves", "files/compatibility_profiles.json"], capture_output=True)
+            if proc.returncode == 0 and proc.stdout:
+                out_tar.write_bytes(proc.stdout)
     path = base/"Backups"/("RetroVault-"+stamp()+".zip")
     folders = list(DATA) + (["Games"] if games else [])
     with zipfile.ZipFile(path.with_suffix(".partial"),"x",zipfile.ZIP_DEFLATED) as archive:
@@ -56,7 +66,7 @@ def restore(base, path):
         for entry in entries:
             parts=entry.filename.split("/")
             if (not safe_member(entry) or len(parts)<2 or parts[0] not in ("host","phone")
-                    or parts[1] not in (*DATA,"Games","game-library.json") or "\\" in entry.filename
+                    or parts[1] not in (*DATA,"Games","game-library.json","native") or "\\" in entry.filename
                     or any(not p or p in (".","..") or p.endswith((" ",".")) or Path(p).is_reserved() for p in parts)
                     or entry.filename.casefold() in seen):
                 raise ValueError("Unexpected backup path.")
@@ -79,9 +89,39 @@ def restore(base, path):
     return destination
 
 
+NATIVE_PACKAGE="org.retrovault.console"
+
+def sync_native_imports(base, device):
+    """Keep desktop imports available to the native app in its own external files area."""
+    bundled={g["sha256"] for g in read(ROOT/"library/native-catalog.json",[])}
+    imported=[]
+    dest="/sdcard/Android/data/"+NATIVE_PACKAGE+"/files/desktop"
+    device.shell("mkdir","-p",dest)
+    for ident,game in read(base/"game-library.json",{}).items():
+        if ident in bundled:
+            continue
+        if len(ident)!=64 or any(ch not in "0123456789abcdef" for ch in ident):
+            raise ValueError("Invalid desktop cartridge identity.")
+        rel = game.get("path", f"Games/NES/{ident}.nes")
+        path = base / rel
+        if not path.is_file() or digest(path)!=ident:
+            raise ValueError("A desktop import changed or is missing. Run Game Doctor.")
+        ext = path.suffix.lower()
+        core = game.get("core", "fceumm")
+        if core == "JSNES 3.1.0":
+            core = "fceumm"
+        device.call("push","--sync",path,dest+"/"+ident+ext)
+        imported.append({**game,"path":ident+ext,"desktop":True,"core":core,
+                         "developer":game.get("developer","Local import"),"genre":game.get("genre","Imported"),
+                         "license":game.get("license","User-provided cartridge")})
+    index=LOCAL/"desktop-imports.json"
+    write(index,imported)
+    device.call("push",index,dest+"/catalog.next")
+    device.shell("mv",dest+"/catalog.next",dest+"/catalog.json")
+
 def mirror(device):
     opts=settings()
-    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--fullscreen","--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--no-clipboard-autosync","--max-size=1280","--video-bit-rate=8M","--max-fps=60"]
+    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--fullscreen","--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--shortcut-mod=lalt,lsuper","--no-clipboard-autosync","--max-size=1280","--video-bit-rate=8M","--max-fps=60"]
     audio=opts.get("audio","phone")
     cmd.append("--no-audio" if audio=="phone" else "--audio-source="+audio)
     if "x" in opts:
@@ -104,15 +144,18 @@ def doctor(base):
     failed=[]
     index=read(base/"game-library.json",{})
     for key,game in index.items():
-        path=base/"Games/NES"/(key+".nes")
-        if not path.resolve().is_relative_to(base/"Games/NES") or not path.is_file() or digest(path)!=key:
+        rel=game.get("path","Games/NES/"+key+".nes")
+        path=base/rel
+        if not path.resolve().is_relative_to(base) or not path.is_file() or digest(path)!=key:
             failed.append(game["name"])
-    print(f"{len(index)} indexed cartridges; {len(failed)} missing or changed.")
+    native_cat=read(ROOT/"library/native-catalog.json",[])
+    print(f"{len(index)} desktop-indexed cartridges; {len(native_cat)} curated native catalog titles; {len(failed)} missing or changed.")
     if failed:
         raise ValueError("Repair from your original copy: "+", ".join(failed))
     p=Device().profile()
-    print(p["model"],"Android",p["android"],"Thermal status",p["thermal"])
-    print("Emulator: JSNES 3.1.0 in Android Chrome")
+    has_native=Device().shell("pm","path",NATIVE_PACKAGE,check=False).startswith("package:")
+    print(p["model"],"Android",p["android"],"Thermal status",p["thermal"],"Native host installed:",has_native)
+    print("Emulator:", "LibretroDroid (native) + JSNES 3.1.0 (browser fallback)" if has_native else "JSNES 3.1.0 in Android Chrome")
 
 
 def main():
@@ -127,8 +170,22 @@ def main():
         bridge()
         device=Device()
         profile=device.profile()
+        apk=ROOT/"android/build/outputs/apk/debug/RetroVault-debug.apk"
+        if apk.is_file():
+            device.call("install","-r",apk)
+            sync_native_imports(base,device)
+            device.shell("am","start","-S","-W","-n",NATIVE_PACKAGE+"/.Shelf")
+            write(LOCAL/"installation.json",{"engine":"LibretroDroid 0.13.2 (patched)","bridge":"scrcpy 5.0.1","native_package":NATIVE_PACKAGE,"library":str(base)})
+            print("Native RetroVault console APK installed and launched cleanly.")
+            return
+        if device.shell("pm","path",NATIVE_PACKAGE,check=False).startswith("package:"):
+            sync_native_imports(base,device)
+            device.shell("am","start","-S","-W","-n",NATIVE_PACKAGE+"/.Shelf")
+            write(LOCAL/"installation.json",{"engine":"LibretroDroid 0.13.2 (patched)","bridge":"scrcpy 5.0.1","native_package":NATIVE_PACKAGE,"library":str(base)})
+            print("Native RetroVault console verified on device.")
+            return
         if not device.shell("pm","path","com.android.chrome",check=False):
-            raise ValueError("Android Chrome is required for this edition.")
+            raise ValueError("Android Chrome is required when installing without the native APK.")
         starter(base)
         prepare(base,device)
         sync(base,device)
@@ -151,8 +208,15 @@ def main():
         device=Device()
         prepare(base,device)
         sync(base,device)
+        if device.shell("pm","path",NATIVE_PACKAGE,check=False).startswith("package:"):
+            sync_native_imports(base,device)
     elif args.action=="play":
         device=Device()
+        if device.shell("pm","path",NATIVE_PACKAGE,check=False).startswith("package:"):
+            sync_native_imports(base,device)
+            device.shell("am","start","-n",NATIVE_PACKAGE+"/.Shelf")
+            mirror(device)
+            return
         from phone_web import session
         prepare(base,device)
         sync(base,device)
@@ -162,8 +226,11 @@ def main():
         for path in (list(map(Path,args.paths)) or sorted((base/"Imports").iterdir())):
             print("Indexed:",import_game(base,path)["name"])
         device=Device()
-        prepare(base,device)
-        sync(base,device)
+        if device.shell("pm","path",NATIVE_PACKAGE,check=False).startswith("package:"):
+            sync_native_imports(base,device)
+        else:
+            prepare(base,device)
+            sync(base,device)
     elif args.action=="doctor":
         doctor(base)
     elif args.action=="backup":

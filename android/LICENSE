@@ -1,0 +1,15 @@
+RetroVault Android Console Host (android/)
+Licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+This Android module links Swordfish90/LibretroDroid (GPL-3.0) and bundles
+Libretro emulator cores (GPL-2.0 / GPL-3.0 / MPL-2.0 / MIT). Under the terms
+of the GPL-3.0, the combined Android application source code and binaries are
+distributed under GPL-3.0.
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt
+Upstream LibretroDroid source & license: https://github.com/Swordfish90/LibretroDroid
+Local audio compatibility patch: android/patches/libretrodroid-audio.patch
+
+Standalone Windows host scripts (scripts/, frontend/, tests/, packaging/)
+remain licensed under the MIT License (see root LICENSE), which is compatible
+with GPL-3.0.
