@@ -1,13 +1,30 @@
-# Everyday use
+# User Guide
 
-The shelf opens with the selected game's artwork. Click a cartridge to play. Keyboard focus selects its details. Play game starts fresh; Resume game loads a local state compatible with the current engine. Favorites, history, search and genre filters operate on the real library.
+## Playing on Your Monitor (`Play.bat`)
+Double-click **RetroVault — Play** (or `Play.bat`). RetroVault automatically launches on the phone and opens a fullscreen `scrcpy` window on your selected Windows monitor with keyboard and mouse forwarding (`--keyboard=uhid`, `--mouse=uhid`).
 
-Use Z and X for A and B, arrows for movement, Enter for Start and Shift for Select. Controls also offers WASD. F5 saves, F8 resumes, and Escape saves and returns to the shelf. Alt+F4 closes the Windows mirror. Open Touch controls on the phone for an on-screen pad.
+### Default Controls
+| Key | Action |
+|---|---|
+| Arrow keys (or WASD in Settings) | D-Pad Movement |
+| `Z` / `X` | Action A / Action B |
+| `A` / `S` | X / Y (SNES / Gamepad) |
+| `Q` / `E` | L / R Shoulder Buttons (SNES / GBA) |
+| `Enter` | Start |
+| `Shift` | Select |
+| `F5` / `F8` | Save State / Load State |
+| `F11` | Toggle In-Game HUD / Fullscreen |
+| `Esc` | Exit Game / Return to Console |
 
-ImportGames.bat opens a file picker. Imports support iNES files and ZIPs with one compatible cartridge. Originals remain in place. The library deduplicates by SHA-256. Cartridge info shows the source and license when the game is from the curated catalog. A local import does not imply redistribution rights.
+> **Tip:** Press `Left Alt` or `Win` if `scrcpy` mouse capture is active and you want to release the Windows cursor.
 
-Settings.bat changes Windows display position, library directory, sound output and optional physical screen-off behavior. Changing the library location selects a different collection. Back up before migrating files.
+## PhonePad Wireless Controllers
+1. Open the **PhonePad** tab in RetroVault on your phone or monitor.
+2. Make sure the host phone is connected to Wi-Fi or has a local mobile hotspot active.
+3. Scan the displayed **QR code** with up to four spare smartphones (no app installation needed on controller phones) and enter the **6-digit PIN**.
+4. Each phone automatically binds to Player 1–4 with tactile vibration (`navigator.vibrate`), layout presets (`Standard`, `Left-handed`, `Full keypad`), and live RTT latency telemetry.
 
-Backup.bat snapshots project data and phone project folders. Use `Backup.bat --games` to include cartridges. Restore.bat uses the newest matching archive, or accepts a ZIP path. Conflicting versions remain under Backups/restored-* for review. A compatible recovered host state can be loaded using Resume in a connected session. Browser storage has finite capacity; check save confirmations.
-
-Uninstall.bat removes the checkout's owned shortcuts. The library, phone project files, saves, cached browser data and portable runtime remain available. Delete them manually only after checking the backup.
+## Importing Games & Managing Saves
+- **From Windows:** Run `ImportGames.bat` and select `.nes`, `.sfc`, `.smc`, `.md`, `.gen`, `.sms`, `.a26`, `.gb`, `.gbc`, `.gba`, `.ch8`, or single-ROM `.zip` archives. Originals remain untouched; files are SHA-256 indexed under `RetroVault-Library/Games/<System>/` and synced on next launch.
+- **From Phone (SAF):** Open **Settings -> Import a game folder** and pick any folder on internal storage or SD card. Active ROMs stage automatically into RetroVault's verified POSIX cache.
+- **Backups & Gaming Passport:** Use `Backup.bat` / `Restore.bat` on Windows, or **Settings -> Export / Restore Gaming Passport (`.rvpassport`)** on Android to move saves, favorites, and settings between devices safely.

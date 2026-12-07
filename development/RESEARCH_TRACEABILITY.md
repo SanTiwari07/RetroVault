@@ -1,0 +1,17 @@
+# Research-to-Implementation Traceability Matrix
+
+| Research Recommendation | PRD Req | Implementation Location | Status | Verification Method | Test Evidence |
+|---|---|---|---|---|---|
+| Zero-root in-process `LibretroDroid` host | FR-01 | `android/src/main/java/org/retrovault/console/GameActivity.kt`, `scripts/build_host.py` | Verified | Launch & audit all 6 cores / 9 consoles on `M2101K6I` | `205/205` titles rendered ~60 FPS (`development/GAME_LIBRARY_AUDIT.csv`) |
+| `PhonePad` QR local controller mesh | FR-02 | `android/.../PhonePad.kt`, `android/src/main/assets/pad.html`, `Shelf.kt` | Verified | Live `/pair` + WebSocket input + RTT over Wi-Fi LAN | `player 1` paired, `7.59 ms` avg / `5.03 ms` min RTT (`tests/device_e2e.py`) |
+| Deterministic Hardware Capability Probe | FR-03 | `android/.../Vault.kt`, `scripts/vault.py` | Verified | Inspect `Device Center` & `console.py profile` | Confirmed `M2101K6I`, `SM7150`, `Adreno 618`, `Vulkan 4198400`, `displays=1` |
+| SAF-to-POSIX ROM staging LRU cache | FR-04 | `android/.../Storage.kt` | Verified (staging) | 205 bundled + imported ROMs staged & SHA-256 verified | 144 ROMs cached (116 MiB) in `Device` tab; multi-console magic-byte checks |
+| Audited Legal Starter Vault + Provenance | FR-05 | `library/native-catalog.json`, `scripts/curate_catalog.py`, `scripts/prepare_native.py` | Verified | License & SHA-256 audit + active-viewport artwork check | `205` verified games (`licenseEvidence` + `205/205` authentic PNGs, `0` dups) |
+| `ThermalGuard` headroom & 42°C alert | FR-06 | `android/.../GameActivity.kt`, `Vault.kt` | Verified | `PowerManager` headroom polling + `BatteryManager` telemetry | Continuous `34.8–37.6 °C` monitoring, `Thermal Status: 0` during 205-game audit |
+| Honest Tiered Display Bridge (`scrcpy` + HDMI detect) | FR-07 | `scripts/console.py`, `Vault.kt` | Verified | Host USB bridge + Android external-display count check | `displays=1` reported accurately; `scrcpy --shortcut-mod=lalt,lsuper` configured |
+| 60s Micro-Benchmark Calibration & Profile Export | FR-08 | `android/.../GameActivity.kt`, `Shelf.kt` | Verified | Interactive `Run 60s Calibration` on `M2101K6I` | `3599` samples, `60.10 FPS`, P99 `17.44 ms`, saved grade `Excellent` |
+| Offline Childhood Memory Search (`SQLite FTS4`) | FR-09 | `android/.../CatalogSearch.kt`, `Shelf.kt` | Verified | Offline search query (`space`) on `M2101K6I` | Matched 6 games via title + FTS4 description (`screenshots/phone-search.png`) |
+| Portable Gaming Passport (`.rvpassport`) | FR-10 | `android/.../Passport.kt`, `Shelf.kt` | Implemented | Atomic native save verification + ZIP conflict-isolation helpers | All 9 consoles saved/restored `state-v1`/`battery.sav`; picker export ready |
+| In-app Game Doctor & BIOS/ROM check | FR-11 | `android/.../GameDoctor.kt`, `scripts/console.py` | Verified | Inspect `Game Doctor` panel + run `console.py doctor` | Reports 205 games, 100% art, cores OK, BIOS count, Wi-Fi PhonePad readiness |
+| Console UX Redesign (Charcoal / Off-White / Orange) | PRD §14 | `android/.../Shelf.kt` | Verified | Capture & inspect all UI tabs on `M2101K6I` | Crisp screenshots (`screenshots/phone-*.png`), zero emojis/overlap |
+| Sustainability Reuse Ledger | FR-13 | `android/.../Vault.kt`, `GameDoctor.kt`, `Shelf.kt` | Verified | Verify live `sessionHours` readout (`0.090h`) without fake CO2 math | Surfaces real measured session hours and staged/core hardware health |

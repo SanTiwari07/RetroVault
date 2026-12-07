@@ -1,0 +1,8 @@
+# Known Limitations & Hardware Constraints
+
+1. **No Native DisplayPort Alt Mode on `M2101K6I` (Redmi Note 10 Pro Max):** Hardware USB-C port is USB 2.0 without DP Alt Mode lanes. Direct passive USB-C-to-HDMI cables cannot output video; USB `scrcpy` mirroring via a Windows host is required and works reliably.
+2. **Internal Audio Capture Blocked by Android 13 / MIUI on `M2101K6I`:** `scrcpy` audio forwarding (`AudioRecord` / `PLAYBACK`) is rejected by this handset's OEM policy; audio plays cleanly through the phone speaker or Bluetooth/wired headphones connected to the phone.
+3. **No Root / `uinput` Global Injection:** RetroVault operates strictly without root. `PhonePad` injects inputs directly into the in-process `LibretroDroid` emulation loop rather than into arbitrary external third-party APK emulators.
+4. **Battery Swelling & Thermal Safety:** `ThermalGuard` monitors `BatteryManager.EXTRA_TEMPERATURE`, `ThermalStatus`, and `getThermalHeadroom()` to drop shaders and warn at `>=42°C`, but non-rooted software cannot physically disconnect the PMIC charging circuit or prevent physical Li-ion degradation on neglected batteries.
+5. **Legal Starter Catalog Boundaries:** Only openly licensed or explicitly author-authorized homebrew games are included in the Starter Vault. Commercial copyrighted titles (e.g. *Mario*, *Contra*, *Pokémon*) require users to import their own legally obtained ROM dumps via `ImportGames.bat` or Android SAF.
+6. **Multi-Phone Physical Test Scope:** Automated host-to-phone `PhonePad` WebSocket tests verify real network transport, pairing PIN, player slot assignment, input injection, and disconnect release against the live Redmi host; full two-handset physical testing depends on a second physical phone on the same Wi-Fi network.

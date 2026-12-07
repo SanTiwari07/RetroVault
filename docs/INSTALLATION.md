@@ -1,12 +1,17 @@
 # Installation
 
-Use a writable Windows x64 directory. Extract the complete archive before running its batch files. A data-capable USB cable, Android Chrome, USB debugging authorization and initial internet access are required. The current package uses Windows PowerShell 5.1 and downloads its own Python runtime.
+## Requirements
+- **Windows Host:** 64-bit Windows 10 or 11 (uses embedded Python 3.12.10 + `scrcpy 5.0.1` fetched & SHA-256 verified automatically by Setup).
+- **Android Device:** Any Android 6.0+ (`minSdk 23`, `armeabi-v7a` or `arm64-v8a`) smartphone with **USB debugging** enabled (plus **Install via USB** enabled on MIUI/Xiaomi devices if prompted).
+- **USB Cable:** Data-capable USB cable connecting the phone to the Windows PC.
 
-1. Unlock the target phone, enable USB debugging in Developer options, and accept the computer's RSA prompt. Disconnect other ADB targets.
-2. Run Setup.bat. It verifies pinned downloads, creates the local and phone libraries, profiles the handset and checks the starter game renderer. Keep Chrome visible during the rendering test.
-3. Start Play.bat or the RetroVault — Play desktop shortcut. Enter fullscreen by starting a cartridge. Use Settings.bat to select a different Windows monitor.
-4. Open RetroVault — Games to inspect the actual files. The default is the RetroVault-Library folder under your Windows user profile.
+## First-Time Setup
+1. Unlock your Android phone, enable **Developer options -> USB debugging**, and approve the computer's RSA prompt. Disconnect any extra ADB devices or emulators.
+2. Double-click **`Setup.bat`**.
+   - Verifies pinned `scrcpy 5.0.1` + ADB binaries.
+   - Creates `RetroVault-Library/` and Windows desktop shortcuts (`RetroVault — Play`, `Games`, `Import Games`, `Game Doctor`, `Backup`, `Settings`).
+   - Installs/updates `org.retrovault.console` (`RetroVault` native APK) onto the phone, syncs desktop imports, and verifies device capabilities.
+3. Double-click **`RetroVault — Play`** (or `Play.bat`) to launch RetroVault fullscreen on your monitor.
 
-Setup supports repeated runs. After a dropped download, rerun Setup. A mismatching upstream hash stops installation. Windows security and script execution policies remain under your control.
-
-The USB bridge uses port 18743 on loopback. Close a previous session before starting a new one. Wireless sessions, if manually paired through Android's authenticated wireless debugging, require exactly one connected ADB target. Disconnect and turn off wireless debugging afterward.
+## Standalone / Offline Use
+Once installed, RetroVault runs **100% offline** on the phone—including all 200+ bundled legal games, offline FTS4 childhood memory search, `ThermalGuard`, `.rvpassport` save export, and `PhonePad` local Wi-Fi/hotspot controller pairing.

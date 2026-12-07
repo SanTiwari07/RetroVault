@@ -1,11 +1,30 @@
 # Architecture
 
-Windows batch entry points call Windows PowerShell and a hash-pinned embeddable Python distribution. Runtime code uses the standard library. The host indexes files by SHA-256 and pins one authorized ADB serial in memory per session.
+RetroVault converts a spare Android smartphone into a zero-root, offline-first retro gaming console orchestrated over USB or standalone on-device:
 
-The Windows library lives under the user's profile by default. Setup creates an ownership marker inside the project's Android shared-storage folder. Imports are copied into content-addressed NES files. A project JSON index holds titles and origin metadata. Only project-owned game paths are synchronized.
+```text
++-----------------------------------------------------------------------+
+|  ANDROID CONSOLE HOST (org.retrovault.console, GPL-3.0)               |
+|  - Shelf.kt: Console UI (Home, Library, Classics, PhonePad, Device)   |
+|  - CatalogSearch.kt: Offline SQLite FTS4 memory & metadata search     |
+|  - Storage.kt: SAF folder scanner + SHA-256 POSIX LRU staging cache   |
+|  - GameActivity.kt: LibretroDroid (JNI) + ThermalGuard + PixelCopy    |
+|  - PhonePad.kt: Embedded NanoHTTPD + WebSocket LAN controller server  |
+|  - Passport.kt: .rvpassport save & preference backup/restore          |
+|  - GameDoctor.kt & Vault.kt: SoC probe, calibration, reuse ledger     |
++-------------------+-----------------------------------+---------------+
+                    | USB-C / ADB (scrcpy --keyboard=uhid) | Local Wi-Fi
+                    v                                     v
++-----------------------------------+   +-------------------------------+
+| WINDOWS LAUNCHER & USB BRIDGE     |   | SPARE PHONES (PhonePad)       |
+| - Setup.bat / Play.bat / Import   |   | - Scan QR -> zero-install     |
+| - scrcpy 5.0.1 fullscreen mirror  |   |   browser gamepad (pad.html)  |
+| - Multi-console desktop sync      |   | - 6-digit PIN + 4 player slots|
++-----------------------------------+   +-------------------------------+
+```
 
-A loopback HTTP service exposes a closed list of dashboard assets, indexed cartridges and versioned saves. ADB maps the phone's loopback port to Windows. The Android browser runs JSNES, draws video and mixes audio. scrcpy mirrors that display and forwards physical HID input. The service worker caches the shelf and starter content for offline use. Clearing Android browser storage removes cached play data.
-
-Save keys include the ROM hash and engine version. The phone keeps a local state and posts a separate immutable version to the host during connected sessions. Favorites and history create recoverable host snapshots. Restore extracts to a new directory and merges missing files only. A backup contains the host library settings and data folders selected by the backup routine. Machine-specific monitor options and access keys stay in the checkout's private local directory.
-
-The native RetroArch experiment is recorded in the test report. The current installer uses the phone-browser route for all supported targets. This choice avoids native APK installation on the Xiaomi that rejected it.
+## Key Architectural Decisions
+1. **In-Process Emulation (`LibretroDroid` 0.13.2 + OpenSL ES patch):** Hosts Libretro cores (`fceumm`, `mgba`, `jaxe`, `snes9x2010`, `picodrive`, `stella2014`) inside `RetroVault` rather than shelling out to external APKs, enabling rootless multi-player `PhonePad` input routing, atomic `.sav`/state saves, and real-time shader stepping.
+2. **Tiered Display Bridging:** Honors hardware reality (`M2101K6I` Redmi Note 10 Pro Max lacks DisplayPort Alt Mode). Secondary HDMI displays are supported where hardware provides them, while non-DP devices mirror reliably over USB via `scrcpy 5.0.1` (`--keyboard=uhid`, `--mouse=uhid`, `--shortcut-mod=lalt,lsuper`).
+3. **SAF-to-POSIX Staging Cache (`Storage.kt`):** Android 11+ `content://` URIs are scanned once and active ROMs are verified by SHA-256 and staged into app-private `cacheDir/roms` under a 160 MiB LRU budget.
+4. **Browser Fallback Preserved:** `scripts/phone_web.py` and `frontend/` retain the JSNES 3.1.0 Chrome loopback workflow for devices without the native APK installed.

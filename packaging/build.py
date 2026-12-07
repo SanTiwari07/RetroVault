@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"dist"
-NAME="RetroVault-v0.1.0-Windows.zip"
+NAME="RetroVault-v0.2.0-Windows.zip"
 BLOCKED={".nes",".so",".apk",".zip",".sav",".srm",".lnk",".exe"}
 PRIVATE={"local","downloads","runtime","RetroVault-Library","dist",".git"}
 

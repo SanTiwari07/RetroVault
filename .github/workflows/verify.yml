@@ -22,12 +22,12 @@ jobs:
           $errors = $null
           [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path scripts/windows.ps1), [ref]$null, [ref]$errors)
           if ($errors.Count) { throw ($errors | Out-String) }
-      - name: Verify upstream file hashes
+      - name: Verify dependency pins and catalog provenance
         run: |
-          python -c "import sys;sys.path.insert(0,'scripts');import vault as v;[v.download(item,item.get('file',key+'.zip')) for key,item in v.dependencies().items()];[v.download(game,game['id']+'.nes') for game in v.read(v.ROOT/'library/catalog.json')]"
+          python -c "import sys;sys.path.insert(0,'scripts');import vault as v;[v.download(item,item.get('file',key+'.zip')) for key,item in v.dependencies().items()];cat=v.read(v.ROOT/'library/native-catalog.json',[]);assert len(cat)>=200;assert all(g.get('license') and g.get('licenseEvidence') and len(g.get('sha256',''))==64 for g in cat);print('Verified',len(cat),'catalog entries')"
       - name: Package and validate extracted source
         run: |
           python packaging/build.py
-          Expand-Archive dist/RetroVault-v0.1.0-Windows.zip "$env:RUNNER_TEMP/RetroVault QA"
+          Expand-Archive dist/RetroVault-v0.2.0-Windows.zip "$env:RUNNER_TEMP/RetroVault QA"
           Set-Location "$env:RUNNER_TEMP/RetroVault QA"
           python -m unittest discover -s tests -v

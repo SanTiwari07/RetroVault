@@ -82,5 +82,28 @@ class LibraryTests(unittest.TestCase):
         vault.write(dest,records)
         self.assertEqual(vault.read(dest),records)
 
+    def test_multiconsole_imports_and_native_catalog(self):
+        gb=b"\x00"*0x104+bytes.fromhex("ceed6666")+b"\x00"*0x100
+        gb_path=self.root/"demo.gb"
+        gb_path.write_bytes(gb)
+        rec=vault.import_game(self.base,gb_path)
+        self.assertEqual(rec["platform"],"GameBoy")
+        self.assertEqual(rec["core"],"mgba")
+
+        sfc_path=self.root/"demo.sfc"
+        sfc_path.write_bytes(b"\x00"*32768)
+        rec_snes=vault.import_game(self.base,sfc_path)
+        self.assertEqual(rec_snes["platform"],"SNES")
+        self.assertEqual(rec_snes["core"],"snes9x2010")
+
+        cat=vault.read(vault.ROOT/"library/native-catalog.json",[])
+        self.assertGreaterEqual(len(cat),200)
+        shas=[g["sha256"] for g in cat]
+        self.assertEqual(len(shas),len(set(shas)))
+        for g in cat:
+            self.assertIsInstance(g.get("developer"),str)
+            self.assertTrue(g.get("license"))
+            self.assertTrue(g.get("licenseEvidence"))
+
 
 if __name__=="__main__":unittest.main()

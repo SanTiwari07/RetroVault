@@ -1,15 +1,13 @@
 # Troubleshooting
 
 | Symptom | Recovery |
-| --- | --- |
-| Unauthorized or missing phone | Unlock normally, connect a data cable and approve the RSA prompt. Run GameDoctor.bat |
-| Multiple targets | Disconnect the other device or emulator. Retry |
-| APK install rejected | The current phone-browser edition uses Chrome and needs no RetroArch installation |
-| Audio forwarding fails | Select phone output in Settings. The Xiaomi test device rejected Android audio capture |
-| Mirror window closes | Check the USB connection and the private mirror report, then rerun Play |
-| No local server connection | Close the previous RetroVault session. If a crash left the project's reverse rule active, confirm ownership with ADB reverse --list and remove only tcp:18743 |
-| Checksum mismatch | Keep the old verified cache. Investigate upstream before updating the pin |
-| Missing save | Check the correct game hash and JSNES version. Inspect SaveStates and the recovery directory |
-| Control focus is lost | Click the mirror window. UHID captures the mouse for the phone. Use scrcpy's left Alt or Windows key to toggle capture |
-| Android blocks fullscreen or audio | Click Play game inside the dashboard. Browser fullscreen and audio can require a user gesture |
-| A local cartridge fails to run | Check header integrity, mapper support and your source. Keep the original. Game Doctor verifies hashes |
+|---|---|
+| `INSTALL_FAILED_USER_RESTRICTED` on Xiaomi/MIUI | Unlock the phone, enable **Developer options -> Install via USB**, and tap **Install** on the MIUI prompt when `Setup.bat` runs. |
+| Unauthorized or missing phone | Unlock the phone, connect a data-capable USB cable, approve the RSA prompt, and run `GameDoctor.bat`. |
+| Multiple ADB targets error | Disconnect other physical Android phones or running emulators and retry. |
+| No HDMI video over USB-C cable | Budget and mid-range phones (including `M2101K6I` Redmi Note 10 Pro Max) lack DisplayPort Alt Mode hardware. Use `Play.bat` (`scrcpy` USB bridge) to display fullscreen on your monitor. |
+| No audio on Windows PC during `scrcpy` | Android 13 / MIUI on `M2101K6I` restricts internal `AudioRecord` capture. Audio plays directly from the phone speaker or headphones; keep `audio: phone` in `Settings.bat`. |
+| PhonePad shows "Connect to Wi-Fi or enable a local hotspot" | Turn on Wi-Fi or enable the phone's portable Wi-Fi hotspot (internet access is not required), then tap **Open / Refresh PIN**. |
+| `ThermalGuard` warm banner appears (`>=42°C`) | Pause gameplay to let the battery cool. Enabling `--turn-screen-off` in `Settings.bat` while using `Play.bat` reduces heat significantly. |
+| Cursor captured by mirror window | Press `Left Alt` or `Win` to toggle UHID mouse capture in `scrcpy`. |
+| A local import fails validation | Confirm the file extension and ROM header integrity (`NES\x1a`, GB Nintendo logo bytes, GBA header byte, etc.) and run `GameDoctor.bat`. |

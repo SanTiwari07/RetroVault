@@ -1,25 +1,13 @@
-# A second life for a phone and a shelf for its owner
+# Product Direction
 
-The first user is someone with a retired Android phone, a Windows monitor, and a handful of games they want to play again. Their first success is recognizing a game, pressing Play, and getting back to it tomorrow.
+RetroVault is a **zero-root, hardware-aware, multi-phone retro gaming console** designed to rescue forgotten Android smartphones from drawers without requiring new dedicated gaming hardware.
 
-## Where RetroVault adds value
+## Core Differentiators
 
-RetroArch supplies a rich emulation frontend. Pegasus organizes collections into themed interfaces. Lemuroid integrates multiple systems on Android. scrcpy mirrors and controls a device. RetroVault combines the host and phone workflows around the same physical collection. The Windows folder, Android game selection and recovery copy have the same cartridge identity.
+1. **PhonePad Local Wireless Controller Mesh:** Any spare smartphone on the same Wi-Fi or mobile hotspot scans the host QR code and connects as Player 1–4 in a mobile browser—no extra controller hardware, no second app install, and no root `uinput` hacks.
+2. **Hardware Intelligence Engine & ThermalGuard:** Automatically detects SoC, ABI, RAM, GLES/Vulkan, display paths, battery temperature, and `PowerManager.getThermalHeadroom()`. Offers a 60-second frame-time calibration (`P50`/`P95`/`P99`) and drops optional CRT shaders or warns at `>=42°C`.
+3. **Turnkey Legal Multi-Console Starter Vault & SAF Staging:** Bundles 200+ license-audited open-source/homebrew games across NES, SNES, Sega Genesis, Sega Master System, Atari 2600, Game Boy, GBC, GBA, and CHIP-8 with authentic framebuffer artwork, offline FTS4 childhood memory search, and SHA-256 POSIX ROM staging.
 
-The scope makes three product promises measurable.
-
-| Promise | What the user sees | Evidence required |
-| --- | --- | --- |
-| I can repurpose this particular phone | Local hardware report, a rendering check, a working input path | Two games launch on the phone and respond to computer input |
-| I understand what I own | Shelf, licensed starter metadata, locally imported cartridges and content hashes | No metadata-only entries in the playable shelf |
-| I can take my progress with me | Per-cartridge resume and versioned backups in a normal folder | A saved state loads and a conflicting file survives restore |
-
-## Interaction design
-
-The artwork and selected game occupy the first view. The primary action changes to Resume when the current engine has a locally saved state. Cartridge info keeps license and recovery details one click away. The numbered Classic list offers a compact alternative for a larger shelf. The supplied controller mark connects the project's banner, Windows shortcuts and dashboard.
-
-The two starter sleeves are original illustrations. An imported cartridge gets a neutral sleeve until artwork support expands. A small library should look intentional even when it contains just one game.
-
-## Next validation
-
-Observe a first-time user selecting a cartridge from across a room, finding Resume after reconnecting, and recovering progress after changing computers. Time those tasks and record missed focus transitions. Hardware tiers, wider console support and visual effects should follow measured demand and safe device results.
+## Honest Boundaries
+- RetroVault never ships unauthorized copyrighted commercial ROMs or proprietary publisher box art. Users import legally owned files via `ImportGames.bat` or Android SAF.
+- Software cannot enable wired HDMI on smartphones lacking DisplayPort Alt Mode hardware; USB `scrcpy` bridging to a Windows monitor fills that gap cleanly.
