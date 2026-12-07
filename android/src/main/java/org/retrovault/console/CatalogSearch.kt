@@ -19,10 +19,10 @@ data class SearchHit(
  * Offline SQLite FTS4 search over installed legal games plus a clearly separated
  * historical memory reference guide (never links to unauthorized downloads).
  */
-class CatalogSearch(context: Context) : SQLiteOpenHelper(context, "retrovault_catalog.db", null, 1) {
+class CatalogSearch(private val appContext: Context) : SQLiteOpenHelper(appContext, "retrovault_catalog.db", null, 2) {
 
     override fun onCreate(db: SQLiteDatabase) {
-        db.execSQL("CREATE VIRTUAL TABLE IF NOT EXISTS games_fts USING fts4(sha256, name, platform, genre, developer, description)")
+        db.execSQL("CREATE VIRTUAL TABLE IF NOT EXISTS games_fts USING fts4(sha256, name, platform, genre, developer, collections, franchise, description)")
     }
 
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
@@ -36,14 +36,18 @@ class CatalogSearch(context: Context) : SQLiteOpenHelper(context, "retrovault_ca
         db.beginTransaction()
         try {
             db.delete("games_fts", null, null)
-            val stmt = db.compileStatement("INSERT INTO games_fts(sha256, name, platform, genre, developer, description) VALUES (?, ?, ?, ?, ?, ?)")
+            val stmt = db.compileStatement("INSERT INTO games_fts(sha256, name, platform, genre, developer, collections, franchise, description) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
             for (g in games) {
+                val cols = Vault.collectionsOf(g).joinToString(" ")
+                val playersText = if (g.optInt("players", 1) > 1) "multiplayer ${g.optInt("players")} player" else ""
                 stmt.bindString(1, g.optString("sha256"))
                 stmt.bindString(2, g.optString("name"))
                 stmt.bindString(3, g.optString("platform"))
                 stmt.bindString(4, g.optString("genre"))
                 stmt.bindString(5, g.optString("developer"))
-                stmt.bindString(6, g.optString("description"))
+                stmt.bindString(6, cols)
+                stmt.bindString(7, g.optString("franchise"))
+                stmt.bindString(8, (g.optString("description") + " " + playersText).trim())
                 stmt.executeInsert()
                 stmt.clearBindings()
             }
@@ -73,12 +77,13 @@ class CatalogSearch(context: Context) : SQLiteOpenHelper(context, "retrovault_ca
             }
         }
 
-        // Fallback/boost substring match for single chars or partial words
+        // Fallback/boost substring match for single chars, collections, or partial words
+        val qLow = q.lowercase()
         for (g in games) {
             val id = g.optString("sha256")
             if (id in matchedIds) continue
-            val hay = listOf("name", "platform", "genre", "developer", "description").joinToString(" ") { g.optString(it) }.lowercase()
-            if (hay.contains(q.lowercase()) || (tokens.isNotEmpty() && tokens.any { hay.contains(it) })) {
+            val hay = (listOf("name", "platform", "genre", "developer", "franchise", "description").map { g.optString(it) } + Vault.collectionsOf(g)).joinToString(" ").lowercase()
+            if (hay.contains(qLow) || (tokens.isNotEmpty() && tokens.any { hay.contains(it) })) {
                 matchedIds.add(id)
             }
         }
@@ -87,12 +92,31 @@ class CatalogSearch(context: Context) : SQLiteOpenHelper(context, "retrovault_ca
             SearchHit(it, it.optString("name"), it.optString("platform"), it.optString("genre"), it.optString("description"), true)
         }.toMutableList()
 
+        // Append separated franchise / 999-in-1 reference entries (awaiting legal import vs unsupported platform)
+        val installedTitles = games.map { it.optString("name").lowercase() }.toSet()
+        for (ref in Vault.franchise(appContext)) {
+            val title = ref.optString("name")
+            if (title.lowercase() in installedTitles) continue
+            val hay = (listOf("name", "franchise", "platform", "genre", "description").map { ref.optString(it) } + Vault.collectionsOf(ref)).joinToString(" ").lowercase()
+            val matches = hay.contains(qLow) || (tokens.isNotEmpty() && tokens.all { hay.contains(it) })
+            if (matches) {
+                val supported = ref.optBoolean("supported", false)
+                val plat = ref.optString("platform")
+                val hint = if (supported) {
+                    "Awaiting Legal Import ($plat) — import your own legal cartridge via Settings > Import a game folder."
+                } else {
+                    "Unsupported Platform ($plat) — reference catalog only; emulator core excluded."
+                }
+                hits.add(SearchHit(null, title, plat, ref.optString("genre"), ref.optString("description"), false, hint))
+            }
+        }
+
         // Append discovery-only historical clues cleanly separated when query resembles memory keywords
         if (tokens.isNotEmpty()) {
             for (ref in historicalMemories) {
                 val score = tokens.count { ref.searchText.contains(it) }
-                val alreadyInstalled = games.any { it.optString("name").contains(ref.title, ignoreCase = true) }
-                if (score >= 2 && !alreadyInstalled) {
+                val alreadyListed = hits.any { it.title.equals(ref.title, ignoreCase = true) }
+                if (score >= 2 && !alreadyListed) {
                     hits.add(
                         SearchHit(
                             game = null,

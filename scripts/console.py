@@ -118,10 +118,20 @@ def sync_native_imports(base, device):
     write(index,imported)
     device.call("push",index,dest+"/catalog.next")
     device.shell("mv",dest+"/catalog.next",dest+"/catalog.json")
+    covers_dir = base / "Artwork/Covers"
+    if covers_dir.is_dir():
+        art_dest = "/sdcard/Android/data/"+NATIVE_PACKAGE+"/files/artwork"
+        device.shell("mkdir","-p",art_dest)
+        for png in sorted(covers_dir.glob("*.png")):
+            device.call("push","--sync",png,art_dest+"/"+png.name)
 
 def mirror(device):
     opts=settings()
-    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--fullscreen","--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--shortcut-mod=lalt,lsuper","--no-clipboard-autosync","--max-size=1280","--video-bit-rate=8M","--max-fps=60"]
+    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--shortcut-mod=lalt,lsuper","--no-clipboard-autosync",f"--max-size={int(opts.get('max_size',1280))}",f"--video-bit-rate={opts.get('bit_rate','8M')}",f"--max-fps={int(opts.get('max_fps',60))}"]
+    if opts.get("fullscreen", True):
+        cmd.append("--fullscreen")
+    if opts.get("orientation"):
+        cmd.append("--orientation="+str(opts["orientation"]))
     audio=opts.get("audio","phone")
     cmd.append("--no-audio" if audio=="phone" else "--audio-source="+audio)
     if "x" in opts:
@@ -170,8 +180,15 @@ def main():
         bridge()
         device=Device()
         profile=device.profile()
-        apk=ROOT/"android/build/outputs/apk/debug/RetroVault-debug.apk"
-        if apk.is_file():
+        apk = next((p for p in [
+            ROOT / "dist/RetroVault-v0.3.0-Complete-release.apk",
+            ROOT / "dist/RetroVault-v0.3.0-Core-arm64-release.apk",
+            ROOT / "android/build/outputs/apk/complete/release/RetroVault-complete-release.apk",
+            ROOT / "android/build/outputs/apk/core/release/RetroVault-core-release.apk",
+            ROOT / "android/build/outputs/apk/complete/debug/RetroVault-complete-debug.apk",
+            ROOT / "android/build/outputs/apk/debug/RetroVault-debug.apk",
+        ] if p.is_file()), None)
+        if apk is not None:
             device.call("install","-r",apk)
             sync_native_imports(base,device)
             device.shell("am","start","-S","-W","-n",NATIVE_PACKAGE+"/.Shelf")

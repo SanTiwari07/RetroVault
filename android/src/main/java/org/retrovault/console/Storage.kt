@@ -11,7 +11,7 @@ import java.security.MessageDigest
 import java.util.Locale
 
 object Storage {
-    private const val LIMIT = 32L * 1024 * 1024
+    private const val LIMIT = 64L * 1024 * 1024
     private const val BUDGET = 160L * 1024 * 1024
     private val formats = mapOf(
         "nes" to ("NES" to "fceumm"),
@@ -25,8 +25,31 @@ object Storage {
         "gb" to ("GameBoy" to "mgba"),
         "gbc" to ("GameBoyColor" to "mgba"),
         "gba" to ("GameBoyAdvance" to "mgba"),
-        "ch8" to ("CHIP-8" to "jaxe")
+        "ch8" to ("CHIP-8" to "jaxe"),
+        "cue" to ("PlayStation1" to "pcsx_rearmed"),
+        "pbp" to ("PlayStation1" to "pcsx_rearmed"),
+        "chd" to ("PlayStation1" to "pcsx_rearmed")
     )
+
+    private fun normalizeTitle(raw: String): String = raw
+        .substringBeforeLast('.')
+        .replace(Regex("\\([^)]*\\)|\\[[^]]*]"), " ")
+        .lowercase(Locale.ROOT)
+        .replace(Regex("[^a-z0-9]+"), " ")
+        .trim()
+
+    fun matchFranchise(c: Context, filename: String, platform: String): JSONObject? {
+        val norm = normalizeTitle(filename)
+        if (norm.isBlank()) return null
+        return Vault.franchise(c).firstOrNull { entry ->
+            if (!entry.optBoolean("supported")) return@firstOrNull false
+            if (entry.optString("platform") != platform) return@firstOrNull false
+            val titleNorm = normalizeTitle(entry.optString("name"))
+            if (norm == titleNorm) return@firstOrNull true
+            val aliases = entry.optJSONArray("aliases")
+            aliases != null && (0 until aliases.length()).any { normalizeTitle(aliases.optString(it)) == norm }
+        }
+    }
 
     private fun sha(bytes: ByteArray) = bytes.joinToString("") { "%02x".format(it.toInt() and 255) }
 
@@ -39,7 +62,7 @@ object Storage {
                 val n = src.read(buf)
                 if (n < 0) break
                 total += n
-                require(total <= LIMIT) { "Cartridge exceeds 32 MiB" }
+                require(total <= LIMIT) { "Cartridge exceeds 64 MiB" }
                 md.update(buf, 0, n)
                 out.write(buf, 0, n)
             }
@@ -94,6 +117,8 @@ object Storage {
                             val hasSega = count >= 0x110 && String(header, 0x100, 4, Charsets.US_ASCII) == "SEGA"
                             if (!hasSega && size in listOf(2048L, 4096L, 8192L, 16384L, 32768L, 65536L)) {
                                 fmt = "Atari2600" to "stella2014"
+                            } else if (!hasSega && size >= 2L * 1024 * 1024) {
+                                fmt = "PlayStation1" to "pcsx_rearmed"
                             }
                         }
                         val valid = when (ext) {
@@ -104,21 +129,33 @@ object Storage {
                             "md", "gen", "bin" -> size >= 2048
                             "sms" -> size >= 8192
                             "a26" -> size in listOf(2048L, 4096L, 8192L, 16384L, 32768L, 65536L)
+                            "cue", "pbp", "chd" -> size >= 32
                             else -> size in 2..65024
                         }
                         if (valid) {
-                            games[id] = JSONObject()
+                            val matched = matchFranchise(c, name, fmt.first)
+                            val obj = JSONObject()
                                 .put("sha256", id)
                                 .put("path", "$id.$ext")
                                 .put("uri", uri.toString())
                                 .put("size", size)
-                                .put("name", name.substringBeforeLast('.'))
+                                .put("name", matched?.optString("name")?.ifBlank { null } ?: name.substringBeforeLast('.'))
                                 .put("platform", fmt.first)
                                 .put("core", fmt.second)
-                                .put("genre", "Imported")
-                                .put("developer", "Local import")
+                                .put("genre", matched?.optString("genre")?.ifBlank { null } ?: "Imported")
+                                .put("developer", "User legal import")
                                 .put("license", "User-provided cartridge")
-                                .put("description", "User-imported ${fmt.first} ROM from local storage.")
+                                .put("players", matched?.optInt("players", 1) ?: 1)
+                                .put("description", matched?.optString("description")?.ifBlank { null } ?: "User-imported ${fmt.first} ROM from local storage.")
+                            if (matched != null) {
+                                obj.put("franchise", matched.optString("franchise"))
+                                obj.put("franchiseId", matched.optString("id"))
+                                obj.put("legalImportMatched", true)
+                                matched.optJSONArray("collections")?.let { obj.put("collections", it) }
+                            } else {
+                                obj.put("collections", JSONArray(listOf("Childhood Classics")))
+                            }
+                            games[id] = obj
                         }
                     } finally {
                         tmp.delete()

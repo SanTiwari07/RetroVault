@@ -1,18 +1,120 @@
-<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>RetroVault PhonePad</title>
-<style>*{box-sizing:border-box}body{color:#f6eee4;background:#24201d;font:18px system-ui;margin:1rem}button,input,select{font:inherit;color:inherit;background:#433a33;border:1px solid #84766a;border-radius:8px;padding:.65em}#keys{display:grid;grid-template-columns:repeat(4,1fr);gap:.35em;touch-action:none;user-select:none}#keys button{height:14vh}button.on{background:#ae4d22}small{margin-left:1em}</style>
-<h2>PhonePad</h2><form><label>Host PIN <input inputmode="numeric" maxlength="6" size="6" required pattern="[0-9]{6}"></label> <button>Pair</button></form>
-<p role="status" id="status">Enter the six digits shown on RetroVault.</p><section hidden><select aria-label="Layout"><option>Standard</option><option>Left-handed</option><option>Full keypad</option></select><small id="lag"></small><p id="keys"></p></section>
+<!doctype html>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>RetroVault PhonePad</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { color: #f3eee5; background: #1a1918; font: 16px system-ui, sans-serif; margin: 14px; }
+  h2 { margin: 0 0 8px 0; font-size: 20px; letter-spacing: .02em; }
+  button, input, select { font: inherit; color: #f3eee5; background: #2d2a27; border: 1px solid #48423c; border-radius: 8px; padding: .55em .8em; }
+  button.primary { background: #d95d24; border-color: #d95d24; font-weight: 600; }
+  #keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; touch-action: none; user-select: none; margin-top: 10px; }
+  #keys button { min-height: 68px; font-weight: 600; }
+  button.on { background: #d95d24; border-color: #ff8e59; color: #fff; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+  .pill { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: #262422; border: 1px solid #3c3732; color: #aea498; }
+</style>
+<h2>RetroVault PhonePad</h2>
+<form class="bar">
+  <label>Host PIN <input inputmode="numeric" maxlength="6" size="7" required pattern="[0-9]{6}" placeholder="6 digits"></label>
+  <button class="primary">Pair</button>
+</form>
+<p role="status" id="status" class="pill" style="display:inline-block">Enter the six-digit PIN displayed on RetroVault.</p>
+<section hidden>
+  <div class="bar">
+    <select aria-label="Layout" id="layout">
+      <option value="std">NES / Arcade</option>
+      <option value="snes">SNES / GBA (L/R)</option>
+      <option value="left">Left-Handed</option>
+      <option value="full">Full 16-Key</option>
+    </select>
+    <span class="pill" id="lag">Measuring link...</span>
+    <button type="button" id="relBtn">Release All</button>
+  </div>
+  <div id="keys"></div>
+</section>
 <script>
-const form=document.querySelector('form'),controls=document.querySelector('section'),statusLine=document.querySelector('#status'),keys=document.querySelector('#keys'),layout=document.querySelector('select');
-let ws,url,until=0,pingAt=0,timer,identity='';
+const form=document.querySelector('form'),controls=document.querySelector('section'),statusLine=document.querySelector('#status'),keysEl=document.querySelector('#keys'),layout=document.querySelector('#layout'),lagEl=document.querySelector('#lag');
+let ws,url,until=0,timer,identity='',seq=0;
+const pingMap=new Map(),samples=[];
 const labels=['Up','Down','Left','Right','A','B','X','Y','Start','Select','L','R','L2','R2','L3','R3'];
+const presets={
+  std:[2,0,1,3,6,7,5,4,9,8],
+  snes:[10,0,1,11,2,3,6,7,5,4,9,8],
+  left:[4,5,0,1,6,7,2,3,8,9],
+  full:labels.map((_,i)=>i)
+};
 const held=new Map();
-function release(){held.clear();keys.querySelectorAll('.on').forEach(b=>b.classList.remove('on'));if(ws?.readyState===1)ws.send('release')}
-function render(){release();keys.replaceChildren();const order=layout.selectedIndex===2?labels.map((_,i)=>i):layout.selectedIndex===1?[4,5,0,1,6,7,2,3,8,9]:[2,0,1,3,6,7,5,4,9,8];
-for(const i of order){const b=document.createElement('button');b.textContent=labels[i];keys.append(b);b.onpointerdown=e=>{e.preventDefault();if(ws?.readyState!==1)return;b.setPointerCapture(e.pointerId);held.set(e.pointerId,i);b.classList.add('on');ws.send('d '+i);navigator.vibrate?.(8)};
-b.onpointerup=b.onpointercancel=b.onlostpointercapture=e=>{if(!held.delete(e.pointerId)||[...held.values()].includes(i))return;b.classList.remove('on');if(ws?.readyState===1)ws.send('u '+i)}}}
-layout.onchange=render;window.onblur=release;document.onvisibilitychange=()=>{if(document.hidden)release()};
-function connect(){ws=new WebSocket(url);ws.onmessage=e=>{if(e.data==='pong')document.querySelector('#lag').textContent=Math.round(performance.now()-pingAt)+' ms RTT';else if(e.data.startsWith('player ')){identity=e.data;statusLine.textContent='Connected · '+identity;form.hidden=true;controls.hidden=false;render();until=0;clearInterval(timer);timer=setInterval(()=>{if(ws.readyState===1){pingAt=performance.now();ws.send('ping')}},1500)}};
-ws.onclose=e=>{release();clearInterval(timer);controls.hidden=true;until ||= Date.now()+25000;if(e.code!==1008 && Date.now()<until){statusLine.textContent='Reconnecting…';setTimeout(connect,750)}else{form.hidden=false;statusLine.textContent='Disconnected. Open pairing on the host.'}}}
-form.onsubmit=async e=>{e.preventDefault();try{const r=await fetch('/pair',{method:'POST',headers:{'X-RetroVault-PIN':form.querySelector('input').value}});const text=await r.text();if(!r.ok)throw Error(text);url=text;until=0;connect()}catch(err){statusLine.textContent=err.message}};
+function release(){held.clear();keysEl.querySelectorAll('.on').forEach(b=>b.classList.remove('on'));if(ws?.readyState===1)ws.send('release')}
+document.querySelector('#relBtn').onclick=release;
+function render(){
+  release();
+  keysEl.replaceChildren();
+  const order=presets[layout.value]||presets.std;
+  for(const i of order){
+    const b=document.createElement('button');
+    b.type='button';
+    b.textContent=labels[i];
+    b.onpointerdown=e=>{
+      e.preventDefault();
+      if(ws?.readyState!==1)return;
+      b.setPointerCapture(e.pointerId);
+      held.set(e.pointerId,i);
+      b.classList.add('on');
+      ws.send('d '+i);
+      navigator.vibrate?.(8);
+    };
+    b.onpointerup=b.onpointercancel=b.onlostpointercapture=e=>{
+      if(!held.delete(e.pointerId)||[...held.values()].includes(i))return;
+      b.classList.remove('on');
+      if(ws?.readyState===1)ws.send('u '+i);
+    };
+    keysEl.append(b);
+  }
+}
+layout.onchange=render;
+window.onblur=release;
+document.onvisibilitychange=()=>{if(document.hidden)release()};
+function qualityLabel(ms){return ms<15?'Excellent':ms<40?'Good':'High Lag'}
+function connect(){
+  ws=new WebSocket(url);
+  ws.onmessage=e=>{
+    if(e.data==='pong'||e.data.startsWith('pong:')){
+      const k=e.data.startsWith('pong:')?e.data.slice(5):'last';
+      const sent=pingMap.get(k);
+      if(sent!==undefined){
+        pingMap.delete(k);
+        const rtt=performance.now()-sent;
+        samples.push(rtt);if(samples.length>20)samples.shift();
+        const avg=samples.reduce((a,b)=>a+b,0)/samples.length;
+        lagEl.textContent=`${Math.round(rtt)} ms (avg ${avg.toFixed(1)} ms · ${qualityLabel(avg)})`;
+      }
+    } else if(e.data.startsWith('player ')){
+      identity=e.data;
+      statusLine.textContent='Connected · '+identity;
+      form.hidden=true;controls.hidden=false;render();until=0;
+      clearInterval(timer);
+      timer=setInterval(()=>{
+        if(ws.readyState===1){const id=String(++seq);pingMap.set(id,performance.now());ws.send('ping:'+id)}
+      },1200);
+    }
+  };
+  ws.onclose=e=>{
+    release();clearInterval(timer);controls.hidden=true;
+    until ||= Date.now()+25000;
+    if(e.code!==1008 && Date.now()<until){
+      statusLine.textContent='Reconnecting…';setTimeout(connect,750);
+    } else {
+      form.hidden=false;statusLine.textContent=e.reason||'Disconnected. Open pairing on the host.';
+    }
+  };
+}
+form.onsubmit=async e=>{
+  e.preventDefault();
+  try{
+    const r=await fetch('/pair',{method:'POST',headers:{'X-RetroVault-PIN':form.querySelector('input').value.trim()}});
+    const text=await r.text();
+    if(!r.ok)throw Error(text);
+    url=text;until=0;connect();
+  }catch(err){statusLine.textContent=err.message;}
+};
 </script>

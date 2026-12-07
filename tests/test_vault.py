@@ -97,13 +97,41 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(rec_snes["core"],"snes9x2010")
 
         cat=vault.read(vault.ROOT/"library/native-catalog.json",[])
-        self.assertGreaterEqual(len(cat),200)
+        self.assertGreaterEqual(len(cat),250)
         shas=[g["sha256"] for g in cat]
         self.assertEqual(len(shas),len(set(shas)))
         for g in cat:
             self.assertIsInstance(g.get("developer"),str)
             self.assertTrue(g.get("license"))
             self.assertTrue(g.get("licenseEvidence"))
+            self.assertIsInstance(g.get("collections"),list)
+
+    def test_franchise_auto_match_and_ps1_import(self):
+        nes_hdr = b"NES\x1a" + bytes([2, 1]) + b"\x00" * 10
+        nes_rom = nes_hdr + b"\x00" * (2 * 16384 + 8192)
+        mario = self.root / "Super Mario Bros (USA) [!].nes"
+        mario.write_bytes(nes_rom)
+        rec = vault.import_game(self.base, mario)
+        self.assertEqual(rec["name"], "Super Mario Bros.")
+        self.assertEqual(rec.get("franchise"), "Mario Universe")
+        self.assertIn("Mario Universe", rec.get("collections", []))
+        self.assertTrue(rec.get("legalImportMatched"))
+
+        contra_rom = nes_hdr + b"\x01" * (2 * 16384 + 8192)
+        contra = self.root / "Contra (U).nes"
+        contra.write_bytes(contra_rom)
+        rec_c = vault.import_game(self.base, contra)
+        self.assertEqual(rec_c["name"], "Contra")
+        self.assertEqual(rec_c.get("franchise"), "Contra Collection")
+
+        cue = self.root / "Homebrew Disc.cue"
+        cue.write_bytes(b'FILE "Homebrew Disc.bin" BINARY\n  TRACK 01 MODE2/2352\n')
+        rec_ps1 = vault.import_game(self.base, cue)
+        self.assertEqual(rec_ps1["platform"], "PlayStation1")
+        self.assertEqual(rec_ps1["core"], "pcsx_rearmed")
+
+        fr = vault.read(vault.ROOT / "library/franchise-catalog.json", [])
+        self.assertGreaterEqual(len(fr), 150)
 
 
 if __name__=="__main__":unittest.main()

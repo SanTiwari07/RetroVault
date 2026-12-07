@@ -27,6 +27,7 @@ class Shelf : Activity() {
     private var activeTab = "Home"
     private var platformFilter = "All consoles"
     private var genreFilter = "All genres"
+    private var collectionFilter = "All collections"
     private var sortMode = "A-Z"
     private var classicsMode = false
     private var searchQuery = ""
@@ -76,9 +77,22 @@ class Shelf : Activity() {
     private fun btn(label: String, primary: Boolean = false, action: () -> Unit) = Button(this).apply {
         text = label
         isAllCaps = false
+        isFocusable = true
         textSize = 13f
         setTextColor(fgText)
-        background = pillBg(if (primary) accent else bgSurface, if (primary) accent else border, 6)
+        val fill = if (primary) accent else bgSurface
+        val stroke = if (primary) accent else border
+        val normalBg = pillBg(fill, stroke, 6)
+        val focusedBg = GradientDrawable().apply {
+            setColor(fill)
+            cornerRadius = dp(6).toFloat()
+            setStroke(dp(2), if (primary) fgText else accent)
+        }
+        background = StateListDrawable().apply {
+            addState(intArrayOf(android.R.attr.state_focused), focusedBg)
+            addState(intArrayOf(android.R.attr.state_selected), focusedBg)
+            addState(intArrayOf(), normalBg)
+        }
         setPadding(dp(14), dp(7), dp(14), dp(7))
         minHeight = dp(36)
         setOnClickListener { action() }
@@ -140,6 +154,11 @@ class Shelf : Activity() {
             val b = btn(tab, activeTab == tab) {
                 activeTab = tab
                 classicsMode = (tab == "Classics")
+                if (tab == "Classics") {
+                    collectionFilter = "All collections"
+                    platformFilter = "All consoles"
+                    genreFilter = "All genres"
+                }
                 renderNav()
                 renderTab()
             }
@@ -220,6 +239,30 @@ class Shelf : Activity() {
             col.addView(heroCard, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(14) })
         }
 
+        // Curated Collections & Franchise Hubs (keeps CHIP-8 neatly separated)
+        val franchise = Vault.franchise(this)
+        col.addView(txt("CURATED COLLECTIONS & CHILDHOOD HUBS", 12f, fgMuted, true).apply { setPadding(0, dp(2), 0, dp(6)) })
+        val collScroll = HorizontalScrollView(this)
+        val collRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        val allColls = listOf("All collections") + Vault.orderedCollections
+        for (cName in allColls) {
+            val instCnt = if (cName == "All collections") all.size else all.count { cName in Vault.collectionsOf(it) }
+            val refCnt = if (cName == "All collections") 0 else franchise.count { cName in Vault.collectionsOf(it) }
+            val label = if (cName == "All collections") "All ($instCnt)"
+            else if (refCnt > 0 && instCnt == 0) "$cName ($refCnt ref)"
+            else "$cName ($instCnt)"
+            collRow.addView(btn(label, collectionFilter == cName) {
+                collectionFilter = cName
+                platformFilter = "All consoles"
+                activeTab = "Library"
+                classicsMode = false
+                renderNav()
+                renderTab()
+            }.apply { layoutParams = LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) } })
+        }
+        collScroll.addView(collRow)
+        col.addView(collScroll, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(12) })
+
         // Browse Consoles Row
         col.addView(txt("BROWSE CONSOLES", 12f, fgMuted, true).apply { setPadding(0, dp(2), 0, dp(6)) })
         val consoleScroll = HorizontalScrollView(this)
@@ -229,6 +272,7 @@ class Shelf : Activity() {
         for ((name, cnt) in consoles) {
             consoleRow.addView(btn("$name ($cnt)", platformFilter == name) {
                 platformFilter = name
+                collectionFilter = "All collections"
                 activeTab = "Library"
                 classicsMode = false
                 renderNav()
@@ -238,19 +282,35 @@ class Shelf : Activity() {
         consoleScroll.addView(consoleRow)
         col.addView(consoleScroll, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(14) })
 
-        // Recently Played or Favorites Strip
+        // Recently Played / Favorites Strip
         val favs = all.filter { prefs.getBoolean("fav" + it.getString("sha256"), false) }
         val stripTitle = if (recents.isNotEmpty()) "RECENTLY PLAYED" else if (favs.isNotEmpty()) "FAVORITES" else "CHILDHOOD CLASSICS HIGHLIGHTS"
-        val stripGames = (if (recents.isNotEmpty()) recents else if (favs.isNotEmpty()) favs else all.filter { it.optString("platform") in listOf("NES", "SNES", "SegaGenesis", "Atari2600", "GameBoy") }).take(10)
+        val nonChip8 = all.filter { it.optString("platform") != "CHIP-8" }
+        val stripGames = (if (recents.isNotEmpty()) recents else if (favs.isNotEmpty()) favs else nonChip8.filter {
+            it.optString("platform") in listOf("NES", "SNES", "SegaGenesis", "SegaMasterSystem", "PlayStation1", "GameBoy", "GameBoyAdvance")
+        }).take(10)
 
         col.addView(txt(stripTitle, 12f, fgMuted, true).apply { setPadding(0, dp(2), 0, dp(6)) })
         val stripScroll = HorizontalScrollView(this)
         val stripRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         for (g in stripGames) {
-            stripRow.addView(makeCompactCard(g), LinearLayout.LayoutParams(dp(156), -2).apply { rightMargin = dp(10) })
+            stripRow.addView(makeCompactCard(g), LinearLayout.LayoutParams(dp(160), -2).apply { rightMargin = dp(10) })
         }
         stripScroll.addView(stripRow)
-        col.addView(stripScroll)
+        col.addView(stripScroll, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(12) })
+
+        // Multiplayer Essentials Row
+        val mpGames = all.filter { it.optInt("players", 1) > 1 || "Multiplayer Essentials" in Vault.collectionsOf(it) }.take(10)
+        if (mpGames.isNotEmpty()) {
+            col.addView(txt("MULTIPLAYER ESSENTIALS (PHONEPAD CO-OP READY)", 12f, fgMuted, true).apply { setPadding(0, dp(2), 0, dp(6)) })
+            val mpScroll = HorizontalScrollView(this)
+            val mpRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            for (g in mpGames) {
+                mpRow.addView(makeCompactCard(g), LinearLayout.LayoutParams(dp(160), -2).apply { rightMargin = dp(10) })
+            }
+            mpScroll.addView(mpRow)
+            col.addView(mpScroll)
+        }
 
         scroll.addView(col)
         return scroll
@@ -267,7 +327,7 @@ class Shelf : Activity() {
                 scaleType = ImageView.ScaleType.FIT_CENTER
                 setBackgroundColor(0xFF141312.toInt())
                 Vault.loadArtBitmap(this@Shelf, id)?.let { setImageBitmap(it) }
-            }, LinearLayout.LayoutParams(-1, dp(88)))
+            }, LinearLayout.LayoutParams(-1, dp(108)))
             addView(txt(g.getString("name"), 14f, fgText, true).apply {
                 isSingleLine = true
                 ellipsize = TextUtils.TruncateAt.END
@@ -290,7 +350,7 @@ class Shelf : Activity() {
             setPadding(0, 0, 0, dp(10))
         }
         val searchBox = EditText(this).apply {
-            hint = "Search title or childhood memory (e.g. tank eagle, puzzle, space)"
+            hint = "Search title, Mario, Contra, tank, co-op..."
             setText(searchQuery)
             setTextColor(fgText)
             setHintTextColor(fgMuted)
@@ -299,6 +359,15 @@ class Shelf : Activity() {
             isSingleLine = true
         }
         filterBar.addView(searchBox, LinearLayout.LayoutParams(0, -2, 1f).apply { rightMargin = dp(8) })
+
+        val collBtn = btn(if (collectionFilter == "All collections") "Collections" else collectionFilter) {
+            val colls = listOf("All collections") + Vault.orderedCollections
+            AlertDialog.Builder(this).setTitle("Curated Collection").setItems(colls.toTypedArray()) { _, i ->
+                collectionFilter = colls[i]
+                renderTab()
+            }.show()
+        }
+        filterBar.addView(collBtn, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(6) })
 
         val consoleBtn = btn(platformFilter) {
             val names = listOf("All consoles") + all.map { it.getString("platform") }.distinct().sorted()
@@ -333,7 +402,7 @@ class Shelf : Activity() {
 
         val grid = GridView(this).apply {
             numColumns = if (classicsMode) 1 else GridView.AUTO_FIT
-            columnWidth = dp(170)
+            columnWidth = dp(176)
             verticalSpacing = dp(10)
             horizontalSpacing = dp(10)
             isFocusable = true
@@ -346,6 +415,8 @@ class Shelf : Activity() {
                 h.installed && h.game != null &&
                     (platformFilter == "All consoles" || h.platform == platformFilter) &&
                     (genreFilter == "All genres" || h.genre == genreFilter) &&
+                    (collectionFilter == "All collections" || collectionFilter in Vault.collectionsOf(h.game)) &&
+                    (!classicsMode || collectionFilter == "CHIP-8 Collection" || platformFilter == "CHIP-8" || h.platform != "CHIP-8") &&
                     (sortMode != "Favorites" || prefs.getBoolean("fav" + h.game.getString("sha256"), false))
             }.sortedWith(
                 when (sortMode) {
@@ -354,10 +425,31 @@ class Shelf : Activity() {
                     else -> compareBy { it.title.lowercase() }
                 }
             )
-            val discoveryOnly = rawHits.filter { !it.installed }
+            val collRefs = if (collectionFilter != "All collections") {
+                val installedNames = all.map { it.optString("name").lowercase() }.toSet()
+                Vault.franchise(this).filter { ref ->
+                    collectionFilter in Vault.collectionsOf(ref) &&
+                        ref.optString("name").lowercase() !in installedNames &&
+                        (platformFilter == "All consoles" || ref.optString("platform") == platformFilter)
+                }.map { ref ->
+                    val supported = ref.optBoolean("supported", false)
+                    val plat = ref.optString("platform")
+                    SearchHit(
+                        game = null,
+                        title = ref.optString("name"),
+                        platform = plat,
+                        genre = ref.optString("genre"),
+                        description = ref.optString("description"),
+                        installed = false,
+                        hint = if (supported) "Awaiting Legal Import ($plat) — supply your own legal ROM (${ref.optString("acquisition")})."
+                        else "Unsupported Platform ($plat) — reference guide only; core excluded."
+                    )
+                }
+            } else emptyList()
+            val discoveryOnly = (rawHits.filter { !it.installed } + collRefs).distinctBy { it.title + "|" + it.platform }
             hits = filteredInstalled + discoveryOnly
-            val prefix = if (classicsMode) "Childhood Classics: " else ""
-            countLabel.text = "$prefix${filteredInstalled.size} games"
+            val prefix = if (classicsMode) "999-in-1 Classics Menu: " else if (collectionFilter != "All collections") "$collectionFilter: " else ""
+            countLabel.text = "$prefix${filteredInstalled.size} playable" + if (discoveryOnly.isNotEmpty()) " + ${discoveryOnly.size} ref" else ""
 
             grid.adapter = object : BaseAdapter() {
                 override fun getCount() = hits.size
@@ -369,6 +461,7 @@ class Shelf : Activity() {
                         orientation = if (classicsMode) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
                         gravity = if (classicsMode) Gravity.CENTER_VERTICAL else Gravity.TOP
                         background = cardSelector()
+                        isFocusable = false
                         setPadding(dp(8), dp(8), dp(8), dp(8))
                     }
                     if (hit.installed && hit.game != null) {
@@ -379,26 +472,28 @@ class Shelf : Activity() {
                             setBackgroundColor(0xFF141312.toInt())
                             if (bmp != null) setImageBitmap(bmp)
                         }
-                        val imgLp = if (classicsMode) LinearLayout.LayoutParams(dp(72), dp(54)).apply { rightMargin = dp(12) }
-                        else LinearLayout.LayoutParams(-1, dp(92))
+                        val imgLp = if (classicsMode) LinearLayout.LayoutParams(dp(76), dp(57)).apply { rightMargin = dp(12) }
+                        else LinearLayout.LayoutParams(-1, dp(112))
                         card.addView(img, imgLp)
 
                         val textCol = LinearLayout(this@Shelf).apply { orientation = LinearLayout.VERTICAL }
-                        val numPrefix = if (classicsMode) String.format("%03d  ", i + 1) else ""
+                        val numPrefix = if (classicsMode) String.format("%03d.  ", i + 1) else ""
                         textCol.addView(txt(numPrefix + hit.title, 14f, fgText, true).apply {
                             isSingleLine = true
                             ellipsize = TextUtils.TruncateAt.END
                             if (!classicsMode) setPadding(0, dp(6), 0, dp(2))
                         })
                         val favMark = if (prefs.getBoolean("fav$id", false)) "  [Fav]" else ""
-                        textCol.addView(txt("${hit.platform} · ${hit.genre}$favMark", 11f, fgMuted).apply {
+                        val mpMark = if (hit.game.optInt("players", 1) > 1) "  ·  ${hit.game.optInt("players")}P" else ""
+                        textCol.addView(txt("${hit.platform} · ${hit.genre}$mpMark$favMark", 11f, fgMuted).apply {
                             isSingleLine = true
                             ellipsize = TextUtils.TruncateAt.END
                         })
                         card.addView(textCol, LinearLayout.LayoutParams(-1, -2))
                     } else {
-                        card.addView(txt("MEMORY MATCH (NOT BUNDLED): ${hit.title}", 13f, accent, true))
-                        card.addView(txt("${hit.platform} · ${hit.description}\n${hit.hint}", 12f, fgMuted))
+                        val tag = if (hit.hint.startsWith("Unsupported")) "UNSUPPORTED PLATFORM" else "AWAITING LEGAL IMPORT"
+                        card.addView(txt("$tag: ${hit.title}", 13f, accent, true))
+                        card.addView(txt("${hit.platform} · ${hit.genre}\n${hit.hint}", 12f, fgMuted))
                     }
                     return card
                 }
@@ -478,37 +573,59 @@ class Shelf : Activity() {
     }
 
     private fun buildPhonePadView(): View {
+        val scroll = ScrollView(this)
         val card = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             background = pillBg(bgCard, border, 10)
-            setPadding(dp(20), dp(16), dp(20), dp(16))
+            setPadding(dp(18), dp(14), dp(18), dp(14))
         }
         card.addView(txt("PhonePad Local Wireless Controllers", 18f, fgText, true))
-        card.addView(txt("Turn any spare smartphone on the same Wi-Fi or hotspot into Player 1–4 without installing another app.", 13f, fgMuted).apply {
-            setPadding(0, dp(4), 0, dp(12))
+        card.addView(txt("Turn any spare smartphone on the same Wi-Fi or hotspot into Player 1-4 without installing another app.", 13f, fgMuted).apply {
+            setPadding(0, dp(2), 0, dp(10))
         })
 
-        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.TOP }
         val qrImage = ImageView(this).apply {
             setBackgroundColor(Color.WHITE)
-            setPadding(dp(8), dp(8), dp(8), dp(8))
+            setPadding(dp(6), dp(6), dp(6), dp(6))
         }
-        val infoCol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(18), 0, 0, 0) }
-        val statusTxt = txt("", 15f, fgText)
-        val btnRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, dp(12), 0, 0) }
+        val infoCol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(16), 0, 0, 0) }
+        val statusTxt = txt("", 14f, fgText)
+        val rosterCol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(0, dp(6), 0, 0) }
+        val btnRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, dp(8), 0, 0) }
 
         fun refreshPad() {
             try {
                 val address = PhonePad.open(this)
-                val size = 260
+                val size = 240
                 val matrix = com.google.zxing.qrcode.QRCodeWriter().encode(address, com.google.zxing.BarcodeFormat.QR_CODE, size, size)
                 val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
                 val pixels = IntArray(size * size) { i -> if (matrix[i % size, i / size]) Color.BLACK else Color.WHITE }
                 bmp.setPixels(pixels, 0, size, 0, 0, size, size)
                 qrImage.setImageBitmap(bmp)
-                statusTxt.text = "URL: $address\nPairing PIN: ${PhonePad.pin} (valid 2 min)\nConnected players: ${PhonePad.count()} / 4\nProtocol: Local WebSocket (authenticated, zero root)"
+                val players = PhonePad.activePlayers()
+                statusTxt.text = "URL: $address\nPairing PIN: ${PhonePad.pin} (valid 2 min, rate-limited)\nConnected players: ${players.size} / 4\nProtocol: Local WebSocket (LAN/Hotspot, zero root)"
+                rosterCol.removeAllViews()
+                if (players.isEmpty()) {
+                    rosterCol.addView(txt("No active PhonePad players paired yet.", 12f, fgMuted))
+                } else {
+                    for (pl in players) {
+                        val pRow = LinearLayout(this).apply {
+                            orientation = LinearLayout.HORIZONTAL
+                            gravity = Gravity.CENTER_VERTICAL
+                            setPadding(0, dp(2), 0, dp(2))
+                        }
+                        pRow.addView(txt("Player ${pl.port + 1} (${pl.remoteIp})", 12f, fgText).apply { layoutParams = LinearLayout.LayoutParams(0, -2, 1f) })
+                        pRow.addView(btn("Kick") {
+                            PhonePad.kickPlayer(pl.port)
+                            refreshPad()
+                        })
+                        rosterCol.addView(pRow)
+                    }
+                }
             } catch (e: Exception) {
                 qrImage.setImageBitmap(null)
+                rosterCol.removeAllViews()
                 statusTxt.text = "PhonePad unavailable: ${e.message}\nConnect to Wi-Fi or enable a mobile hotspot, then tap Refresh."
             }
         }
@@ -519,16 +636,19 @@ class Shelf : Activity() {
         btnRow.addView(btn("Stop Server") {
             PhonePad.close()
             qrImage.setImageBitmap(null)
+            rosterCol.removeAllViews()
             statusTxt.text = "PhonePad server stopped."
         })
 
         infoCol.addView(statusTxt)
+        infoCol.addView(rosterCol)
         infoCol.addView(btnRow)
-        row.addView(qrImage, LinearLayout.LayoutParams(dp(170), dp(170)))
+        row.addView(qrImage, LinearLayout.LayoutParams(dp(150), dp(150)))
         row.addView(infoCol, LinearLayout.LayoutParams(0, -2, 1f))
         card.addView(row)
         refreshPad()
-        return card
+        scroll.addView(card)
+        return scroll
     }
 
     private fun buildDeviceView(): View {
@@ -597,7 +717,7 @@ class Shelf : Activity() {
             col.addView(row, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(8) })
         }
 
-        settingRow("Import Game Folder (SAF)", "Scan user-owned NES, SNES, Genesis, Atari, GB/GBC/GBA, CHIP-8 ROMs via Android Storage Access Framework.", "Select Folder") {
+        settingRow("Import Game Folder (SAF)", "Scan user-owned NES, SNES, Genesis, SMS, Atari 2600, GB/GBC/GBA, PS1 (.pbp/.chd/.bin), CHIP-8 ROMs; auto-organizes legal Mario, Contra & 999-in-1 titles.", "Select Folder") {
             startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT_TREE), 10)
         }
         settingRow("Export Gaming Passport (.rvpassport)", "Bundle native saves, favorites, play history, and input preferences into a portable ZIP.", "Export") {

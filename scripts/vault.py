@@ -19,7 +19,8 @@ REMOTE = "/sdcard/RetroVault"
 PKG = "com.retroarch.aarch64"
 FOLDERS = "Saves SaveStates Artwork BIOS Favorites Screenshots Configurations Backups Imports Quarantine Licenses Playlists".split()
 SYSTEMS = "NES SNES GameBoy GameBoyColor GameBoyAdvance SegaMasterSystem SegaGenesis Atari2600 Atari7800 Arcade PlayStation1 Nintendo64 NintendoDS PSP Homebrew".split()
-LIMIT = 8 * 1024 * 1024
+LIMIT = 64 * 1024 * 1024
+NES_LIMIT = 8 * 1024 * 1024
 
 
 def read(path, default=None):
@@ -74,7 +75,7 @@ def valid_nes(data):
         prg |= (data[9] & 15) << 8
         chr_units |= (data[9] >> 4) << 8
     expected = 16 + (512 if data[6] & 4 else 0) + prg * 16384 + chr_units * 8192
-    return data[4] > 0 and expected == len(data) <= LIMIT
+    return data[4] > 0 and expected == len(data) <= NES_LIMIT
 
 
 def safe_member(info):
@@ -95,7 +96,29 @@ SYSTEM_EXTS = {
     ".gbc": ("GameBoyColor", "mgba"),
     ".gba": ("GameBoyAdvance", "mgba"),
     ".ch8": ("CHIP-8", "jaxe"),
+    ".cue": ("PlayStation1", "pcsx_rearmed"),
+    ".pbp": ("PlayStation1", "pcsx_rearmed"),
+    ".chd": ("PlayStation1", "pcsx_rearmed"),
 }
+
+
+def normalize_title(raw):
+    clean = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", Path(str(raw)).stem)
+    return re.sub(r"[^a-z0-9]+", " ", clean.lower()).strip()
+
+
+def match_franchise(raw_name, platform):
+    norm = normalize_title(raw_name)
+    if not norm:
+        return None
+    for entry in read(ROOT / "library/franchise-catalog.json", []) or []:
+        if not entry.get("supported") or entry.get("platform") != platform:
+            continue
+        if normalize_title(entry.get("name", "")) == norm:
+            return entry
+        if any(normalize_title(a) == norm for a in entry.get("aliases", [])):
+            return entry
+    return None
 
 
 def valid_rom_for_ext(ext, data):
@@ -113,6 +136,8 @@ def valid_rom_for_ext(ext, data):
         return 8192 <= len(data) <= LIMIT
     if ext == ".a26":
         return len(data) in (2048, 4096, 8192, 16384, 32768, 65536)
+    if ext in (".cue", ".pbp", ".chd"):
+        return 32 <= len(data) <= LIMIT
     if ext == ".ch8":
         return 2 <= len(data) <= 65024
     return False
@@ -125,7 +150,7 @@ def import_game(base, path, meta=None):
             entries = archive.infolist()
             roms = [i for i in entries if PurePosixPath(i.filename).suffix.lower() in SYSTEM_EXTS]
             if len(entries) > 128 or len(roms) != 1 or not all(safe_member(i) for i in entries) or sum(i.file_size for i in entries) > LIMIT:
-                raise ValueError("Use a safe ZIP containing one supported ROM cartridge, under 8 MiB.")
+                raise ValueError("Use a safe ZIP containing one supported ROM cartridge, under 64 MiB.")
             data = archive.read(roms[0])
             rom_path = PurePosixPath(roms[0].filename)
             ext = rom_path.suffix.lower()
@@ -133,10 +158,23 @@ def import_game(base, path, meta=None):
     elif ext in SYSTEM_EXTS and path.stat().st_size <= LIMIT:
         data, title = path.read_bytes(), path.stem
     else:
-        raise ValueError("Supported imports: .nes, .sfc, .smc, .md, .gen, .sms, .a26, .gb, .gbc, .gba, .ch8, or single-ROM ZIP.")
+        raise ValueError("Supported imports: .nes, .sfc, .smc, .md, .gen, .sms, .a26, .gb, .gbc, .gba, .ch8, .cue, .pbp, .chd, or single-ROM ZIP.")
     if not valid_rom_for_ext(ext, data):
         raise ValueError("Invalid or unsupported cartridge header or size.")
     platform, core = SYSTEM_EXTS[ext]
+    matched = match_franchise(title, platform)
+    auto_meta = {}
+    if matched and not meta:
+        auto_meta = {
+            "name": matched["name"],
+            "franchise": matched.get("franchise", ""),
+            "franchiseId": matched["id"],
+            "genre": matched.get("genre", "Imported"),
+            "players": matched.get("players", 1),
+            "collections": matched.get("collections", ["Childhood Classics"]),
+            "description": matched.get("description", ""),
+            "legalImportMatched": True,
+        }
     ident = hashlib.sha256(data).hexdigest()
     rel = f"Games/{platform}/{ident}{ext}"
     dest = base / rel
@@ -147,7 +185,7 @@ def import_game(base, path, meta=None):
         with dest.open("xb") as out:
             out.write(data)
     index = read(base / "game-library.json", {})
-    index[ident] = {**index.get(ident, {"name": title.replace("_", " "), "origin": "local import"}), **(meta or {}), "path": rel, "platform": platform, "core": core, "size": len(data), "sha256": ident}
+    index[ident] = {**index.get(ident, {"name": title.replace("_", " "), "origin": "local import"}), **auto_meta, **(meta or {}), "path": rel, "platform": platform, "core": core, "size": len(data), "sha256": ident}
     write(base / "game-library.json", index)
     return index[ident]
 

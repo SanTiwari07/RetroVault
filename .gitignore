@@ -13,6 +13,10 @@ __pycache__/
 *.zip
 *.so
 *.lnk
+*.jks
+*.keystore
+keystore.properties
+*.mp4
 
 /android/build/
 /android/.gradle/

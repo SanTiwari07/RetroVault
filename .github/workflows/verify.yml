@@ -24,10 +24,10 @@ jobs:
           if ($errors.Count) { throw ($errors | Out-String) }
       - name: Verify dependency pins and catalog provenance
         run: |
-          python -c "import sys;sys.path.insert(0,'scripts');import vault as v;[v.download(item,item.get('file',key+'.zip')) for key,item in v.dependencies().items()];cat=v.read(v.ROOT/'library/native-catalog.json',[]);assert len(cat)>=200;assert all(g.get('license') and g.get('licenseEvidence') and len(g.get('sha256',''))==64 for g in cat);print('Verified',len(cat),'catalog entries')"
+          python -c "import sys;sys.path.insert(0,'scripts');import vault as v;[v.download(item,item.get('file',key+'.zip')) for key,item in v.dependencies().items()];cat=v.read(v.ROOT/'library/native-catalog.json',[]);fr=v.read(v.ROOT/'library/franchise-catalog.json',[]);assert len(cat)>=250;assert len(fr)>=150;assert all(g.get('license') and g.get('licenseEvidence') and len(g.get('sha256',''))==64 for g in cat);print('Verified',len(cat),'playable +',len(fr),'franchise entries')"
       - name: Package and validate extracted source
         run: |
           python packaging/build.py
-          Expand-Archive dist/RetroVault-v0.2.0-Windows.zip "$env:RUNNER_TEMP/RetroVault QA"
+          Expand-Archive dist/RetroVault-v0.3.0-Windows.zip "$env:RUNNER_TEMP/RetroVault QA"
           Set-Location "$env:RUNNER_TEMP/RetroVault QA"
           python -m unittest discover -s tests -v

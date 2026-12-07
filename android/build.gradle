@@ -1,8 +1,49 @@
 plugins { id 'com.android.application' version '9.3.3' }
+def rvKeyPropsFile = file('../local/keystore/keystore.properties')
+def rvKeyProps = new Properties()
+if (rvKeyPropsFile.isFile()) {
+    rvKeyPropsFile.withInputStream { rvKeyProps.load(it) }
+}
 android {
     namespace 'org.retrovault.console'
     compileSdk { version = release(37) }
-    defaultConfig { applicationId 'org.retrovault.console'; minSdk 23; targetSdk 35; versionCode 2; versionName '0.2.0' }
+    defaultConfig {
+        applicationId 'org.retrovault.console'
+        minSdk 23
+        targetSdk 35
+        versionCode 3
+        versionName '0.3.0'
+        if (project.hasProperty('rvAbi')) {
+            ndk {
+                abiFilters project.property('rvAbi').toString().split(',')
+            }
+        }
+    }
+    signingConfigs {
+        if (rvKeyPropsFile.isFile()) {
+            release {
+                storeFile file('../local/keystore/' + rvKeyProps['storeFile'])
+                storePassword rvKeyProps['storePassword']
+                keyAlias rvKeyProps['keyAlias']
+                keyPassword rvKeyProps['keyPassword']
+            }
+        }
+    }
+    flavorDimensions = ['edition']
+    productFlavors {
+        core { dimension 'edition' }
+        complete { dimension 'edition' }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (rvKeyPropsFile.isFile()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
     packaging { jniLibs { useLegacyPackaging = true } }
     sourceSets.main.assets.srcDir('build/vault/assets')
     sourceSets.main.jniLibs.srcDir('build/vault/jniLibs')

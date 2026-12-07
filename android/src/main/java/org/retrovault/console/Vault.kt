@@ -16,6 +16,25 @@ import java.io.File
 
 object Vault {
     private var catalog: List<JSONObject>? = null
+    private var franchiseCatalog: List<JSONObject>? = null
+    private val artCache = android.util.LruCache<String, Bitmap>(64)
+
+    val orderedCollections = listOf(
+        "Mario Universe",
+        "Contra Collection",
+        "Childhood 999-in-1",
+        "Childhood Classics",
+        "Arcade Essentials",
+        "Platforming Adventures",
+        "Run and Gun",
+        "Racing Legends",
+        "Tank Battles",
+        "Puzzle Classics",
+        "Multiplayer Essentials",
+        "Hidden Gems",
+        "Homebrew Showcase",
+        "CHIP-8 Collection"
+    )
 
     fun games(c: Context): List<JSONObject> = (bundled(c) + Storage.imports(c) + desktop(c)).distinctBy { it.getString("sha256") }
 
@@ -23,7 +42,18 @@ object Vault {
         (0 until a.length()).map { a.getJSONObject(it) }.also { catalog = it }
     }
 
-    private val allowedDesktopCores = setOf("fceumm", "mgba", "jaxe", "snes9x2010", "picodrive", "stella2014")
+    fun franchise(c: Context): List<JSONObject> = franchiseCatalog ?: runCatching {
+        val raw = c.assets.open("franchise.json").bufferedReader().use { it.readText() }
+        val a = JSONArray(raw)
+        (0 until a.length()).map { a.getJSONObject(it) }
+    }.getOrDefault(emptyList()).also { franchiseCatalog = it }
+
+    fun collectionsOf(g: JSONObject): List<String> {
+        val arr = g.optJSONArray("collections") ?: return emptyList()
+        return (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { s -> s.isNotBlank() } }
+    }
+
+    private val allowedDesktopCores = setOf("fceumm", "mgba", "jaxe", "snes9x2010", "picodrive", "stella2014", "pcsx_rearmed")
 
     private fun desktop(c: Context): List<JSONObject> {
         val file = File(c.getExternalFilesDir(null), "desktop/catalog.json")
@@ -36,23 +66,48 @@ object Vault {
         }.getOrDefault(emptyList())
     }
 
-    fun artwork(c: Context, id: String) = File(c.filesDir, "art/$id.png")
+    fun artwork(c: Context, id: String): File {
+        val webp = File(c.filesDir, "art/$id.webp")
+        return if (webp.isFile) webp else File(c.filesDir, "art/$id.png")
+    }
 
     fun displayArt(c: Context, id: String): File {
-        val upstream = File(c.getExternalFilesDir(null), "artwork/$id.png")
-        if (upstream.isFile) return upstream
+        val extDir = c.getExternalFilesDir(null)
+        for (ext in arrayOf("webp", "png")) {
+            val upstream = File(extDir, "artwork/$id.$ext")
+            if (upstream.isFile) return upstream
+        }
         return artwork(c, id)
     }
 
     fun hasArt(c: Context, id: String): Boolean {
         if (displayArt(c, id).isFile) return true
-        return runCatching { c.assets.open("art/$id.png").use { true } }.getOrDefault(false)
+        return arrayOf("webp", "png").any { ext ->
+            runCatching { c.assets.open("art/$id.$ext").use { true } }.getOrDefault(false)
+        }
+    }
+
+    private fun decodeBounded(bytes: ByteArray, maxDim: Int = 480): Bitmap? {
+        val opts = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeByteArray(bytes, 0, bytes.size, opts)
+        var sample = 1
+        while (opts.outWidth / sample > maxDim || opts.outHeight / sample > maxDim) sample *= 2
+        val realOpts = BitmapFactory.Options().apply { inSampleSize = sample; inPreferredConfig = Bitmap.Config.RGB_565 }
+        return BitmapFactory.decodeByteArray(bytes, 0, bytes.size, realOpts)
     }
 
     fun loadArtBitmap(c: Context, id: String): Bitmap? {
+        artCache.get(id)?.let { if (!it.isRecycled) return it }
         val disk = displayArt(c, id)
-        if (disk.isFile) return BitmapFactory.decodeFile(disk.path)
-        return runCatching { c.assets.open("art/$id.png").use { BitmapFactory.decodeStream(it) } }.getOrNull()
+        val bmp = if (disk.isFile) {
+            runCatching { decodeBounded(disk.readBytes()) }.getOrNull()
+        } else {
+            arrayOf("webp", "png").firstNotNullOfOrNull { ext ->
+                runCatching { c.assets.open("art/$id.$ext").use { decodeBounded(it.readBytes()) } }.getOrNull()
+            }
+        }
+        if (bmp != null) artCache.put(id, bmp)
+        return bmp
     }
 
     private var lastHeadroom = 0L
@@ -84,6 +139,7 @@ object Vault {
         return when (platform) {
             "CHIP-8", "Atari2600", "GameBoy", "GameBoyColor", "NES", "SegaMasterSystem" -> "Excellent"
             "SNES", "SegaGenesis", "GameBoyAdvance" -> if (ramMiB >= 1500 && hasArm64) "Excellent" else if (ramMiB >= 1024) "Playable" else "Experimental"
+            "PlayStation1" -> if (ramMiB >= 2048 && hasArm64) "Playable" else "Experimental"
             else -> if (ramMiB >= 2048) "Playable" else "Experimental"
         }
     }
