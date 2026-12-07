@@ -127,7 +127,7 @@ def sync_native_imports(base, device):
 
 def mirror(device):
     opts=settings()
-    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--shortcut-mod=lalt,lsuper","--no-clipboard-autosync",f"--max-size={int(opts.get('max_size',1280))}",f"--video-bit-rate={opts.get('bit_rate','8M')}",f"--max-fps={int(opts.get('max_fps',60))}"]
+    cmd=[str(BIN/"scrcpy.exe"),"-s", device.serial,"--stay-awake","--window-title=RetroVault","--keyboard=uhid","--mouse="+opts.get("mouse","uhid"),"--shortcut-mod=lalt,lsuper","--no-clipboard-autosync",f"--max-size={int(opts.get('max_size',1280))}",f"--video-bit-rate={opts.get('bit_rate','8M')}",f"--max-fps={int(opts.get('max_fps',60))}"]
     if opts.get("fullscreen", True):
         cmd.append("--fullscreen")
     if opts.get("orientation"):

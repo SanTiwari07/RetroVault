@@ -118,6 +118,10 @@ class Shelf : Activity() {
             gravity = Gravity.CENTER_VERTICAL
             setPadding(0, 0, 0, dp(10))
         }
+        topRow.addView(ImageView(this).apply {
+            setImageResource(R.mipmap.ic_launcher)
+            scaleType = ImageView.ScaleType.FIT_CENTER
+        }, LinearLayout.LayoutParams(dp(28), dp(28)).apply { rightMargin = dp(8) })
         topRow.addView(txt("RetroVault", 21f, fgText, true).apply { setPadding(0, 0, dp(16), 0) })
 
         navBar = LinearLayout(this).apply {
