@@ -77,6 +77,7 @@ class Shelf : Activity() {
     private fun btn(label: String, primary: Boolean = false, action: () -> Unit) = Button(this).apply {
         text = label
         isAllCaps = false
+        isSingleLine = true
         isFocusable = true
         textSize = 13f
         setTextColor(fgText)
@@ -93,8 +94,9 @@ class Shelf : Activity() {
             addState(intArrayOf(android.R.attr.state_selected), focusedBg)
             addState(intArrayOf(), normalBg)
         }
-        setPadding(dp(14), dp(7), dp(14), dp(7))
+        setPadding(dp(11), dp(7), dp(11), dp(7))
         minHeight = dp(36)
+        minWidth = 0
         setOnClickListener { action() }
     }
 
