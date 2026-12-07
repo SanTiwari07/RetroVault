@@ -1,24 +1,84 @@
-# Verification Record (v0.2.0)
+# Verification & Benchmark Report (v0.3.0)
 
-All hardware tests below ran directly on the connected **Xiaomi M2101K6I** (Redmi Note 10 Pro Max, Android 13 SDK 33, Snapdragon `SM7150`, Adreno 618 OpenGL ES 3.2, Vulkan 4198400, 5,569 MiB RAM, `displays=1`) paired with the Windows 11 64-bit host toolchain.
+All real-device tests below ran directly on a physical **Xiaomi `M2101K6I`** (Redmi Note 10 Pro Max, Android 13 SDK 33, Qualcomm `SM7150`, Adreno 618 OpenGL ES 3.2, Vulkan 4198400, 5,569 MiB total RAM, `displays=1`, `usbHost=true`) paired with a Windows 11 x64 host toolchain.
 
-| Result | Check | Measured Evidence |
+---
+
+## 1. Test Summary Overview
+
+| Category | Status | Verified Result & Evidence |
 |---|---|---|
-| PASS | Full 205-game native launch audit (`device_audit.py`) | **205 / 205** titles rendered >200 frames across 9 consoles (`CHIP-8` 78, `GB` 41, `GBC` 33, `GBA` 27, `NES` 14, `Genesis` 6, `Atari2600` 3, `SMS` 2, `SNES` 1); overall median P50 `16.69 ms`, median P99 `18.31 ms` (range `17.32–20.96 ms`), battery `34.8–37.6 °C`, `Thermal Status: 0` |
-| PASS | 100% authentic game artwork (`generate_audits.py`) | **205 / 205** active-viewport `PixelCopy` PNG captures validated via Pillow, `0` blank or duplicate PNGs, all `205` bundled inside APK `assets/art/` |
-| PASS | 60-second calibration benchmark (`device_e2e.py --calibrate`) | `Super Tilt Bro.` (`NES`, `fceumm`): `3599` samples, **60.10 FPS**, P50 `16.64 ms`, P95 `16.82 ms`, P99 `17.44 ms`, grade **`Excellent`**, battery `36.6 °C` |
-| PASS | Live `PhonePad` Wi-Fi WebSocket pairing (`device_e2e.py`) | Paired `http://192.168.1.3:<port>/pair` + PIN -> `HTTP/1.1 101 Web Socket Protocol Handshake` (`TooTallNate Java-WebSocket`), assigned `player 1`, 10-round ping RTT **7.59 ms avg** (`5.03 ms` min, `16.71 ms` max), simultaneous D-pad Right + Button A chord sent cleanly |
-| PASS | Multi-console gameplay + `F5`/`F8` + `F11` HUD (`device_e2e.py`) | Verified live input injection and save/restore (`state-v1`, plus `battery.sav` on GB/GBC/GBA/CHIP-8) across all 9 consoles; `KEYCODE_F11` toggled gameplay HUD (`phone-gameplay-nes.png`) |
-| PASS | Redesigned console UI & offline FTS4 search | Captured real device screenshots (`phone-{home,library,classics,phonepad,device,settings,details,search,gameplay-nes}.png`); SQLite `FTS4` query `space` returned 6 description/title matches including `Galaxy Patrol` and `Europa rescue!` |
-| PASS | Windows tooling & packaging | `console.py doctor`, `profile`, `sync`, `backup --games`, `packaging/build.py`, `windows.ps1` AST parse (`0` errors) |
-| PASS | Automated desktop & browser suites | `python -m unittest discover -s tests -v` (`10/10`), `python tests/browser_review.py` (`PASS`) |
-| LIMITATION | PC audio forwarding via `scrcpy` | Disabled by Android 13 / MIUI capture policy on `M2101K6I`; phone speakers remain the reliable audio output |
-| LIMITATION | Native DisplayPort Alt Mode | Hardware absent on `M2101K6I` (`displays=1`); `scrcpy` USB monitor mirroring is used instead |
-| NOT TESTED | Interactive Android SAF picker / physical Bluetooth controller / sustained thermal soak | Requires manual user SAF folder dialog interaction, physical gamepad hardware, and multi-hour session profiling |
+| **10-Console Native Library Launch (`device_audit.py`)** | **PASS** | **250 / 250** games rendered >200 frames (`16.67 ms` median P50, `18.27 ms` median P99, range `17.32-20.96 ms`, battery `34.3-37.6 C`, `Thermal Status: 0`) |
+| **Artwork Authenticity & Provenance (`generate_audits.py`)** | **PASS** | **250 / 250** active-viewport validated (`149` developer title art, `81` `PixelCopy` captures, `20` official covers), **0 duplicate PNGs**, WebP-bundled in `Complete` APK |
+| **10-Console Gameplay, Save/Restore & HUD (`device_e2e.py`)** | **PASS** | All **10 / 10 consoles** verified live input + `F5`/`F8` `state-v1` + `battery.sav` + PS1 `pcsx-card2.mcd` + `F11` HUD overlay (`phone-gameplay-nes.png`, `phone-gameplay-ps1.png`) |
+| **60-Second Frame-Time Calibration (`device_e2e.py --calibrate`)** | **PASS** | `Super Tilt Bro.` (`NES`, `fceumm`): `3599` samples, **60.11 FPS**, P50 `16.64 ms`, P95 `16.82 ms`, P99 `17.36 ms`, grade **`Excellent`**, `35.3 C` |
+| **Sustained 8-Minute Gameplay Soak (`tests/soak_test.py 8`)** | **PASS** | `498.1 s` continuous play across `NES` -> `SNES` -> `SegaGenesis` -> `PlayStation1`: **0 crashes**, max battery **`35.3 C`** (`Thermal Status: 0`), max PSS **`148.9 MiB`** |
+| **4-Player Concurrent `PhonePad` & Security (`device_e2e.py`)** | **PASS** | **4 concurrent WebSocket clients** (`80` `ping:<seq>` probes): **6.42 ms** avg RTT (`7.82 ms` P95, `8.20 ms` P99, `0.74 ms` jitter); 5th player `409`, bad token `1008`, bad opcode `1008`, brute-force `429` |
+| **Signed R8 Release APKs (`assemble{Core,Complete}Release`)** | **BUILT & SIGNED** | `Core-arm64`: **`6,821,049 B`** (6.50 MiB); `Complete`: **`103,826,028 B`** (99.02 MiB, smaller than v0.2.0 `105,340,592 B`); `apksigner verify` OK (`CN=RetroVault Open Source`) |
+| **Windows Automated Tests & Packaging** | **PASS** | `python -m unittest discover -s tests -v` (`11/11`), `python tests/browser_review.py` (`PASS`), `windows.ps1` AST parse (`0` errors), `compileall` + JS `--check` clean |
+| **On-Device Signed Release Migration Install** | **BLOCKED (User USB Prompt)** | MIUI rejected fresh certificate install after debug uninstall with `INSTALL_FAILED_USER_RESTRICTED` awaiting user on-screen tap (`Install via USB`) |
+| **`scrcpy 5.0.1` Audio Forwarding on MIUI 13** | **UNSUPPORTED (OEM Policy)** | `--audio-source=playback`, `output`, and `mic` all failed on `M2101K6I` (`registerAudioPolicy failed`); phone speaker / 3.5mm jack / BT audio work reliably |
+| **Hardware Absent / Physical Peripherals** | **NOT TESTED** | `M2101K6I` lacks DisplayPort Alt Mode (`displays=1`); physical BT/OTG gamepads & multi-handset 2nd/3rd phones untested physically |
 
-## Running Verification Locally
+---
 
-- Unit tests: `python -m unittest discover -s tests -v`
-- Desktop browser UI review: `python tests/browser_review.py`
-- Full-device E2E + PhonePad + screenshot refresh (requires connected unlocked phone): `python tests/device_e2e.py` (add `--calibrate` for 60s frame-time calibration)
-- Per-game audit & artwork CSV regeneration: `python scripts/device_audit.py` then `python scripts/generate_audits.py`
+## 2. Per-Console Benchmark Table (`development/GAME_LIBRARY_AUDIT.csv`)
+
+| Platform | Libretro Core | Verified / Total | Median P50 (ms) | Median P99 (ms) | Max P99 (ms) | Battery Temp (°C) |
+|---|---|---|---|---|---|---|
+| `CHIP-8` | `jaxe` | 78 / 78 | 16.67 | 18.12 | 20.21 | 34.9-37.6 |
+| `GameBoy` | `mgba` | 41 / 41 | 16.74 | 18.33 | 20.11 | 34.8-37.3 |
+| `NES` | `fceumm` | 37 / 37 | 16.64 | 18.27 | 20.88 | 34.3-37.3 |
+| `GameBoyAdvance` | `mgba` | 35 / 35 | 16.74 | 18.11 | 20.77 | 35.7-37.1 |
+| `GameBoyColor` | `mgba` | 33 / 33 | 16.74 | 18.49 | 20.96 | 34.8-36.9 |
+| `SegaGenesis` | `picodrive` | 11 / 11 | 16.67 | 17.77 | 18.86 | 35.3-37.4 |
+| `SegaMasterSystem` | `picodrive` | 8 / 8 | 16.67 | 18.12 | 18.52 | 35.5-37.4 |
+| `Atari2600` | `stella2014` | 4 / 4 | 16.69 | 18.26 | 19.52 | 35.9-37.4 |
+| `SNES` | `snes9x2010` | 2 / 2 | 16.64 | 18.71 | 19.78 | 35.3 |
+| `PlayStation1` | `pcsx_rearmed` | 1 / 1 | 16.67 | 19.23 | 19.23 | 35.9 |
+| **Total** | **7 Cores** | **250 / 250 (100%)** | **16.67** | **18.27** | **20.96** | **34.3-37.6** |
+
+---
+
+## 3. Core Expansion Evaluation (`M2101K6I`)
+
+| Candidate Core | Test ROM | Result | Decision |
+|---|---|---|---|
+| **PlayStation 1 (`pcsx_rearmed`)** | `Tetrade PSX` (`1.50 MiB` raw) | **PASS** (`281` frames, `16.66 ms` P50, `20.72 ms` P99, `131 MiB` PSS, full-color render) | **Bundled** (`arm64-v8a` & `armeabi-v7a`) |
+| **Nintendo DS (`melonds`)** | `DinoDS` / `Skyjo NDS` | Rendered `284` frames (`242 MiB` PSS), **blank screen** without proprietary BIOS | **Excluded** |
+| **Nintendo 64 (`mupen64plus_next_gles3`)** | `Driving Strikers 64` | **`0` rendered frames** in `LibretroDroid` GLES3 handshake | **Excluded** |
+
+---
+
+## 4. Sustained 8-Minute Soak Progression (`tests/soak_test.py 8`)
+
+| Elapsed | Platform | Game | Battery (°C) | Thermal Status | PSS (KiB) | RSS (KiB) | Alive |
+|---|---|---|---|---|---|---|---|
+| 64.0 s | NES | Super Tilt Bro. | 35.1 | `0` | 118,865 | 226,332 | Yes |
+| 123.7 s | NES | Super Tilt Bro. | 35.2 | `0` | 135,073 | 243,196 | Yes |
+| 188.4 s | SNES | Gothicvania | 35.2 | `0` | 123,207 | 226,400 | Yes |
+| 248.4 s | SNES | Gothicvania | 35.2 | `0` | 129,460 | 233,328 | Yes |
+| 313.2 s | SegaGenesis | Paper.io Genesis | 35.2 | `0` | 112,973 | 216,220 | Yes |
+| 372.9 s | SegaGenesis | Paper.io Genesis | 35.2 | `0` | 119,263 | 223,116 | Yes |
+| 437.6 s | PlayStation1 | Tetrade PSX | 35.3 | `0` | 136,422 | 239,712 | Yes |
+| 497.3 s | PlayStation1 | Tetrade PSX | 35.3 | `0` | 152,511 | 256,524 | Yes |
+
+---
+
+## 5. Release Variant Size Comparison
+
+| Artifact | Edition Scope | ABIs | Build Mode | File Size |
+|---|---|---|---|---|
+| `RetroVault-v0.2.0-android-debug.apk` | 205 games / 9 consoles (PNG) | `arm64-v8a`, `armeabi-v7a` | Debug | 105,340,592 B (100.46 MiB) |
+| **`RetroVault-v0.3.0-Core-arm64-release.apk`** | 9 starter cartridges + full 10-console engine + 150 ref guide | `arm64-v8a` | R8 + ShrinkResources (Signed) | **6,821,049 B (6.50 MiB)** |
+| **`RetroVault-v0.3.0-Complete-release.apk`** | All 250 games / 10 consoles + 250 WebP art + 150 ref guide | `arm64-v8a`, `armeabi-v7a` | R8 + ShrinkResources (Signed) | **103,826,028 B (99.02 MiB)** |
+
+---
+
+## 6. Reproducing Verification Locally
+
+- Unit tests (incl. Mario/Contra franchise auto-match & PS1 import): `python -m unittest discover -s tests -v`
+- Desktop Chrome UI QA: `python tests/browser_review.py`
+- Connected-phone E2E + 4P PhonePad + screenshots (debug APK): `python tests/device_e2e.py` (`--calibrate` for 60s benchmark)
+- Sustained thermal soak: `python tests/soak_test.py 8`
+- Full catalog audit & artwork CSVs: `python scripts/device_audit.py && python scripts/generate_audits.py`

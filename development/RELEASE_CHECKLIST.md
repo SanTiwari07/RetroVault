@@ -1,15 +1,13 @@
-# Release Checklist (v0.2.0)
+# Release Checklist (v0.3.0)
 
-- [x] `library/native-catalog.json` contains >= 200 unique verified playable games (`205` across 9 consoles) with normalized metadata and explicit `licenseEvidence`
-- [x] All `205` games pass launch & framebuffer verification on connected `M2101K6I` (`development/GAME_LIBRARY_AUDIT.csv`)
-- [x] 100% authentic non-blank game-specific artwork coverage verified (`205 / 205`, 0 duplicate PNGs in `development/ARTWORK_AUDIT.csv`) and bundled in APK `assets/art/`
-- [x] Redesigned console dashboard verified on device via real screenshots (`screenshots/phone-*.png`)
-- [x] Keyboard (`Arrows`/`WASD`, `Z`/`X`/`A`/`S`, `Q`/`E`, `Enter`/`Shift`, `Esc`, `F5`/`F8`, `F11`) & `PhonePad` controller input verified on device; `scrcpy --shortcut-mod=lalt,lsuper` configured
-- [x] `PhonePad` QR pairing, PIN auth, input injection, latency measurement (`7.59 ms` avg Wi-Fi RTT), and disconnect safety verified live against `M2101K6I`
-- [x] `ThermalGuard`, 60s calibration benchmark (`60.10 FPS`, P99 `17.44 ms`, `Excellent`), SAF staging cache, and native state save/restore (`F5`/`F8`) verified on `M2101K6I`
-- [x] Offline SQLite `FTS4` Childhood Memory Search verified on device (`space` -> 6 matches including description hits)
-- [x] `python -m unittest discover -s tests -v` and `python tests/browser_review.py` pass after final doc edits
-- [x] `packaging/build.py` produces clean Windows source archive without private data, ROMs, BIOS, or personal logs
-- [x] `LICENSE`, `android/LICENSE`, and `THIRD_PARTY_NOTICES.md` accurately reflect GPL-3.0 + MIT + dependency licenses
-- [x] `README.md`, `CHANGELOG.md`, and `docs/*` updated with real measured metrics and screenshots
-- [ ] GitHub CI passes and v0.2.0 release published with APK + Windows ZIP
+- [x] Curate and audit `250` unique open-licensed playable games across `10` native consoles (`development/GAME_LIBRARY_AUDIT.csv`: `250/250` verified)
+- [x] Validate `250 / 250` authentic non-blank artwork files (`development/ARTWORK_AUDIT.csv`: `149` developer title art, `81` PixelCopy captures, `20` covers, `0` duplicate PNGs)
+- [x] Evaluate N64/NDS/PS1 on real `M2101K6I` hardware: verify & bundle PlayStation 1 (`pcsx_rearmed`), exclude DS/N64 cleanly
+- [x] Build `library/franchise-catalog.json` (`150` entries) and implement legal commercial ROM auto-organization (`Storage.kt` / `vault.py`)
+- [x] Harden `PhonePad` with rate limiting (`429`), 4-layout `pad.html`, player roster/Kick, and `ping:<seq>` jitter metrics (`4` concurrent clients verified at `6.42 ms` avg RTT)
+- [x] Configure R8 + `shrinkResources` + release signing (`Core-arm64`: `6.50 MiB`, `Complete`: `99.02 MiB`, `apksigner verify` OK)
+- [x] Run 60s calibration (`60.11 FPS`, `Excellent`), 10-console gameplay/save E2E, and 8-min soak test (`0` crashes, `<=35.3 °C`)
+- [x] Pass `python -m unittest discover -s tests -v` (`11/11`), `python tests/browser_review.py` (`PASS`), `packaging/build.py`, and security grep checks
+- [x] Organize repo, update `CONTRIBUTING.md`, `README.md`, `CHANGELOG.md`, `docs/TEST_REPORT.md`, and generate `assets/demo.gif`
+- [ ] User approval of MIUI **Install via USB** dialog if migrating from debug to signed release APK on connected phone
+- [ ] Push clean batched commits to `origin/main`, confirm GitHub Actions CI passes, and publish GitHub Release `v0.3.0`

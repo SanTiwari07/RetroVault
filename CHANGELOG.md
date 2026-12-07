@@ -1,16 +1,18 @@
 # Changelog
 
+## 0.3.0
+
+- **10-Console Native Emulation (`+PlayStation 1`):** Evaluated `pcsx_rearmed`, `melonds`, and `mupen64plus_next_gles3` directly on Xiaomi `M2101K6I`; added SHA-256 pinned `pcsx_rearmed` (`arm64-v8a` & `armeabi-v7a`) and excluded DS/N64 cleanly where BIOS/GLES3 requirements broke rendering.
+- **250 Verified Open-Licensed Games + 150-Entry Franchise & `999-in-1` Catalog:** Curated +45 open-licensed NES, GBA, Sega Genesis, Sega Master System, Atari 2600, SNES, and PlayStation 1 titles (strictly audited against non-commercial/freeware leaks) and added `library/franchise-catalog.json` so legally user-supplied classics (*Mario*, *Contra*, *Battle City*, *Circus Charlie*, *Road Fighter*, etc.) auto-recognize and organize without bundling commercial ROMs.
+- **Collection Hubs & `999-in-1` Classics Console UX (`Shelf.kt`):** Separated `CHIP-8 Collection` from `Home`, added Curated Collection filters (`Mario Universe`, `Contra Collection`, `Childhood 999-in-1`, `Tank Battles`, `Racing Legends`, `Run and Gun`, `Arcade Essentials`, `Platforming Adventures`, `Puzzle Classics`, `Multiplayer Essentials`, `Hidden Gems`, `Homebrew Showcase`), focusable D-pad/keyboard controls, WebP + `LruCache` thumbnails, `FTS4` v2 search indexing, and separated playable vs awaiting-import vs unsupported stats in `GameDoctor`.
+- **Authentic Official & Developer Artwork Provenance (`curate_artwork.py`):** Classified all `250/250` artworks (`149` developer title art, `81` `PixelCopy` captures, `20` official covers; `0` duplicates) with WebP bundling and license/credit tracking in `development/ARTWORK_AUDIT.csv`.
+- **`PhonePad` Hardening (`PhonePad.kt`, `pad.html`):** Added per-IP PIN brute-force rate limiting (`429`), active player roster + Kick UI, 4 controller layouts, and sequenced `ping:<seq>` latency + jitter telemetry (`6.42 ms` avg RTT across 4 concurrent WebSocket clients).
+- **Signed Release Flavors & R8 Optimization (`android/build.gradle`, `proguard-rules.pro`):** Added R8 minification, resource shrinking, and `Core` (`6,821,049 B`, `arm64-v8a`) vs `Complete` (`103,826,028 B`, 250 games) signed release builds, plus contributor onboarding (`CONTRIBUTING.md`), 8-minute soak testing (`0` crashes, `<=35.3 °C`, `148.9 MiB` max PSS), and `assets/demo.gif`.
+
 ## 0.2.0
 
-- **Native 9-Console Android Host:** Embedded patched `LibretroDroid` (`arm64-v8a` & `armeabi-v7a`) with SHA-256 pinned `fceumm`, `snes9x2010`, `picodrive`, `stella2014`, `mgba`, and `jaxe` cores alongside the preserved Windows/Chrome `JSNES` fallback.
-- **205 Verified Open-Licensed Games:** Expanded `library/native-catalog.json` to `205` unique launch-verified titles across NES (14), SNES (1), Sega Genesis (6), Sega Master System (2), Atari 2600 (3), Game Boy (41), Game Boy Color (33), Game Boy Advance (27), and CHIP-8/XO-CHIP (78) with explicit `licenseEvidence`, normalized string metadata, and `205/205` authentic title/gameplay screenshots bundled in `assets/art/`.
-- **Console UI Redesign & Offline FTS4 Search:** Added the `#1A1918` / `#F3EEE5` / `#D95D24` Android dashboard (`Home`, `Library`, `Classics`, `PhonePad`, `Device`, `Settings`), offline SQLite `FTS4` Childhood Memory Search, `GameDetails`, `GameDoctor`, `ThermalGuard`, and touch/hotkey (`F11`) gameplay HUD.
-- **`PhonePad` Local Wi-Fi Controllers & Recovery:** Added ZXing QR + 6-digit PIN pairing, 4-player WebSocket routing, `.rvpassport` export/restore, SAF 160 MiB LRU staging cache, and native Windows `doctor`/`profile`/`sync`/`backup` integration.
-- **Real-Device Verification (`M2101K6I`, Android 13):** Verified all `205/205` launches (`16.69 ms` median P50), 60-second `Excellent` calibration (`60.10 FPS`), live Wi-Fi `PhonePad` RTT (`7.59 ms` avg), and end-to-end save/restore across all 9 consoles.
+- Embedded patched `LibretroDroid` across 9 consoles (`fceumm`, `mgba`, `jaxe`, `snes9x2010`, `picodrive`, `stella2014`), expanded catalog to 205 games with 100% captured artwork, added `#1A1918` console dashboard, offline `FTS4` search, `PhonePad`, `ThermalGuard`, `GameDoctor`, `.rvpassport`, and SAF cache.
 
 ## 0.1.0 development preview
 
-- Added a Windows-to-Android USB gaming workflow, legal two-game NES starter catalog and checksum-based imports.
-- Added versioned state copies, safe recovery and an isolated desktop browser test.
-- Replaced the original list dashboard with a cartridge shelf, original illustrated sleeves, game provenance, quick resume and compact classic browsing.
-- Adopted the owner's controller artwork for the banner, dashboard mark and desktop shortcuts.
+- Added Windows-to-Android USB gaming workflow, legal two-game NES starter catalog, checksum imports, versioned state copies, safe recovery, and browser test suite.

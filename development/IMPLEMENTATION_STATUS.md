@@ -1,19 +1,16 @@
-# Implementation Status Tracker
+# Implementation Status Tracker (v0.3.0)
 
-Statuses: `Not started`, `In progress`, `Implemented`, `Verified`, `Failed`, `Blocked`, `Unsupported`.
+Statuses: `Verified`, `Built & Signed (Device Install Blocked)`, `Excluded`, `Not Tested`.
 
 | Component | Status | Notes |
 |---|---|---|
-| Patched `LibretroDroid` AAR (`arm64-v8a`, `armeabi-v7a`) | Verified | OpenSL ES fallback & null `fifoBuffer` guard built cleanly (`android/patches/libretrodroid-audio.patch`) |
-| Multi-console cores (`fceumm`, `mgba`, `jaxe`, `snes9x2010`, `picodrive`, `stella2014`) | Verified | All 6 cores (12 ABI binaries) SHA-256 pinned in `library/native-cores.json` and executed on `M2101K6I` |
-| Curated legal catalog (`205` unique verified games across 9 consoles) | Verified | Normalized strings, SHA-256 checksums, explicit `licenseEvidence`; 205/205 launched on `M2101K6I` |
-| Authentic game artwork (`205 / 205`, 100%) | Verified | Active-viewport `PixelCopy` captures + Pillow validation (0 blanks, 0 duplicate PNGs), all bundled in APK `assets/art/` |
-| Native Android Console UI Redesign (`Shelf.kt`) | Verified | `#1A1918` / `#F3EEE5` / `#D95D24` palette, zero emojis, Hero/Library/Classics/PhonePad/Device/Settings/Game Details verified via device screenshots |
-| Offline Childhood Memory Search (`CatalogSearch.kt`) | Verified | Offline SQLite `FTS4` virtual table + non-piracy Historical Reference clues verified on device |
-| `PhonePad` QR Controller Mesh (`PhonePad.kt`, `pad.html`) | Verified | ZXing QR + `/pair` + PIN + `TooTallNate` WS verified over Wi-Fi LAN (`7.59 ms` avg RTT, `player 1`, chord injection) |
-| Hardware Intelligence, Calibration & `ThermalGuard` | Verified | `Vault.kt` + 60s calibration (`60.10 FPS`, P99 `17.44 ms`, `Excellent`) + `ThermalGuard` banner (`34.8–37.6 °C`, status `0`) |
-| SAF Staging Cache (`160 MiB` LRU) & `.rvpassport` Backup/Restore | Implemented | Multi-console ROM header validation, atomic saves, and `.rvpassport` ZIP logic implemented; system file-picker UI not manually tapped |
-| In-App Game Doctor & Sustainability Reuse Ledger (`GameDoctor.kt`) | Verified | Core/art/cache/BIOS/PhonePad/display readiness + persisted session timer surfaced in `Device` tab (`phone-device.png`) |
-| Windows USB Launcher & Scripts (`Setup.bat`, `console.py`, `vault.py`, `windows.ps1`) | Verified | Updated for native APK setup, multi-console imports, `doctor`, `profile`, `sync`, `backup --games`, `scrcpy --shortcut-mod=lalt,lsuper` |
-| Unit & Browser QA Suites (`tests/`) | Pending re-run | 10 unit tests + Edge shelf review + `device_e2e.py`; final pre-commit re-run queued |
-| Documentation, GPL-3.0 Notices & v0.2.0 Release | In progress | Updating README/CHANGELOG/docs, packaging clean ZIP + APK, pushing CI & GitHub Release |
+| Patched `LibretroDroid` AAR + 7 Cores (10 Consoles) | **Verified** | Added SHA-256 pinned `pcsx_rearmed` (`arm64-v8a`, `armeabi-v7a`) for PlayStation 1 alongside `fceumm`, `mgba`, `jaxe`, `snes9x2010`, `picodrive`, `stella2014` |
+| Nintendo DS (`melonds`) & N64 (`mupen64plus_next_gles3`) | **Excluded** | Tested on `M2101K6I`: blank screen without proprietary BIOS (`melonds`) / `0` rendered frames (`mupen64plus_next_gles3`) |
+| Curated Starter Catalog (`250` open-licensed games) | **Verified** | Normalized schema, SHA-256 checksums, explicit `licenseEvidence`, collections & player counts; `250/250` launched on `M2101K6I` |
+| Authentic Artwork & Caching (`250 / 250`) | **Verified** | `149` developer title art, `81` `PixelCopy` captures, `20` official covers (`0` duplicates); WebP bundled + `LruCache` in `Vault.kt` |
+| Franchise & `999-in-1` Catalog (`150` entries) | **Verified** | `library/franchise-catalog.json` + alias auto-recognition in `Storage.kt`/`vault.py` + separated `FTS4` v2 hits in `CatalogSearch.kt` |
+| Console UX Polish (`Shelf.kt`) | **Verified** | Curated Collection strip, `Mario`/`Contra`/`999-in-1` hubs, numbered `Classics` menu, focus selectors, separated `GameDoctor` stats (`screenshots/phone-*.png`) |
+| Hardened 4-Player `PhonePad` (`PhonePad.kt`, `pad.html`) | **Verified** | Brute-force `429` rate limit, active roster/Kick, 4 layouts, `ping:<seq>` telemetry: `4` concurrent clients at `6.42 ms` avg RTT (`7.82 ms` P95, `0.74 ms` jitter) |
+| Signed R8 Release Builds (`Core` vs `Complete`) | **Built & Signed (Device Install Blocked)** | `Core-arm64` (`6.50 MiB`) & `Complete` (`99.02 MiB`) built & `apksigner` verified; MIUI USB confirmation dialog (`INSTALL_FAILED_USER_RESTRICTED`) blocks unattended fresh install after uninstall |
+| Sustained 8-Minute Soak (`tests/soak_test.py 8`) | **Verified** | `498.1 s` across NES/SNES/Genesis/PS1: `0` crashes, max `35.3 °C` (`Thermal Status: 0`), max PSS `148.9 MiB` |
+| Desktop Tooling, Tests, Media & Docs | **Verified** | `unittest` (`11/11`), `browser_review.py` (`PASS`), `assets/demo.gif`, `CONTRIBUTING.md`, organized `docs/TEST_REPORT.md` & `development/` |
