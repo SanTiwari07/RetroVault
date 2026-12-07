@@ -152,9 +152,10 @@ class Shelf : Activity() {
         navBar.removeAllViews()
         listOf("Home", "Library", "Classics", "PhonePad", "Device", "Settings").forEach { tab ->
             val b = btn(tab, activeTab == tab) {
+                val prev = activeTab
                 activeTab = tab
                 classicsMode = (tab == "Classics")
-                if (tab == "Classics") {
+                if (tab == "Classics" || (tab == "Library" && prev != "Library")) {
                     collectionFilter = "All collections"
                     platformFilter = "All consoles"
                     genreFilter = "All genres"
@@ -734,6 +735,11 @@ class Shelf : Activity() {
         val crt = prefs.getBoolean("crt", false)
         settingRow("CRT Shader Effect", "Current: ${if (crt) "Enabled (auto-disabled if ThermalGuard triggers)" else "Disabled (crisp pixels)"}", "Toggle") {
             prefs.edit().putBoolean("crt", !crt).apply()
+            renderTab()
+        }
+        val touchPad = prefs.getBoolean("touchpad", true)
+        settingRow("On-Screen Touch Controller", "Current: ${if (touchPad) "Visible (D-pad, Start/Select, A/B/X/Y, L/R, Menu)" else "Hidden (for hardware keyboard or PhonePad)"}", "Toggle") {
+            prefs.edit().putBoolean("touchpad", !touchPad).apply()
             renderTab()
         }
 

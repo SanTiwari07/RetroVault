@@ -2,6 +2,9 @@ package org.retrovault.console
 
 import android.app.AlertDialog
 import android.graphics.Bitmap
+import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
 import android.os.*
 import android.util.AtomicFile
 import android.view.*
@@ -18,6 +21,7 @@ class GameActivity : ComponentActivity() {
     lateinit var id: String
     private lateinit var warning: TextView
     private lateinit var hud: LinearLayout
+    private lateinit var touchLayer: FrameLayout
     private val auditing by lazy { intent.getBooleanExtra("audit", false) }
     private var ready = false
     private var frames = 0
@@ -139,6 +143,18 @@ class GameActivity : ComponentActivity() {
             }
         })
         hud.addView(hudBtn("Exit (Esc)") { finish() })
+
+        val showPadPref = getSharedPreferences("shelf", 0).getBoolean("touchpad", true)
+        touchLayer = buildTouchPad(g.optString("platform", "NES")).apply {
+            visibility = if (!auditing && showPadPref) View.VISIBLE else View.GONE
+        }
+        hud.addView(hudBtn(if (touchLayer.visibility == View.VISIBLE) "Hide Pad" else "Show Pad") {
+            val next = touchLayer.visibility != View.VISIBLE
+            touchLayer.visibility = if (next) View.VISIBLE else View.GONE
+            getSharedPreferences("shelf", 0).edit().putBoolean("touchpad", next).apply()
+            hud.visibility = View.GONE
+        })
+        root.addView(touchLayer, FrameLayout.LayoutParams(-1, -1))
         root.addView(hud, FrameLayout.LayoutParams(-1, -2, Gravity.BOTTOM))
 
         core.setOnClickListener {
@@ -183,6 +199,131 @@ class GameActivity : ComponentActivity() {
                 if (ready) File(filesDir, "saves/$id/state-v1").takeIf { it.exists() }?.let { core.unserializeState(it.readBytes()) }
             }, 900)
         }
+    }
+
+    private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
+
+    private fun buildTouchPad(platform: String): FrameLayout {
+        val overlay = FrameLayout(this)
+
+        fun padBg(pressed: Boolean, circle: Boolean = false) = GradientDrawable().apply {
+            shape = if (circle) GradientDrawable.OVAL else GradientDrawable.RECTANGLE
+            if (!circle) cornerRadius = dp(10).toFloat()
+            setColor(if (pressed) 0xCCD95D24.toInt() else 0x80262422.toInt())
+            setStroke(dp(1), if (pressed) 0xFFF3EEE5.toInt() else 0x88AEA498.toInt())
+        }
+
+        fun keyBtn(label: String, keyCode: Int, wDp: Int = 52, hDp: Int = 52, circle: Boolean = false) = TextView(this).apply {
+            text = label
+            gravity = Gravity.CENTER
+            textSize = if (label.length > 2) 11f else 15f
+            typeface = Typeface.DEFAULT_BOLD
+            setTextColor(0xFFF3EEE5.toInt())
+            background = padBg(false, circle)
+            isClickable = true
+            contentDescription = "Pad $label"
+            var downAt = 0L
+            setOnTouchListener { v, ev ->
+                when (ev.actionMasked) {
+                    MotionEvent.ACTION_DOWN, MotionEvent.ACTION_POINTER_DOWN -> {
+                        downAt = SystemClock.elapsedRealtime()
+                        v.background = padBg(true, circle)
+                        if (ready) core.sendKeyEvent(KeyEvent.ACTION_DOWN, keyCode, 0)
+                        true
+                    }
+                    MotionEvent.ACTION_UP, MotionEvent.ACTION_POINTER_UP, MotionEvent.ACTION_CANCEL -> {
+                        val held = SystemClock.elapsedRealtime() - downAt
+                        val delay = (75L - held).coerceAtLeast(0L)
+                        timer.postDelayed({
+                            v.background = padBg(false, circle)
+                            if (::core.isInitialized && ready) core.sendKeyEvent(KeyEvent.ACTION_UP, keyCode, 0)
+                        }, delay)
+                        true
+                    }
+                    else -> true
+                }
+            }
+            layoutParams = FrameLayout.LayoutParams(dp(wDp), dp(hDp))
+        }
+
+        // Bottom-left D-Pad cross
+        val dpad = FrameLayout(this)
+        val cell = dp(50)
+        dpad.addView(keyBtn("^", KeyEvent.KEYCODE_DPAD_UP, 50, 50).apply {
+            (layoutParams as FrameLayout.LayoutParams).setMargins(cell, 0, 0, 0)
+        })
+        dpad.addView(keyBtn("<", KeyEvent.KEYCODE_DPAD_LEFT, 50, 50).apply {
+            (layoutParams as FrameLayout.LayoutParams).setMargins(0, cell, 0, 0)
+        })
+        dpad.addView(keyBtn(">", KeyEvent.KEYCODE_DPAD_RIGHT, 50, 50).apply {
+            (layoutParams as FrameLayout.LayoutParams).setMargins(cell * 2, cell, 0, 0)
+        })
+        dpad.addView(keyBtn("v", KeyEvent.KEYCODE_DPAD_DOWN, 50, 50).apply {
+            (layoutParams as FrameLayout.LayoutParams).setMargins(cell, cell * 2, 0, 0)
+        })
+        overlay.addView(dpad, FrameLayout.LayoutParams(cell * 3, cell * 3, Gravity.BOTTOM or Gravity.START).apply {
+            setMargins(dp(18), 0, 0, dp(16))
+        })
+
+        // Top-left & Top-right L / R shoulder buttons for 16-bit / 32-bit platforms
+        if (platform in setOf("SNES", "GameBoyAdvance", "PlayStation1")) {
+            overlay.addView(keyBtn("L", KeyEvent.KEYCODE_BUTTON_L1, 64, 38).apply {
+                layoutParams = FrameLayout.LayoutParams(dp(64), dp(38), Gravity.TOP or Gravity.START).apply {
+                    setMargins(dp(18), dp(14), 0, 0)
+                }
+            })
+            overlay.addView(keyBtn("R", KeyEvent.KEYCODE_BUTTON_R1, 64, 38).apply {
+                layoutParams = FrameLayout.LayoutParams(dp(64), dp(38), Gravity.TOP or Gravity.END).apply {
+                    setMargins(0, dp(14), dp(18), 0)
+                }
+            })
+        }
+
+        // Top-center Select / Menu / Start strip (keeps bottom title prompts clear)
+        val sysBar = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER }
+        sysBar.addView(keyBtn("SELECT", KeyEvent.KEYCODE_BUTTON_SELECT, 68, 36).apply {
+            layoutParams = LinearLayout.LayoutParams(dp(68), dp(36)).apply { rightMargin = dp(10) }
+        })
+        val menuPill = TextView(this).apply {
+            text = "MENU"
+            gravity = Gravity.CENTER
+            textSize = 11f
+            typeface = Typeface.DEFAULT_BOLD
+            setTextColor(0xFFF3EEE5.toInt())
+            background = padBg(false, false)
+            setOnClickListener {
+                hud.visibility = if (hud.visibility == View.VISIBLE) View.GONE else View.VISIBLE
+            }
+        }
+        sysBar.addView(menuPill, LinearLayout.LayoutParams(dp(58), dp(36)).apply { rightMargin = dp(10) })
+        sysBar.addView(keyBtn("START", KeyEvent.KEYCODE_BUTTON_START, 68, 36).apply {
+            layoutParams = LinearLayout.LayoutParams(dp(68), dp(36))
+        })
+        overlay.addView(sysBar, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.CENTER_HORIZONTAL).apply {
+            setMargins(0, dp(12), 0, 0)
+        })
+
+        // Bottom-right face buttons (B, A, plus X, Y on 4-button consoles)
+        val abPad = FrameLayout(this)
+        val has4Face = platform in setOf("SNES", "SegaGenesis", "PlayStation1")
+        abPad.addView(keyBtn("B", KeyEvent.KEYCODE_BUTTON_B, 56, 56, true).apply {
+            (layoutParams as FrameLayout.LayoutParams).setMargins(0, dp(56), 0, 0)
+        })
+        abPad.addView(keyBtn("A", KeyEvent.KEYCODE_BUTTON_A, 56, 56, true).apply {
+            (layoutParams as FrameLayout.LayoutParams).setMargins(dp(66), dp(34), 0, 0)
+        })
+        if (has4Face) {
+            abPad.addView(keyBtn("Y", KeyEvent.KEYCODE_BUTTON_Y, 48, 48, true).apply {
+                (layoutParams as FrameLayout.LayoutParams).setMargins(dp(4), 0, 0, 0)
+            })
+            abPad.addView(keyBtn("X", KeyEvent.KEYCODE_BUTTON_X, 48, 48, true).apply {
+                (layoutParams as FrameLayout.LayoutParams).setMargins(dp(70), 0, 0, 0)
+            })
+        }
+        overlay.addView(abPad, FrameLayout.LayoutParams(dp(128), dp(120), Gravity.BOTTOM or Gravity.END).apply {
+            setMargins(0, 0, dp(18), dp(16))
+        })
+        return overlay
     }
 
     override fun onStart() {
