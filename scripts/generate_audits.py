@@ -78,6 +78,7 @@ def main():
             ph = hashlib.sha256(png_file.read_bytes()).hexdigest()
             png_hashes.setdefault(ph, []).append(g["name"])
 
+        src_info = ART_SRC.get(sha, {})
         art_rows.append({
             "sha256": sha,
             "name": g["name"],
@@ -86,7 +87,10 @@ def main():
             "status": "Authentic" if valid_png else png_note,
             "width": w,
             "height": h,
-            "upstream_gallery_ref": ART_SRC.get(sha, {}).get("url", ""),
+            "artwork_type": src_info.get("artwork_type", "pixelcopy-emulator-capture" if png_file.is_file() else ""),
+            "artwork_license": src_info.get("license", g.get("license", "")),
+            "credit": src_info.get("credit", g.get("developer", "")),
+            "upstream_gallery_ref": src_info.get("url", ""),
         })
 
     with (DEV_DIR / "GAME_LIBRARY_AUDIT.csv").open("w", newline="", encoding="utf-8") as f:

@@ -204,3 +204,48 @@ ffb8cdb09d8fbc1bfeada5ea47accf5a8dcadeb35b3f372bdd29f870137d4ca0,Kesha Was Bird,
 698dc5ed0c370faa422be262cafe239bdeca44715cb5e7ea73fec1c003198ee3,Kesha Was Biird,CHIP-8,jaxe,Homebrew,Kesha,CC0-1.0,65000,Verified,244,16.668646,17.294636,18.757032,37.5
 299db4893a413d186599cf7dfa63ab981703ddae466900592ffc5f7fe98965e0,Kesha Was Niiinja,CHIP-8,jaxe,Homebrew,Kesha,CC0-1.0,39000,Verified,244,16.668281,17.046927,18.929739,37.5
 feba38dd5b7db1d59befc603bd4af7e40a50c14346c355196fad3d0096fbddc8,jub8 Song 1,CHIP-8,jaxe,Homebrew,your name here,CC0-1.0,56380,Verified,244,16.669375,16.919948,18.690052,37.6
+d8d7e1f61f1961f2ac71e273b9267fe480c220748d740f5160e0388b61a9ca92,31 in 1 Real Game,NES,fceumm,Arcade,Mojon Twins,LGPL-3.0,393232,Verified,292,16.640625,16.969844,17.758646,34.3
+dc7dfe0becee89c9de81c03a68b86cd4e4fab92ae4906dfd58b44fbeed187fbf,Sgt. Helmet - Training Day,NES,fceumm,Action,Mojon Twins,LGPL-3.0,40976,Verified,293,16.643855,17.052657,17.721458,34.3
+45838d03dd83372d70b3636852e9eb0547a9493c7bbad7b5daf4eaa055a35b93,Jet Paco - Space Agent,NES,fceumm,Platformer,Mojon Twins,LGPL-3.0,40976,Verified,293,16.638802,16.922291,17.575156,34.3
+c76222d50efee0ac625a43d0c39ed91870342c02b2a64bd3923698de9551e0eb,Lala The Magical,NES,fceumm,Platformer,Mojon Twins,LGPL-3.0,81936,Verified,292,16.641666,17.006146,20.879583,34.3
+849555eaccdd2739ad484084505ad68d66de762f55364ade735d3ab9ad4b0d0a,Sir Ababol Remastered,NES,fceumm,Platformer,Mojon Twins,LGPL-3.0,40976,Verified,292,16.639218,16.962553,17.659739,34.4
+9044af3c0096c99d80bd04c2e6b1e491f16e8f9472ad72293a5d8a417ab2f693,Wo Xiang Niao Niao,NES,fceumm,Platformer,Mojon Twins,LGPL-3.0,40976,Verified,293,16.639323,17.022812,17.740885,34.4
+fb0026dd31b0433dd24e81b7c7bee1dbdaa76e2cde60c81a2cdf4778f8e4b4eb,Yun,NES,fceumm,Arcade,Mojon Twins,LGPL-3.0,65552,Verified,292,16.636718,17.051146,18.556614,34.5
+30a4c063ec8a3d375bb59c62685c4a0ac2c74fbfdf71198115c4ee5cd9ba98a1,Double Action Blaster Guys,NES,fceumm,Platformer,NovaSquirrel,GPL-3.0,24592,Verified,293,16.645312,16.976667,17.459427,34.5
+01b764db2ebd393c37388e89a9e4adef853344eedcc5d1e42110c04a479e8476,F-FF,NES,fceumm,Racing,Pubby,MIT,65552,Verified,293,16.6425,17.014948,17.983177,34.6
+675f494d04d0adbe7d926eab70464ad9c12558465f7f6e0849aee80204ce38d3,Lunar Limit,NES,fceumm,Shooter,Pubby,MIT,40976,Verified,292,16.638178,17.111979,18.37448,34.6
+a1559cc5b15c05109484ab1b1470a4f6160cb0747cb15fad61cbeffe91fb02ff,Star Evil,NES,fceumm,Shooter,Pubby,MIT,40976,Verified,293,16.636354,17.054011,19.430989,34.7
+4e4d1dea5991d3f9d6ba5e6f0b0862e20eb3baf1224a169c34685ea138623639,Ralph 4,NES,fceumm,Adventure,Pubby,MIT,24592,Verified,293,16.645156,17.134688,18.101354,34.7
+e150603ced31fc65c917ea6eae376f085863bdc06a36186409f3a9af6d5b85a0,Spacey McRacey,NES,fceumm,Racing,Nathan Tolbert,CC-BY-3.0 / CC0,40976,Verified,293,16.637865,17.055,18.76698,34.8
+cae1cabed04c46aa84682f9666fe0e45df7525e2d8b81807286cc0d49186cdda,NesertBus,NES,fceumm,Racing,Fizzer,CC-BY-SA-4.0,24592,Verified,292,16.641198,16.947084,18.191094,34.8
+b2c4748a5b3651e393572046daf126213653b58b55472cdfdf4b863834dd0241,RHDE: Furniture Fight,NES,fceumm,Strategy,Damian Yerrick,FSFAP,32784,Verified,292,16.641302,17.100365,19.076459,34.9
+dc007ccbeeb8aebe19e8ec08091c0a1140a22254804d7443dc82f3b955934d8b,Zap Ruder,NES,fceumm,Arcade,Damian Yerrick,FSFAP,24592,Verified,293,16.638073,16.980417,18.400833,35.0
+40a7631e1ae15b2120437f080b623ea23c11d475429d568f11d33b0f80e234b1,Cybercoaster,NES,fceumm,Racing,Fizzer & noby,CC-BY-4.0,49168,Verified,292,16.63901,16.985833,17.497292,35.0
+2594fa54d67e5ea5dac92b8fa8233d6c2f0f146e54800288cc59e61447f435ad,Space Shooter NES,NES,fceumm,Shooter,Ximer612,MIT,45072,Verified,293,16.643802,16.997344,19.493333,35.0
+4f485e6583b3543ec6976c618c0bcfccd2a164ed7018cf92ff8c0f27b507061d,Annalog,NES,fceumm,Platformer,Matthew Steele,GPL-3.0,393232,Verified,293,16.63599,16.986355,18.574687,35.1
+5ff6c6c633683e43966c24205747a7526bbaa11f5bb0174ef7f33abc20411e16,Witch n Wiz,NES,fceumm,Puzzle,Matt Hughson,MIT,65552,Verified,293,16.645886,17.012292,18.503854,35.1
+1cab52e01173b43fed9d3d44f4f426932a88ec59ada923a812edd25942359327,Minekart Madness,NES,fceumm,Racing,Matt Hughson,MIT,65552,Verified,293,16.642709,16.940938,18.357864,35.2
+b3a29bc7d6c272ec9af42a21eea44872f17feadcb866a5098ba28a7fbbc78d2d,MegaMountain,NES,fceumm,Platformer,AdrianMakesGames & Damian Yerrick,GPL-3.0,40976,Verified,293,16.64099,16.969167,17.58073,35.2
+01e2506e7d8c2273364f9345c699d62239bfbca42d613f434a981c6ff5fbd31d,MashyMashy,NES,fceumm,Arcade,Mitch3b,MIT,24592,Verified,293,16.637865,17.126927,18.185052,35.2
+3f6f83b5cb0be44dcd1a905cd57a2a8a1a77d320585d1894d0a02c84b33d6067,Horizontal Shooter,SNES,snes9x2010,Shooter,The UnDisbeliever,MIT / CC0,109824,Verified,293,16.642656,16.983021,19.780416,35.3
+ab0b2ab0f7b10d0beba5fe8225b01a49c5b2387a7044c57f911e6cfb79d9faa7,Gold Rush,SegaGenesis,picodrive,Arcade,Andy Grind,MIT,2949120,Verified,293,16.665105,16.980104,17.907865,35.3
+9e36ab1cbece7ba2a7df7337af9bc25e90097ef560a0dc750b10cd01d375f2ae,Griel's Quest for the Sangraal,SegaGenesis,picodrive,Puzzle,MoonWatcherMD,Public Domain,2359296,Verified,292,16.655365,17.111771,18.863645,35.3
+14c9d2fa5fcba490f01b14adff6fd43c7ed63805ef68d48f9b599952c280d95d,Scorpion Illuminati,SegaGenesis,picodrive,Arcade,Haroldo-OK,Artistic-2.0,28120,Verified,292,16.66677,16.98651,17.612865,35.4
+c44c1d349ac7835b9a410ef3f58e9800897726c72be646208cf62dc9c8e0b975,Dragon's Castle,SegaGenesis,picodrive,Platformer,Sik,Zlib,175708,Verified,292,16.664739,16.997396,17.607812,35.4
+33688a957c5c857730adde492c52d3095113f82e304f36f63761ef3373b44d73,Mini Planets,SegaGenesis,picodrive,Platformer,Sik,Zlib,262144,Verified,293,16.66677,16.932813,17.770573,35.4
+27eaa8c0fb7df8d90c75c879279d08bdca8ecce8b39d80a336acfb770a34ee8c,Dragon Blaster,SegaMasterSystem,picodrive,Shooter,Haroldo-OK,MIT,147456,Verified,293,16.662604,17.095521,18.162084,35.5
+92ddd35e1ab6473bd7f97eb2551d9c0938802defb82130cd1c7bba6b8770e2ba,Platform Explorer,SegaMasterSystem,picodrive,Platformer,Steven Boland,GPL-2.0,262144,Verified,292,16.674531,17.113073,18.077917,35.5
+4b0fc42c8ab3d6d073dbc0f902b0fe35709e804613740ab52cb122bdb5082d4f,Data Storm,SegaMasterSystem,picodrive,Shooter,Haroldo-OK,Unlicense,32768,Verified,293,16.669635,16.991198,17.587344,35.5
+105db3289c04699ec9557dcf9c9b38401d96699dcff65cbb34353384691c4b08,Colossal Cave Adventure SMS,SegaMasterSystem,picodrive,Adventure,Haroldo-OK,Unlicense,524288,Verified,293,16.669635,17.073906,18.23349,35.6
+7d0e2cc26d5f8fd1b6b0652e200782d818b59778e381d5bfb5fd2fdfc7773103,3D City,SegaMasterSystem,picodrive,Shooter,Steven Boland,GPL-2.0,65536,Verified,292,16.667188,17.137761,18.270104,35.6
+5e75173abb1e6d3badc303b14a14160bdc94dd906fc1d771ce3463493e208408,2048 SMS,SegaMasterSystem,picodrive,Puzzle,Sanqui,Zlib,32768,Verified,293,16.664948,17.008593,17.746927,35.6
+fa15de57991bc4f2d29663be6b9a901df03e05a182bf44d93dc0a6d26fd6f91a,Blast Arena Advance,GameBoyAdvance,mgba,Multiplayer,Mathew Carr,MIT,1242192,Verified,291,16.743802,17.148542,17.829687,35.7
+91632c5ca19622b8bcf26d1640574584f8b89db42f1a102ad092e654a70ee888,Pnakys,GameBoyAdvance,mgba,Puzzle,Torlus,Public Domain,235252,Verified,291,16.741355,17.042604,18.082083,35.7
+5971bffa860aab50466c9b670e2ccd7ef625b0379bb68d1ca0dfec159c02374e,Galaxian GBA Demake,GameBoyAdvance,mgba,Shooter,angelchips13,MIT,455428,Verified,291,16.741198,17.269062,17.785937,35.7
+e075fc685b9d534e0fa44893b26990492de25750fa10bf32c3fbe81c54dd46c8,Gematrix,GameBoyAdvance,mgba,Puzzle,Issung,GPL-3.0,1184496,Verified,290,16.744688,17.13302,18.652396,35.8
+24311677e8c24cf1e34f854ec75d706f2f08c0798f4bd8a781a600e439dcf291,Cascade 7,GameBoyAdvance,mgba,Puzzle,Mick Schroeder,MIT,224924,Verified,291,16.745989,17.077187,17.747396,35.8
+687ee40663910fc9b5a151aeaadfb949198910cecbc122481b56ced18fb3989e,Flip,GameBoyAdvance,mgba,Arcade,a-bpm,MIT,6046372,Verified,289,16.744531,17.092917,18.035156,35.8
+a8b347c5987703779a9ce0494af0f6d91ff3e25e9daf663f426ba07352eee49f,Dino GBA,GameBoyAdvance,mgba,Platformer,mikhvl,MIT,543384,Verified,291,16.743073,17.141458,18.398698,35.9
+6a93aacd69bac183d87cb6228ba34709f4e138058ed7cae6cf39273537c8b720,AGB Hack,GameBoyAdvance,mgba,RPG,Donnie Russell,GPL-2.0,543372,Verified,291,16.741823,17.047135,17.474115,35.9
+5313fe8d2733d7d8e0ce5b53c4708552b8fb4daffe25fb5fb841cee350e7ff60,Pipes 2600,Atari2600,stella2014,Puzzle,albf,MIT,8192,Verified,290,16.693437,17.005833,18.335729,35.9
+2f41feba2023cbdcd9c1c3d4cfc3d8d1a7f1a2de0afea2e7a050b84640d6eaf8,Tetrade PSX,PlayStation1,pcsx_rearmed,Puzzle,Logan Campbell,MIT,3196368,Verified,291,16.668802,17.089375,19.228855,35.9

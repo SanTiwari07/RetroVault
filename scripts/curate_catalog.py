@@ -22,6 +22,7 @@ EXT_BY_PLATFORM = {
     "GameBoy": ".gb",
     "GameBoyColor": ".gbc",
     "GameBoyAdvance": ".gba",
+    "PlayStation1": ".bin",
     "CHIP-8": ".ch8",
 }
 
@@ -34,6 +35,7 @@ CORE_BY_PLATFORM = {
     "GameBoy": "mgba",
     "GameBoyColor": "mgba",
     "GameBoyAdvance": "mgba",
+    "PlayStation1": "pcsx_rearmed",
     "CHIP-8": "jaxe",
 }
 
@@ -87,6 +89,8 @@ def valid_rom(platform, data):
         return len(data) >= 8192
     if platform == "Atari2600":
         return len(data) in (2048, 4096, 8192, 16384, 32768, 65536)
+    if platform == "PlayStation1":
+        return len(data) >= 32768
     if platform == "CHIP-8":
         return 2 <= len(data) <= 65024
     return False
@@ -355,6 +359,232 @@ def main():
          "https://raw.githubusercontent.com/moorejh28/genemedic/master/genemedic.bin",
          "https://github.com/moorejh28/genemedic", (".bin", ".a26"),
          "Retro arcade edutainment game about genome medicine for Atari 2600."),
+        # --- v0.3.0 High-Quality Multi-Console Expansion ---
+        ("31 in 1 Real Game", "NES", "Arcade", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/31in1realgame-multicart.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/31in1realgame-multicart.txt", (".nes",),
+         "Classic Chinese-multicart-inspired 31-in-1 NES anthology tribute with arcade challenges."),
+        ("Sgt. Helmet - Training Day", "NES", "Action", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/sgthelmet.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/sgthelmet.txt", (".nes",),
+         "Run-and-gun action mission rescue adventure for the NES."),
+        ("Jet Paco - Space Agent", "NES", "Platformer", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/jetpaco.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/jetpaco.txt", (".nes",),
+         "Jetpack-powered arcade sci-fi platformer for the NES."),
+        ("Lala The Magical", "NES", "Platformer", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/lala.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/lala.txt", (".nes",),
+         "Charming magic puzzle platformer built natively for NES."),
+        ("Sir Ababol Remastered", "NES", "Platformer", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/sir-ababol-remastered.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/sir-ababol-remastered.txt", (".nes",),
+         "Sword-wielding medieval side-scrolling platformer for NES."),
+        ("Wo Xiang Niao Niao", "NES", "Platformer", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/wo-xiang-niao-niao.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/wo-xiang-niao-niao.txt", (".nes",),
+         "Precision platformer adventure across vertical stages on NES."),
+        ("Yun", "NES", "Arcade", "Mojon Twins", "LGPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/yun.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/yun.txt", (".nes",),
+         "Bubble-shooting single-screen arcade action game for NES."),
+        ("Double Action Blaster Guys", "NES", "Platformer", "NovaSquirrel", "GPL-3.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/dabg.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/dabg.txt", (".nes",),
+         "Simultaneous 2-player co-op action platformer with 32 levels and boss battles."),
+        ("F-FF", "NES", "Racing", "Pubby", "MIT",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/fff.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/fff.txt", (".nes",),
+         "High-speed arcade NES racer inspired by classic overhead circuits."),
+        ("Lunar Limit", "NES", "Shooter", "Pubby", "MIT",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/lunarlimit.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/lunarlimit.txt", (".nes",),
+         "Rotating orbital satellite shooter built for 60 FPS NES play."),
+        ("Star Evil", "NES", "Shooter", "Pubby", "MIT",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/starevil.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/starevil.txt", (".nes",),
+         "Vertical arcade space shoot-em-up inspired by classic 80s wave shooters."),
+        ("Ralph 4", "NES", "Adventure", "Pubby", "MIT",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/ralph4.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/ralph4.txt", (".nes",),
+         "Top-down NES maze action adventure."),
+        ("Spacey McRacey", "NES", "Racing", "Nathan Tolbert", "CC-BY-3.0 / CC0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/spaceymcracey.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/spaceymcracey.txt", (".nes",),
+         "4-player chaotic multiplayer space combat racing party game for NES."),
+        ("NesertBus", "NES", "Racing", "Fizzer", "CC-BY-SA-4.0",
+         "https://github.com/retrobrews/nes-games",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/nesertbus.nes",
+         "https://github.com/retrobrews/nes-games/blob/master/nesertbus.txt", (".nes",),
+         "Endurance highway driving simulator built natively for NES."),
+        ("RHDE: Furniture Fight", "NES", "Strategy", "Damian Yerrick", "FSFAP",
+         "https://github.com/pinobatch/rhde-nes",
+         "https://raw.githubusercontent.com/nesdev-org/homebrew-db/HEAD/entries/rhde/rhde.nes",
+         "https://github.com/pinobatch/rhde-nes/blob/master/LICENSE.txt", (".nes",),
+         "2-player simultaneous home-fortification and artillery battle strategy game."),
+        ("Zap Ruder", "NES", "Arcade", "Damian Yerrick", "FSFAP",
+         "https://github.com/pinobatch/zap-ruder",
+         "https://raw.githubusercontent.com/nesdev-org/homebrew-db/HEAD/entries/zap-ruder/ruder.nes",
+         "https://github.com/pinobatch/zap-ruder/blob/master/LICENSE.txt", (".nes",),
+         "Classic arcade light-gun & fast-reflex minigame collection for NES."),
+        ("Cybercoaster", "NES", "Racing", "Fizzer & noby", "CC-BY-4.0",
+         "https://github.com/nesdev-org/homebrew-db",
+         "https://raw.githubusercontent.com/nesdev-org/homebrew-db/HEAD/entries/cybercoaster/cybercoaster.nes",
+         "https://github.com/nesdev-org/homebrew-db/blob/HEAD/entries/cybercoaster/game.json", (".nes",),
+         "Neon high-speed track coaster racer running natively on NES."),
+        ("Space Shooter NES", "NES", "Shooter", "Ximer612", "MIT",
+         "https://github.com/Ximer612/Space-Shooter-NES-Homebrew",
+         "https://raw.githubusercontent.com/Ximer612/Space-Shooter-NES-Homebrew/HEAD/SpaceShooter.NES",
+         "https://github.com/Ximer612/Space-Shooter-NES-Homebrew", (".nes",),
+         "Wave-based NES space shooter homebrew."),
+        ("Annalog", "NES", "Platformer", "Matthew Steele", "GPL-3.0",
+         "https://github.com/mdsteele/annalog",
+         "https://github.com/mdsteele/annalog/releases/download/v1.0.0/annalog-v1.0.0.nes",
+         "https://github.com/mdsteele/annalog", (".nes",),
+         "Full-length open-source NES Metroidvania adventure with interconnected stages."),
+        ("Witch n Wiz", "NES", "Puzzle", "Matt Hughson", "MIT",
+         "https://github.com/mhughson/mbh-A53-witchnwiz",
+         "https://github.com/mhughson/mbh-A53-witchnwiz/releases/download/v1.0.0-nesdevcompo/witchnwiz_2021_02_22_nes_dev_v_1_0_0.nes",
+         "https://github.com/mhughson/mbh-A53-witchnwiz", (".nes",),
+         "NESdev Compo 2nd-place grid-pushing puzzle platformer."),
+        ("Minekart Madness", "NES", "Racing", "Matt Hughson", "MIT",
+         "https://github.com/mhughson/mbh-cart",
+         "https://github.com/mhughson/mbh-cart/releases/download/v1.0/minekart_madness.nes",
+         "https://github.com/mhughson/mbh-cart", (".nes",),
+         "High-speed minecart jump-and-race NES action game."),
+        ("MegaMountain", "NES", "Platformer", "AdrianMakesGames & Damian Yerrick", "GPL-3.0",
+         "https://github.com/pinobatch/MegaMountainNES",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/megamountain.nes",
+         "https://github.com/pinobatch/MegaMountainNES", (".nes",),
+         "Side-scrolling action platformer traversing mountain peaks on NES."),
+        ("MashyMashy", "NES", "Arcade", "Mitch3b", "MIT",
+         "https://github.com/mitch3b/MashyMashy",
+         "https://raw.githubusercontent.com/retrobrews/nes-games/master/mashymashy.nes",
+         "https://github.com/mitch3b/MashyMashy", (".nes",),
+         "Fast-finger multiplayer speed-mashing arcade challenge for NES."),
+        ("Horizontal Shooter", "SNES", "Shooter", "The UnDisbeliever", "MIT / CC0",
+         "https://github.com/undisbeliever/horizontal-shooter",
+         "https://raw.githubusercontent.com/retrobrews/snes-games/master/horizontal-shooter.sfc",
+         "https://github.com/retrobrews/snes-games/blob/master/horizontal-shooter.txt", (".sfc", ".smc"),
+         "16-bit side-scrolling space shoot-em-up with original MIT code and CC0 pixel art."),
+        ("Gold Rush", "SegaGenesis", "Arcade", "Andy Grind", "MIT",
+         "https://github.com/andwn/gold-rush",
+         "https://raw.githubusercontent.com/retrobrews/md-games/master/goldrush.bin",
+         "https://github.com/andwn/gold-rush", (".bin", ".md"),
+         "Sega Genesis action arcade treasure chase."),
+        ("Griel's Quest for the Sangraal", "SegaGenesis", "Puzzle", "MoonWatcherMD", "Public Domain",
+         "https://github.com/retrobrews/md-games",
+         "https://raw.githubusercontent.com/retrobrews/md-games/master/grielsquest.bin",
+         "https://github.com/retrobrews/md-games/blob/master/grielsquest.txt", (".bin", ".md"),
+         "Public-domain dungeon puzzle adventure for Sega Mega Drive / Genesis."),
+        ("Scorpion Illuminati", "SegaGenesis", "Arcade", "Haroldo-OK", "Artistic-2.0",
+         "https://github.com/retrobrews/md-games",
+         "https://raw.githubusercontent.com/retrobrews/md-games/master/scorpionilluminati.bin",
+         "https://github.com/retrobrews/md-games/blob/master/scorpionilluminati.txt", (".bin", ".md"),
+         "68000 assembly arcade rhythm action game for Sega Genesis."),
+        ("Dragon's Castle", "SegaGenesis", "Platformer", "Sik", "Zlib",
+         "https://github.com/sikthehedgehog/dragon",
+         "https://raw.githubusercontent.com/retrobrews/md-games/master/dragonscastle.bin",
+         "https://github.com/sikthehedgehog/dragon", (".bin", ".md"),
+         "Side-scrolling Sega Genesis castle platformer by Sik."),
+        ("Mini Planets", "SegaGenesis", "Platformer", "Sik", "Zlib",
+         "https://github.com/sikthehedgehog/miniplanets",
+         "https://raw.githubusercontent.com/retrobrews/md-games/master/miniplanets.bin",
+         "https://github.com/sikthehedgehog/miniplanets", (".bin", ".md"),
+         "Gravity-hopping planetoid platformer for Sega Genesis."),
+        ("Dragon Blaster", "SegaMasterSystem", "Shooter", "Haroldo-OK", "MIT",
+         "https://github.com/haroldo-ok/dragon-blaster",
+         "https://github.com/haroldo-ok/dragon-blaster/releases/download/v1.0/dragon_blaster.v1.0.sms.zip",
+         "https://github.com/haroldo-ok/dragon-blaster", (".sms",),
+         "Dragon-themed side-scrolling shoot-em-up for Sega Master System."),
+        ("Platform Explorer", "SegaMasterSystem", "Platformer", "Steven Boland", "GPL-2.0",
+         "https://github.com/SteveProXNA/PlatformExplorerSMS",
+         "https://raw.githubusercontent.com/retrobrews/sms-games/master/platformexplorer.sms",
+         "https://github.com/SteveProXNA/PlatformExplorerSMS", (".sms",),
+         "Retro 8-bit obstacle platformer for Sega Master System."),
+        ("Data Storm", "SegaMasterSystem", "Shooter", "Haroldo-OK", "Unlicense",
+         "https://github.com/haroldo-ok/datastorm",
+         "https://raw.githubusercontent.com/retrobrews/sms-games/master/datastorm.sms",
+         "https://github.com/haroldo-ok/datastorm", (".sms",),
+         "Defender-inspired high-speed side-scrolling shooter for Sega Master System."),
+        ("Colossal Cave Adventure SMS", "SegaMasterSystem", "Adventure", "Haroldo-OK", "Unlicense",
+         "https://github.com/retrobrews/sms-games",
+         "https://raw.githubusercontent.com/retrobrews/sms-games/master/colossalcaveadventure.sms",
+         "https://github.com/retrobrews/sms-games/blob/master/colossalcaveadventure.txt", (".sms",),
+         "Classic interactive fiction adventure adapted for Sega Master System."),
+        ("3D City", "SegaMasterSystem", "Shooter", "Steven Boland", "GPL-2.0",
+         "https://github.com/SteveProXNA/3Dcity",
+         "https://raw.githubusercontent.com/retrobrews/sms-games/master/3dcity.sms",
+         "https://github.com/SteveProXNA/3Dcity", (".sms",),
+         "Pseudo-3D arcade target shooter on Sega Master System."),
+        ("2048 SMS", "SegaMasterSystem", "Puzzle", "Sanqui", "Zlib",
+         "https://github.com/Sanqui/2048-gb",
+         "https://raw.githubusercontent.com/retrobrews/sms-games/master/2048sanqui.sms",
+         "https://github.com/Sanqui/2048-gb", (".sms",),
+         "Number-sliding puzzle edition for Sega Master System."),
+        ("Blast Arena Advance", "GameBoyAdvance", "Multiplayer", "Mathew Carr", "MIT",
+         "https://github.com/retrobrews/gba-games",
+         "https://raw.githubusercontent.com/retrobrews/gba-games/master/blastarenaadvance.gba",
+         "https://github.com/retrobrews/gba-games/blob/master/blastarenaadvance.txt", (".gba",),
+         "Bomberman-inspired multiplayer bomb arena action game for GBA."),
+        ("Pnakys", "GameBoyAdvance", "Puzzle", "Torlus", "Public Domain",
+         "https://github.com/retrobrews/gba-games",
+         "https://raw.githubusercontent.com/retrobrews/gba-games/master/pnakys.bin",
+         "https://github.com/retrobrews/gba-games/blob/master/pnakys.txt", (".bin", ".gba"),
+         "Color-matching arcade puzzle game for Game Boy Advance."),
+        ("Galaxian GBA Demake", "GameBoyAdvance", "Shooter", "angelchips13", "MIT",
+         "https://github.com/angelchips13/galaxian-gba-demake",
+         "https://raw.githubusercontent.com/angelchips13/galaxian-gba-demake/HEAD/galaxian-gba-homebrew.gba",
+         "https://github.com/angelchips13/galaxian-gba-demake", (".gba",),
+         "60 FPS fixed arcade alien shooter built natively for GBA."),
+        ("Gematrix", "GameBoyAdvance", "Puzzle", "Issung", "GPL-3.0",
+         "https://github.com/Issung/Gematrix",
+         "https://github.com/Issung/Gematrix/releases/download/v1/GematrixV1.gba",
+         "https://github.com/Issung/Gematrix", (".gba",),
+         "GBA Jam 2024 fast-paced gem-matching arcade puzzle game."),
+        ("Cascade 7", "GameBoyAdvance", "Puzzle", "Mick Schroeder", "MIT",
+         "https://github.com/mick-schroeder/gba-cascade7",
+         "https://github.com/mick-schroeder/gba-cascade7/releases/download/v1.0.0/CASCADE7.gba",
+         "https://github.com/mick-schroeder/gba-cascade7", (".gba",),
+         "Chain-reaction number puzzle inspired by Drop7 for Game Boy Advance."),
+        ("Flip", "GameBoyAdvance", "Arcade", "a-bpm", "MIT",
+         "https://github.com/a-bpm/Flip",
+         "https://github.com/a-bpm/Flip/releases/download/v1.0/flip.gba",
+         "https://github.com/a-bpm/Flip", (".gba",),
+         "Arcade gravity-flipping reflex action game for GBA."),
+        ("Dino GBA", "GameBoyAdvance", "Platformer", "mikhvl", "MIT",
+         "https://github.com/mikhvl/dino-gba",
+         "https://github.com/mikhvl/dino-gba/releases/download/v0.31/dino.gba",
+         "https://github.com/mikhvl/dino-gba", (".gba",),
+         "Side-scrolling endless dinosaur runner built with Butano for GBA."),
+        ("AGB Hack", "GameBoyAdvance", "RPG", "Donnie Russell", "GPL-2.0",
+         "https://github.com/retrobrews/gba-games",
+         "https://raw.githubusercontent.com/retrobrews/gba-games/master/agbhack.bin",
+         "https://github.com/retrobrews/gba-games/blob/master/agbhack.txt", (".bin", ".gba"),
+         "Classic ASCII/tile roguelike dungeon adventure ported to GBA."),
+        ("Pipes 2600", "Atari2600", "Puzzle", "albf", "MIT",
+         "https://github.com/albf/pipes-2600",
+         "https://raw.githubusercontent.com/albf/pipes-2600/HEAD/pipe2600.bin",
+         "https://github.com/albf/pipes-2600", (".bin", ".a26"),
+         "Pipe-connecting arcade puzzle written for Atari 2600."),
+        ("Tetrade PSX", "PlayStation1", "Puzzle", "Logan Campbell", "MIT",
+         "https://github.com/Logan-Campbell/Tetrade",
+         "https://github.com/Logan-Campbell/Tetrade/releases/download/v1.0/TETRADE_PSX.bin",
+         "https://github.com/Logan-Campbell/Tetrade", (".bin",),
+         "2-player competitive falling-block puzzle game built with PSn00bSDK for PlayStation 1."),
     ]
 
     for name, plat, genre, dev, lic, src, url, lev, exts, desc in direct:
@@ -389,6 +619,44 @@ def main():
                 p.get("desc", ""),
                 {"variant": p.get("platform", "chip8"), "options": p.get("options", {})},
             )
+
+    # Enrich collections and multiplayer tags across all curated entries
+    def classify_collections(g):
+        plat = g["platform"]
+        genre = (g.get("genre") or "").lower()
+        name = (g.get("name") or "").lower()
+        desc = (g.get("description") or "").lower()
+        text = f"{name} {genre} {desc}"
+        cols = []
+        if plat == "CHIP-8":
+            cols.append("CHIP-8 Collection")
+        else:
+            cols.append("Homebrew Showcase")
+            if plat in ("NES", "SNES", "SegaGenesis", "Atari2600", "SegaMasterSystem") or any(k in text for k in ("arcade", "table tennis", "pac-man", "galaxian", "battle", "kart", "31 in 1")):
+                cols.append("Childhood Classics")
+        if any(k in text for k in ("arcade", "pong", "flappy", "pac-man", "galaxian", "tetris", "breakout", "snake", "rhythm", "table tennis")):
+            cols.append("Arcade Essentials")
+        if any(k in text for k in ("platformer", "jump", "mario", "squirrel", "knight", "runner", "castlevania", "metroidvania", "castle", "dragon")):
+            cols.append("Platforming Adventures")
+        if any(k in text for k in ("shooter", "shoot-em-up", "blaster", "shmup", "helmet", "galaxian", "tyrian", "galaxy", "star")):
+            cols.append("Run and Gun")
+        if any(k in text for k in ("racing", "racer", "kart", "driver", "coaster", "bus", "track")):
+            cols.append("Racing Legends")
+        if any(k in text for k in ("tank", "artillery", "scorched", "battle", "war")):
+            cols.append("Tank Battles")
+        if any(k in text for k in ("puzzle", "2048", "sudoku", "maze", "bloxorz", "picross", "gematrix", "cascade", "pnakys", "pipes", "memory", "concentration")):
+            cols.append("Puzzle Classics")
+        if g.get("players", 1) >= 2 or any(k in text for k in ("2-player", "two-player", "multiplayer", "4-player", "2 player", "versus", "battle royale", "co-op")):
+            cols.append("Multiplayer Essentials")
+            g["players"] = max(2, g.get("players", 2))
+        else:
+            g.setdefault("players", 1)
+        if plat in ("SNES", "SegaGenesis", "SegaMasterSystem", "PlayStation1", "Atari2600"):
+            cols.append("Hidden Gems")
+        return list(dict.fromkeys(cols))
+
+    for g in cat:
+        g["collections"] = classify_collections(g)
 
     CATALOG_PATH.write_text(json.dumps(cat, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     by_plat = {}

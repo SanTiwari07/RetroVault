@@ -14,7 +14,12 @@
     "verification": "source license reviewed; binary hash pinned",
     "licenseEvidence": "https://github.com/sgadrat/super-tilt-bro",
     "path": "Games/NES/cd5aa1cd306c07fdf22ace164070dc7a7afe72c561e34945c2a0f5eefb6d1c20.nes",
-    "crc32": "4c6e66ed"
+    "crc32": "4c6e66ed",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics"
+    ]
   },
   {
     "name": "Nova the Squirrel",
@@ -31,7 +36,13 @@
     "verification": "source license reviewed; binary hash pinned",
     "licenseEvidence": "https://github.com/NovaSquirrel/NovaTheSquirrel",
     "path": "Games/NES/b7cf50596f2f7ec1a1b7f77e033c9a52f743bb15e9ef15ae0cb0cf6ce9609a98.nes",
-    "crc32": "0b752bee"
+    "crc32": "0b752bee",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "2048gb",
@@ -48,11 +59,16 @@
     "path": "Games/GameBoy/3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f.gb",
     "sha256": "3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f",
     "size": 32768,
-    "crc32": "4380cc7a"
+    "crc32": "4380cc7a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "5 mazes",
-    "developer": "godai / Gniazdo \u015awiat\u00f3w",
+    "developer": "godai / Gniazdo Światów",
     "genre": "Puzzle",
     "platform": "GameBoy",
     "license": "CC-BY-SA 4.0",
@@ -65,7 +81,12 @@
     "path": "Games/GameBoy/4cb6a4a021056164dfad11ba041cb1c36d7453d2ebe6bb7fa9fe4b3eadbc4c60.gb",
     "sha256": "4cb6a4a021056164dfad11ba041cb1c36d7453d2ebe6bb7fa9fe4b3eadbc4c60",
     "size": 262144,
-    "crc32": "217ac01e"
+    "crc32": "217ac01e",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "A Slime Travel",
@@ -82,7 +103,11 @@
     "path": "Games/GameBoyColor/a92919a1e0d78683f0a245de55d3fc1a0fc07df74a758084ab2e552cb3bc115c.gbc",
     "sha256": "a92919a1e0d78683f0a245de55d3fc1a0fc07df74a758084ab2e552cb3bc115c",
     "size": 262144,
-    "crc32": "6567c128"
+    "crc32": "6567c128",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Airaki",
@@ -99,7 +124,11 @@
     "path": "Games/GameBoyColor/fd8fe6e023d9969935e05e7469c0f687f34a430d1a71fdeb5bb30183ce1ea2dd.gb",
     "sha256": "fd8fe6e023d9969935e05e7469c0f687f34a430d1a71fdeb5bb30183ce1ea2dd",
     "size": 32768,
-    "crc32": "f427eee1"
+    "crc32": "f427eee1",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "AIRPLANZ",
@@ -116,7 +145,14 @@
     "path": "Games/GameBoy/736b821e17f5509d9b0088289977e1232e18338cad923f3e5588300d8622a662.gb",
     "sha256": "736b821e17f5509d9b0088289977e1232e18338cad923f3e5588300d8622a662",
     "size": 32768,
-    "crc32": "25af1601"
+    "crc32": "25af1601",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Tank Battles",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Big2Small",
@@ -133,7 +169,12 @@
     "path": "Games/GameBoyColor/59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2.gb",
     "sha256": "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2",
     "size": 65536,
-    "crc32": "b0401d96"
+    "crc32": "b0401d96",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Bit Bang",
@@ -150,7 +191,12 @@
     "path": "Games/GameBoy/2a4e25370cab3fa7b76a7ca630321b585be70aa4030ac776228c0641154c7735.gb",
     "sha256": "2a4e25370cab3fa7b76a7ca630321b585be70aa4030ac776228c0641154c7735",
     "size": 32768,
-    "crc32": "db90efa7"
+    "crc32": "db90efa7",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Breksta's Cat",
@@ -167,7 +213,12 @@
     "path": "Games/GameBoy/e46dc09ce51b0bf3ca5c4539350ab7e2d4ea4d428329540605aa0a978ac3ece8.gb",
     "sha256": "e46dc09ce51b0bf3ca5c4539350ab7e2d4ea4d428329540605aa0a978ac3ece8",
     "size": 131072,
-    "crc32": "2e00e50b"
+    "crc32": "2e00e50b",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Carazu",
@@ -184,7 +235,11 @@
     "path": "Games/GameBoy/eef9dea9ecba15be7b21f3495e8c8bad937a0b2245cac09eec8baf61dfc91fb5.gb",
     "sha256": "eef9dea9ecba15be7b21f3495e8c8bad937a0b2245cac09eec8baf61dfc91fb5",
     "size": 262144,
-    "crc32": "c4e1e239"
+    "crc32": "c4e1e239",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "<corrib75>",
@@ -201,7 +256,11 @@
     "path": "Games/GameBoyColor/9ef17859e70db0adb10f4e7b843f4228a4369acc51ec4b8142515937d7a58ff8.gb",
     "sha256": "9ef17859e70db0adb10f4e7b843f4228a4369acc51ec4b8142515937d7a58ff8",
     "size": 131072,
-    "crc32": "b463cfe1"
+    "crc32": "b463cfe1",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "CrossConnect",
@@ -218,7 +277,12 @@
     "path": "Games/GameBoyColor/5465e7b4aa37ee0d630d2e63a026f282e8d17c213a2bd9f087417e68061e8b95.gbc",
     "sha256": "5465e7b4aa37ee0d630d2e63a026f282e8d17c213a2bd9f087417e68061e8b95",
     "size": 32768,
-    "crc32": "e1af3972"
+    "crc32": "e1af3972",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Crystal Lake",
@@ -235,7 +299,11 @@
     "path": "Games/GameBoy/1688e11265c729eecbd26e46c4090dfcdcb79637800b8ca92d6c3170684826c5.gb",
     "sha256": "1688e11265c729eecbd26e46c4090dfcdcb79637800b8ca92d6c3170684826c5",
     "size": 1048576,
-    "crc32": "1e941fbd"
+    "crc32": "1e941fbd",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Dashy No Witch",
@@ -252,7 +320,11 @@
     "path": "Games/GameBoy/102e04c6559afec6d007c1ded5c32c14492a1fa680b86384e3fb8100e189bdf1.gb",
     "sha256": "102e04c6559afec6d007c1ded5c32c14492a1fa680b86384e3fb8100e189bdf1",
     "size": 65536,
-    "crc32": "2ad47b83"
+    "crc32": "2ad47b83",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Dawn Will Come",
@@ -269,7 +341,11 @@
     "path": "Games/GameBoyColor/3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f.gb",
     "sha256": "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f",
     "size": 2097152,
-    "crc32": "bb64f51c"
+    "crc32": "bb64f51c",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Potion Panic (Demo)",
@@ -286,7 +362,12 @@
     "path": "Games/GameBoyColor/86922a48308031d5ca7e79cecbfbe3b4d41c8f094e0c2a5f90b6ced362d708f8.gbc",
     "sha256": "86922a48308031d5ca7e79cecbfbe3b4d41c8f094e0c2a5f90b6ced362d708f8",
     "size": 262144,
-    "crc32": "82a58b4b"
+    "crc32": "82a58b4b",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Domination",
@@ -303,7 +384,12 @@
     "path": "Games/GameBoy/3e87c6be7de03ecb97690a5dbcffac312344807eaae31ceaec71df9d24c0c133.gb",
     "sha256": "3e87c6be7de03ecb97690a5dbcffac312344807eaae31ceaec71df9d24c0c133",
     "size": 65536,
-    "crc32": "4ba5a54f"
+    "crc32": "4ba5a54f",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Dusky Dungeon",
@@ -320,11 +406,15 @@
     "path": "Games/GameBoyColor/e57c333cbddee9e47ee078936be9804a1d9fb95c3fd7a36d2689e26d526f4428.gb",
     "sha256": "e57c333cbddee9e47ee078936be9804a1d9fb95c3fd7a36d2689e26d526f4428",
     "size": 262144,
-    "crc32": "7c41cef6"
+    "crc32": "7c41cef6",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "El Dueloroso",
-    "developer": "Adri\u00e1n JG",
+    "developer": "Adrián JG",
     "genre": "Homebrew",
     "platform": "GameBoy",
     "license": "GPL-3.0",
@@ -337,11 +427,15 @@
     "path": "Games/GameBoy/21b8c78aec985c9c9335db154b186adde9e2aaba32fc7ed76c9cf37cb8ffcf3c.gb",
     "sha256": "21b8c78aec985c9c9335db154b186adde9e2aaba32fc7ed76c9cf37cb8ffcf3c",
     "size": 65536,
-    "crc32": "fb199f23"
+    "crc32": "fb199f23",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Escape Obliterizer Deluxe",
-    "developer": "Jo\u00e3o Godinho",
+    "developer": "João Godinho",
     "genre": "Homebrew",
     "platform": "GameBoyColor",
     "license": "GPL-3.0",
@@ -354,11 +448,15 @@
     "path": "Games/GameBoyColor/7784d2e829ece4c6da154701051c1881f49c9c069667f7b6a65e666849750e81.gb",
     "sha256": "7784d2e829ece4c6da154701051c1881f49c9c069667f7b6a65e666849750e81",
     "size": 32768,
-    "crc32": "7c1ebc60"
+    "crc32": "7c1ebc60",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Europa rescue!",
-    "developer": "godai / Gniazdo \u015awiat\u00f3w",
+    "developer": "godai / Gniazdo Światów",
     "genre": "Adventure",
     "platform": "GameBoyColor",
     "license": "CC-BY-SA 4.0",
@@ -371,7 +469,11 @@
     "path": "Games/GameBoyColor/96ed044ab6bb97683bd4369a749e8f07679feb1b02decb92f14e9b79afc6b82c.gbc",
     "sha256": "96ed044ab6bb97683bd4369a749e8f07679feb1b02decb92f14e9b79afc6b82c",
     "size": 1048576,
-    "crc32": "7f6e5d97"
+    "crc32": "7f6e5d97",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Flooder",
@@ -388,7 +490,12 @@
     "path": "Games/GameBoyColor/fc5b3c68dc9a8685eabe3dc69f937a0e703a236821b3d710bc60c797a85957e4.gb",
     "sha256": "fc5b3c68dc9a8685eabe3dc69f937a0e703a236821b3d710bc60c797a85957e4",
     "size": 32768,
-    "crc32": "b0fca59a"
+    "crc32": "b0fca59a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "GB Corp.",
@@ -405,7 +512,11 @@
     "path": "Games/GameBoyColor/5a39926a23ff50448859b2d924d8bba5a8c68db91563783f0c593a3aa8e7bad3.gb",
     "sha256": "5a39926a23ff50448859b2d924d8bba5a8c68db91563783f0c593a3aa8e7bad3",
     "size": 32768,
-    "crc32": "fd2e40f4"
+    "crc32": "fd2e40f4",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "GB-Wordyl",
@@ -422,7 +533,12 @@
     "path": "Games/GameBoyColor/acc12e3e920e0c432606846da60a5ca9bba21f8012304e8de4a26f88273d14de.gb",
     "sha256": "acc12e3e920e0c432606846da60a5ca9bba21f8012304e8de4a26f88273d14de",
     "size": 32768,
-    "crc32": "fd3be915"
+    "crc32": "fd3be915",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "GBHack",
@@ -439,7 +555,12 @@
     "path": "Games/GameBoyColor/f93a27e8b6272771bbba96105a2754f27ffc3f8317d71c063bdbd60dd0d74527.gbc",
     "sha256": "f93a27e8b6272771bbba96105a2754f27ffc3f8317d71c063bdbd60dd0d74527",
     "size": 262144,
-    "crc32": "d7dc9bec"
+    "crc32": "d7dc9bec",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Geometrix",
@@ -456,7 +577,12 @@
     "path": "Games/GameBoyColor/f13575af6bf87003c3eef8c2cab67a49ca6b02aa23ff6a31a38beb96d6eb1795.gbc",
     "sha256": "f13575af6bf87003c3eef8c2cab67a49ca6b02aa23ff6a31a38beb96d6eb1795",
     "size": 32768,
-    "crc32": "36ddbadd"
+    "crc32": "36ddbadd",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Grub Glide",
@@ -473,7 +599,11 @@
     "path": "Games/GameBoy/7cb3d8ae5dd5d042436982f0e78a5daab4d99620eb50adb260cab9b37221b9c0.gb",
     "sha256": "7cb3d8ae5dd5d042436982f0e78a5daab4d99620eb50adb260cab9b37221b9c0",
     "size": 65536,
-    "crc32": "b972ce41"
+    "crc32": "b972ce41",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Namihey",
@@ -490,7 +620,11 @@
     "path": "Games/GameBoyColor/d63f596767594c20bd276d5422b80f95304d35ede11271e0d54d8d968d6fbcfc.gb",
     "sha256": "d63f596767594c20bd276d5422b80f95304d35ede11271e0d54d8d968d6fbcfc",
     "size": 65536,
-    "crc32": "7356fa09"
+    "crc32": "7356fa09",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "JP",
@@ -507,11 +641,16 @@
     "path": "Games/GameBoy/417fa2e7287fb26f27bc90f51e36c3edb7f5a6745654af870b2cb6fa587bdc8a.gb",
     "sha256": "417fa2e7287fb26f27bc90f51e36c3edb7f5a6745654af870b2cb6fa587bdc8a",
     "size": 65536,
-    "crc32": "7d7f7530"
+    "crc32": "7d7f7530",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Labirinth",
-    "developer": "godai / Gniazdo \u015awiat\u00f3w",
+    "developer": "godai / Gniazdo Światów",
     "genre": "Adventure",
     "platform": "GameBoyColor",
     "license": "CC-BY-SA 4.0",
@@ -524,7 +663,11 @@
     "path": "Games/GameBoyColor/b0a2efc53c9d1770e75cbdbb410e96fdf2bc6ea049249ea269bc1da0f4d92f8a.gbc",
     "sha256": "b0a2efc53c9d1770e75cbdbb410e96fdf2bc6ea049249ea269bc1da0f4d92f8a",
     "size": 524288,
-    "crc32": "72dd64e6"
+    "crc32": "72dd64e6",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Libbet and the Magic Floor",
@@ -541,7 +684,12 @@
     "path": "Games/GameBoyColor/079d161bf2bff4f3baec01339b4f6f02ff6f966c69456885a165b97aac11fa12.gb",
     "sha256": "079d161bf2bff4f3baec01339b4f6f02ff6f966c69456885a165b97aac11fa12",
     "size": 32768,
-    "crc32": "96d18cfa"
+    "crc32": "96d18cfa",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "madpews battlegrounds",
@@ -558,7 +706,13 @@
     "path": "Games/GameBoy/6aa0bfb4223def21034226ce61550ed1efb64da72a2b41a2f7d702a902ece4f3.gb",
     "sha256": "6aa0bfb4223def21034226ce61550ed1efb64da72a2b41a2f7d702a902ece4f3",
     "size": 32768,
-    "crc32": "0dc88d90"
+    "crc32": "0dc88d90",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Tank Battles"
+    ]
   },
   {
     "name": "El Jamon Volador",
@@ -575,7 +729,11 @@
     "path": "Games/GameBoy/c2868703b46215ca13fec107a02875dab04e0ee639515fb116a48d07d34e5a15.gb",
     "sha256": "c2868703b46215ca13fec107a02875dab04e0ee639515fb116a48d07d34e5a15",
     "size": 32768,
-    "crc32": "655ab5dd"
+    "crc32": "655ab5dd",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Max Pirate",
@@ -592,7 +750,11 @@
     "path": "Games/GameBoy/ade748a976cc87d382cf538daf441a3545c324c81d5fcda1f89ec0511b227d7a.gb",
     "sha256": "ade748a976cc87d382cf538daf441a3545c324c81d5fcda1f89ec0511b227d7a",
     "size": 32768,
-    "crc32": "7d469b66"
+    "crc32": "7d469b66",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "PlantBoy",
@@ -609,7 +771,11 @@
     "path": "Games/GameBoy/4b62569dfa8eda20912166b66306ff71885282916e78d760e2a7e3ec4ab3aa01.gb",
     "sha256": "4b62569dfa8eda20912166b66306ff71885282916e78d760e2a7e3ec4ab3aa01",
     "size": 16384,
-    "crc32": "c5df3756"
+    "crc32": "c5df3756",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "qulqy",
@@ -626,7 +792,12 @@
     "path": "Games/GameBoyColor/bd133d953b54a86b75464e766ba767182758b1eb14399b8b0aac22ff16d3ee5a.gbc",
     "sha256": "bd133d953b54a86b75464e766ba767182758b1eb14399b8b0aac22ff16d3ee5a",
     "size": 32768,
-    "crc32": "c5b761cc"
+    "crc32": "c5b761cc",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Pocket Dragster",
@@ -643,7 +814,13 @@
     "path": "Games/GameBoy/94d39dfb37aa46c4d7d2523d0d518b0a9d2acbc1bc2d7c5fe73f990566896ff4.gb",
     "sha256": "94d39dfb37aa46c4d7d2523d0d518b0a9d2acbc1bc2d7c5fe73f990566896ff4",
     "size": 32768,
-    "crc32": "5b9225d5"
+    "crc32": "5b9225d5",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun",
+      "Racing Legends"
+    ]
   },
   {
     "name": "Porklike GB",
@@ -660,7 +837,11 @@
     "path": "Games/GameBoy/d4ee86833a580c92aa789aef03407b90a6cc6eb27e70d3477c41c970d0cf3f11.gb",
     "sha256": "d4ee86833a580c92aa789aef03407b90a6cc6eb27e70d3477c41c970d0cf3f11",
     "size": 65536,
-    "crc32": "edd13ca4"
+    "crc32": "edd13ca4",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "PostBot",
@@ -677,7 +858,12 @@
     "path": "Games/GameBoy/65824d3d7df8003f19923b38055a0660c20542cc363894091da661d9d49d13ad.gb",
     "sha256": "65824d3d7df8003f19923b38055a0660c20542cc363894091da661d9d49d13ad",
     "size": 65536,
-    "crc32": "7daea6a1"
+    "crc32": "7daea6a1",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Postie",
@@ -694,7 +880,11 @@
     "path": "Games/GameBoyColor/a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98.gbc",
     "sha256": "a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98",
     "size": 262144,
-    "crc32": "50393a65"
+    "crc32": "50393a65",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Rebound",
@@ -711,7 +901,11 @@
     "path": "Games/GameBoyColor/195765b8ca3b0fb7d37b7b92d0242d6c7e01ec71f27f93e565fa081e449cbb92.gbc",
     "sha256": "195765b8ca3b0fb7d37b7b92d0242d6c7e01ec71f27f93e565fa081e449cbb92",
     "size": 131072,
-    "crc32": "bcad55cb"
+    "crc32": "bcad55cb",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Renegade Rush",
@@ -728,7 +922,11 @@
     "path": "Games/GameBoy/0511a3de1bb59a5bd8bcf4e1463df7ea03a2aae66f30542b85ee51aa25f527a6.gb",
     "sha256": "0511a3de1bb59a5bd8bcf4e1463df7ea03a2aae66f30542b85ee51aa25f527a6",
     "size": 65536,
-    "crc32": "e77d4be8"
+    "crc32": "e77d4be8",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Rex Run",
@@ -745,7 +943,11 @@
     "path": "Games/GameBoy/9e074f66648f709528e4fc908dd979d098d74ab54cb24d09a75fa69d674eccaf.gb",
     "sha256": "9e074f66648f709528e4fc908dd979d098d74ab54cb24d09a75fa69d674eccaf",
     "size": 32768,
-    "crc32": "032f41fe"
+    "crc32": "032f41fe",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Rex Runner GB",
@@ -762,7 +964,12 @@
     "path": "Games/GameBoyColor/91bd12159d30e86cf4eb0312f28ff1c394e701085d6a8ca641ed92b2bcc8429c.gb",
     "sha256": "91bd12159d30e86cf4eb0312f28ff1c394e701085d6a8ca641ed92b2bcc8429c",
     "size": 32768,
-    "crc32": "8bb9790b"
+    "crc32": "8bb9790b",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Shock Lobster",
@@ -779,7 +986,11 @@
     "path": "Games/GameBoy/f14efd0340903b1b00d7e8b4b39687d4bc33355ac7742267ccfddfe92f54a611.gb",
     "sha256": "f14efd0340903b1b00d7e8b4b39687d4bc33355ac7742267ccfddfe92f54a611",
     "size": 32768,
-    "crc32": "6c46f671"
+    "crc32": "6c46f671",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Snake",
@@ -796,7 +1007,12 @@
     "path": "Games/GameBoyColor/eda9a5a9455ed13e496abca8fff765122c0f79b624fab736b407fd68c29adf7e.gb",
     "sha256": "eda9a5a9455ed13e496abca8fff765122c0f79b624fab736b407fd68c29adf7e",
     "size": 32768,
-    "crc32": "a510146a"
+    "crc32": "a510146a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Squishy the Turtle",
@@ -813,7 +1029,11 @@
     "path": "Games/GameBoy/ac1e2eff95cdcf71ed931bd16c88f080038977b8b9dcde433bc023ee6b86c021.gb",
     "sha256": "ac1e2eff95cdcf71ed931bd16c88f080038977b8b9dcde433bc023ee6b86c021",
     "size": 131072,
-    "crc32": "56348c79"
+    "crc32": "56348c79",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Sushi Nights",
@@ -830,7 +1050,11 @@
     "path": "Games/GameBoy/5b3203e60e8815acf75e25c5ae369815da047c0f46b81ad3bcc8513ce7167e25.gb",
     "sha256": "5b3203e60e8815acf75e25c5ae369815da047c0f46b81ad3bcc8513ce7167e25",
     "size": 131072,
-    "crc32": "91d6342c"
+    "crc32": "91d6342c",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Tobu Tobu Girl",
@@ -847,7 +1071,11 @@
     "path": "Games/GameBoy/5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f.gb",
     "sha256": "5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f",
     "size": 262144,
-    "crc32": "ed12be6c"
+    "crc32": "ed12be6c",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Trabant",
@@ -864,7 +1092,11 @@
     "path": "Games/GameBoyColor/d8d89d8972b1282ca30d3d3603bed462ba2bd704d9e767769c373f713d858127.gbc",
     "sha256": "d8d89d8972b1282ca30d3d3603bed462ba2bd704d9e767769c373f713d858127",
     "size": 32768,
-    "crc32": "4cb795a6"
+    "crc32": "4cb795a6",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Tuff",
@@ -881,7 +1113,11 @@
     "path": "Games/GameBoyColor/ca28220f7f04460cef5d652a6298989ff00efe92e2a08a67f874bc865d98f7a6.gb",
     "sha256": "ca28220f7f04460cef5d652a6298989ff00efe92e2a08a67f874bc865d98f7a6",
     "size": 65536,
-    "crc32": "e9140a3b"
+    "crc32": "e9140a3b",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "uCity",
@@ -898,7 +1134,11 @@
     "path": "Games/GameBoyColor/0d608db175dd8ba22780be5df5fc17bf135876f6964f58ee141e4f8d81c62947.gbc",
     "sha256": "0d608db175dd8ba22780be5df5fc17bf135876f6964f58ee141e4f8d81c62947",
     "size": 131072,
-    "crc32": "0a9c0c1a"
+    "crc32": "0a9c0c1a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Unstoppable Knight",
@@ -915,7 +1155,12 @@
     "path": "Games/GameBoyColor/42637b68a3d2806062ba410eb848e7ff2c021829a0fb616d15e3b56643f241fc.gb",
     "sha256": "42637b68a3d2806062ba410eb848e7ff2c021829a0fb616d15e3b56643f241fc",
     "size": 32768,
-    "crc32": "4d41655a"
+    "crc32": "4d41655a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Waternet",
@@ -932,7 +1177,13 @@
     "path": "Games/GameBoyColor/76bfa37e0db237d5d50a3084fca9a876592aaabfd6a9533adadd2d356998423d.gbc",
     "sha256": "76bfa37e0db237d5d50a3084fca9a876592aaabfd6a9533adadd2d356998423d",
     "size": 32768,
-    "crc32": "ef202121"
+    "crc32": "ef202121",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "WYRMHOLE",
@@ -949,7 +1200,12 @@
     "path": "Games/GameBoy/a5e07f89119ee9c93aa50ec1ff828b2441781fa9b1a137f03af7b6c53ce03252.gb",
     "sha256": "a5e07f89119ee9c93aa50ec1ff828b2441781fa9b1a137f03af7b6c53ce03252",
     "size": 32768,
-    "crc32": "15872e8f"
+    "crc32": "15872e8f",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun"
+    ]
   },
   {
     "name": "Pizza Palace",
@@ -966,7 +1222,11 @@
     "path": "Games/GameBoyColor/40ae5e447079216af2a95ff446039aa3b65d42edaffee9e113305d1a4bf5ed33.gb",
     "sha256": "40ae5e447079216af2a95ff446039aa3b65d42edaffee9e113305d1a4bf5ed33",
     "size": 262144,
-    "crc32": "7073e6ad"
+    "crc32": "7073e6ad",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "BeatBeast",
@@ -983,7 +1243,12 @@
     "path": "Games/GameBoyAdvance/2a4986bdf6bd65601f1ae08f471d0aafc3e23d57f594162f77f351a1150e43eb.gba",
     "sha256": "2a4986bdf6bd65601f1ae08f471d0aafc3e23d57f594162f77f351a1150e43eb",
     "size": 33506864,
-    "crc32": "1821da49"
+    "crc32": "1821da49",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun"
+    ]
   },
   {
     "name": "Apotris",
@@ -1000,7 +1265,12 @@
     "path": "Games/GameBoyAdvance/e5e7b124407d97cb1268b3bde4239bd2f018e133b1cb7990a635fc01937e78f6.gba",
     "sha256": "e5e7b124407d97cb1268b3bde4239bd2f018e133b1cb7990a635fc01937e78f6",
     "size": 4194304,
-    "crc32": "9b777cba"
+    "crc32": "9b777cba",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Attack on Voxelburg",
@@ -1017,7 +1287,12 @@
     "path": "Games/GameBoyAdvance/9522f3e7a89640616c5397cf259785a85839692df9099a6caf73cc8a422a80ec.gba",
     "sha256": "9522f3e7a89640616c5397cf259785a85839692df9099a6caf73cc8a422a80ec",
     "size": 827676,
-    "crc32": "941c1fe0"
+    "crc32": "941c1fe0",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun"
+    ]
   },
   {
     "name": "GBAtris",
@@ -1034,7 +1309,14 @@
     "path": "Games/GameBoyAdvance/607ba9f6ad2a3b7af9863bc8ee979fe77c77619119c22e8ab04cfa4729255c67.gba",
     "sha256": "607ba9f6ad2a3b7af9863bc8ee979fe77c77619119c22e8ab04cfa4729255c67",
     "size": 2343292,
-    "crc32": "95ec96d8"
+    "crc32": "95ec96d8",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun",
+      "Tank Battles",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "GRIMLIGHT: The Hollow Bell",
@@ -1051,7 +1333,13 @@
     "path": "Games/GameBoyAdvance/440759f57cde56652713421c1d537c9742363981fe5a3190960962a46f6f8132.gba",
     "sha256": "440759f57cde56652713421c1d537c9742363981fe5a3190960962a46f6f8132",
     "size": 51716,
-    "crc32": "1d0b4d6a"
+    "crc32": "1d0b4d6a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Tank Battles",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Trogdor for Game Boy Advance",
@@ -1068,7 +1356,13 @@
     "path": "Games/GameBoyAdvance/0dffc8fadf30fad67942c35aa5996a2d0aa92da66be585ea52e3b5961770ca36.gba",
     "sha256": "0dffc8fadf30fad67942c35aa5996a2d0aa92da66be585ea52e3b5961770ca36",
     "size": 4854904,
-    "crc32": "0efb52af"
+    "crc32": "0efb52af",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "MeteoRain (GBA Jam 2021)",
@@ -1085,7 +1379,11 @@
     "path": "Games/GameBoyAdvance/ce45d4624c385bf2aa4545aee8613cfff5f4b1f3879a0c704dfc5e349f64798d.gba",
     "sha256": "ce45d4624c385bf2aa4545aee8613cfff5f4b1f3879a0c704dfc5e349f64798d",
     "size": 1710503,
-    "crc32": "c03ecaaa"
+    "crc32": "c03ecaaa",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Galactic Quest",
@@ -1102,7 +1400,11 @@
     "path": "Games/GameBoyAdvance/fc998703b8abd960e718c76facab75ed89fa4e7eb3ff8fad6ebf9ea23475770a.gba",
     "sha256": "fc998703b8abd960e718c76facab75ed89fa4e7eb3ff8fad6ebf9ea23475770a",
     "size": 2687076,
-    "crc32": "f13f3fbd"
+    "crc32": "f13f3fbd",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Skyland",
@@ -1119,7 +1421,11 @@
     "path": "Games/GameBoyAdvance/1446735f17c00d4a2d369160e7716a0c66ea9ea292f89fdf998783682a044044.gba",
     "sha256": "1446735f17c00d4a2d369160e7716a0c66ea9ea292f89fdf998783682a044044",
     "size": 24693968,
-    "crc32": "93dcb295"
+    "crc32": "93dcb295",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Solar Guard",
@@ -1136,7 +1442,12 @@
     "path": "Games/GameBoyAdvance/cfd07990e0fa05611fb36b3230d68cea4b65ae11482e822b5b6f97a32a8b88b0.gba",
     "sha256": "cfd07990e0fa05611fb36b3230d68cea4b65ae11482e822b5b6f97a32a8b88b0",
     "size": 4272776,
-    "crc32": "be245083"
+    "crc32": "be245083",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun"
+    ]
   },
   {
     "name": "The Hat Chooses the Wizard",
@@ -1153,7 +1464,11 @@
     "path": "Games/GameBoyAdvance/77d180e4d4668256e7af39403d107ff522bdaa0ede27a206772ac05d5b36a066.gba",
     "sha256": "77d180e4d4668256e7af39403d107ff522bdaa0ede27a206772ac05d5b36a066",
     "size": 2097152,
-    "crc32": "fedf3381"
+    "crc32": "fedf3381",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "The purple night",
@@ -1170,7 +1485,11 @@
     "path": "Games/GameBoyAdvance/646c2a5d3405c82c7f165bfdff99e3ffd372b02f861017da9ec1f623cdfb3edc.gba",
     "sha256": "646c2a5d3405c82c7f165bfdff99e3ffd372b02f861017da9ec1f623cdfb3edc",
     "size": 8388608,
-    "crc32": "76f60f0a"
+    "crc32": "76f60f0a",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "xniq",
@@ -1187,7 +1506,12 @@
     "path": "Games/GameBoyAdvance/49da35070ebfc3760a07354a0f90a68c16bd0590046cc99d8a7dfcd947563cc1.gba",
     "sha256": "49da35070ebfc3760a07354a0f90a68c16bd0590046cc99d8a7dfcd947563cc1",
     "size": 1436448,
-    "crc32": "ddb5205d"
+    "crc32": "ddb5205d",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Into The GarlicScape",
@@ -1224,7 +1548,11 @@
     "path": "Games/CHIP-8/697ab21a6c03a3ceb011f0be984fbfd5c1f9efff656ebfe70125cfca417fddf2.ch8",
     "sha256": "697ab21a6c03a3ceb011f0be984fbfd5c1f9efff656ebfe70125cfca417fddf2",
     "size": 8947,
-    "crc32": "00319bd2"
+    "crc32": "00319bd2",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Super NeatBoy",
@@ -1261,7 +1589,12 @@
     "path": "Games/CHIP-8/fde2a2c9e4c20a90409b704c0896a93935f6aab256be6867d31f431e2ef87892.ch8",
     "sha256": "fde2a2c9e4c20a90409b704c0896a93935f6aab256be6867d31f431e2ef87892",
     "size": 10084,
-    "crc32": "d19d5321"
+    "crc32": "d19d5321",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Eaty The Alien",
@@ -1291,7 +1624,11 @@
     "path": "Games/CHIP-8/de0f7bdd3c0e500d92770dde97bdfd335c7c15b360e329bae7998d7fe9c00d74.ch8",
     "sha256": "de0f7bdd3c0e500d92770dde97bdfd335c7c15b360e329bae7998d7fe9c00d74",
     "size": 3431,
-    "crc32": "92e250ca"
+    "crc32": "92e250ca",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Fuse",
@@ -1324,7 +1661,11 @@
     "path": "Games/CHIP-8/15741b8a4bf581ce4e3bfc2d7fc8a79080a20b68c1d06c24f28f8a0072a327c6.ch8",
     "sha256": "15741b8a4bf581ce4e3bfc2d7fc8a79080a20b68c1d06c24f28f8a0072a327c6",
     "size": 424,
-    "crc32": "7bf7a0cc"
+    "crc32": "7bf7a0cc",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Black Rainbow",
@@ -1357,7 +1698,11 @@
     "path": "Games/CHIP-8/e8ce4ecff1a7da44a431f4f33e8e71a9cb7fe21c60a1f9993d8d581165ed396e.ch8",
     "sha256": "e8ce4ecff1a7da44a431f4f33e8e71a9cb7fe21c60a1f9993d8d581165ed396e",
     "size": 3302,
-    "crc32": "8bd69060"
+    "crc32": "8bd69060",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Slippery Slope",
@@ -1390,7 +1735,12 @@
     "path": "Games/CHIP-8/9b41321353363bea616d51e1d63435e583c6ca8772ec78d6ceea33f21c89169d.ch8",
     "sha256": "9b41321353363bea616d51e1d63435e583c6ca8772ec78d6ceea33f21c89169d",
     "size": 2482,
-    "crc32": "7713ca7a"
+    "crc32": "7713ca7a",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "ChipWar",
@@ -1414,7 +1764,12 @@
     "path": "Games/CHIP-8/a1eef7d9d4fd18df301a2b70e2ff8082d133796bb30c090797ed03107c5a5784.ch8",
     "sha256": "a1eef7d9d4fd18df301a2b70e2ff8082d133796bb30c090797ed03107c5a5784",
     "size": 1777,
-    "crc32": "d3ae6f4c"
+    "crc32": "d3ae6f4c",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Cave Explorer",
@@ -1438,7 +1793,11 @@
     "path": "Games/CHIP-8/45e7470121c0700d105e6149b53fecdeb467aebe19a9f39deb74f7b32adadf12.ch8",
     "sha256": "45e7470121c0700d105e6149b53fecdeb467aebe19a9f39deb74f7b32adadf12",
     "size": 3299,
-    "crc32": "ca1ac4c4"
+    "crc32": "ca1ac4c4",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Sw8 Copter",
@@ -1464,7 +1823,11 @@
     "path": "Games/CHIP-8/27aa4f147a6a12c956fc1df3c5bdc887a70d2cef99d016ff973115f779925809.ch8",
     "sha256": "27aa4f147a6a12c956fc1df3c5bdc887a70d2cef99d016ff973115f779925809",
     "size": 409,
-    "crc32": "846a766a"
+    "crc32": "846a766a",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Wonky Pong",
@@ -1488,7 +1851,12 @@
     "path": "Games/CHIP-8/8bf6ee42086fdb5fafb3d308fe578f9e5636b268a499f91990eb681d660f572f.ch8",
     "sha256": "8bf6ee42086fdb5fafb3d308fe578f9e5636b268a499f91990eb681d660f572f",
     "size": 538,
-    "crc32": "82d2dba8"
+    "crc32": "82d2dba8",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Grad School Simulator 2014",
@@ -1514,7 +1882,11 @@
     "path": "Games/CHIP-8/44ced9c3a14b3b60ab6223e50a6752a8b1a581e128fde745cae7a44ecc3d4b95.ch8",
     "sha256": "44ced9c3a14b3b60ab6223e50a6752a8b1a581e128fde745cae7a44ecc3d4b95",
     "size": 1326,
-    "crc32": "1e6e34bd"
+    "crc32": "1e6e34bd",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Outlaw",
@@ -1538,7 +1910,11 @@
     "path": "Games/CHIP-8/7e45f3eeeafd3cb825f150b51020df4a49212a556e095387382970636c6be0dc.ch8",
     "sha256": "7e45f3eeeafd3cb825f150b51020df4a49212a556e095387382970636c6be0dc",
     "size": 512,
-    "crc32": "04bcde0a"
+    "crc32": "04bcde0a",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "RPS",
@@ -1565,7 +1941,11 @@
     "path": "Games/CHIP-8/42e6c179c296f30a3db59baa875601e239298aad3a3976bc30f0bbaf6aed165d.ch8",
     "sha256": "42e6c179c296f30a3db59baa875601e239298aad3a3976bc30f0bbaf6aed165d",
     "size": 2017,
-    "crc32": "cc8dacc1"
+    "crc32": "cc8dacc1",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Octo: a Chip 8 Story",
@@ -1592,7 +1972,11 @@
     "path": "Games/CHIP-8/9ffb79961b47bca8f14f56227581842f437ffe717174dc557b9301e87f6f3855.ch8",
     "sha256": "9ffb79961b47bca8f14f56227581842f437ffe717174dc557b9301e87f6f3855",
     "size": 3581,
-    "crc32": "96eb506d"
+    "crc32": "96eb506d",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Pumpkin \"Dreess\" Up",
@@ -1619,7 +2003,11 @@
     "path": "Games/CHIP-8/27853797c78ff6fc0bc33cb6d5ccd42c2e2ac8ed35b7400f36398bff13f1bbcd.ch8",
     "sha256": "27853797c78ff6fc0bc33cb6d5ccd42c2e2ac8ed35b7400f36398bff13f1bbcd",
     "size": 1374,
-    "crc32": "7245c957"
+    "crc32": "7245c957",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "DVN8",
@@ -1652,7 +2040,11 @@
     "path": "Games/CHIP-8/9948c67c0d6b883112da9d1321ceddcd1f650f557728e87044005272986bde55.ch8",
     "sha256": "9948c67c0d6b883112da9d1321ceddcd1f650f557728e87044005272986bde55",
     "size": 3340,
-    "crc32": "7caf14b6"
+    "crc32": "7caf14b6",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Octo Rancher",
@@ -1685,7 +2077,11 @@
     "path": "Games/CHIP-8/61c76586b85a8289fae78c89f8326327fc01bcb7b9f98b37f8579df305e736d8.ch8",
     "sha256": "61c76586b85a8289fae78c89f8326327fc01bcb7b9f98b37f8579df305e736d8",
     "size": 3284,
-    "crc32": "a5569572"
+    "crc32": "a5569572",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Tank!",
@@ -1705,7 +2101,12 @@
     "path": "Games/CHIP-8/7ad2da93a858564fc54d2d233a4e7bfb93b3dc2e70e77d236bb87d2173fb49b0.ch8",
     "sha256": "7ad2da93a858564fc54d2d233a4e7bfb93b3dc2e70e77d236bb87d2173fb49b0",
     "size": 1993,
-    "crc32": "b9ee2e0b"
+    "crc32": "b9ee2e0b",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Rockto",
@@ -1729,7 +2130,11 @@
     "path": "Games/CHIP-8/c81318283dc7d3abb91329254f909e523e81ad01ae05e3dedb523dda6a666917.ch8",
     "sha256": "c81318283dc7d3abb91329254f909e523e81ad01ae05e3dedb523dda6a666917",
     "size": 1594,
-    "crc32": "36df976a"
+    "crc32": "36df976a",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Flight Runner",
@@ -1753,7 +2158,12 @@
     "path": "Games/CHIP-8/982b4799ec822369ea26f0884669fd23caeec805d10e5e9caff434e0851b2e5e.ch8",
     "sha256": "982b4799ec822369ea26f0884669fd23caeec805d10e5e9caff434e0851b2e5e",
     "size": 295,
-    "crc32": "0927a336"
+    "crc32": "0927a336",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Turnover '77",
@@ -1780,7 +2190,11 @@
     "path": "Games/CHIP-8/017f4d82026928beface2bcf17dce62dffde1ff6f168469db97c06e7ec303e42.ch8",
     "sha256": "017f4d82026928beface2bcf17dce62dffde1ff6f168469db97c06e7ec303e42",
     "size": 2144,
-    "crc32": "57bf1f94"
+    "crc32": "57bf1f94",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Ultimate Tic-tac-toe",
@@ -1807,7 +2221,11 @@
     "path": "Games/CHIP-8/4ceca535049733ddd45c10ec121a8f249d683756a955459e9c0331c80a618d42.ch8",
     "sha256": "4ceca535049733ddd45c10ec121a8f249d683756a955459e9c0331c80a618d42",
     "size": 1596,
-    "crc32": "9af75a01"
+    "crc32": "9af75a01",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "T8NKS",
@@ -1837,7 +2255,12 @@
     "path": "Games/CHIP-8/778e9e4794bc9126b4d15dad4d9875c2b2616413bd40d3f4612a136e40a82a1a.ch8",
     "sha256": "778e9e4794bc9126b4d15dad4d9875c2b2616413bd40d3f4612a136e40a82a1a",
     "size": 33005,
-    "crc32": "86877566"
+    "crc32": "86877566",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Sub-Terr8nia",
@@ -1870,7 +2293,11 @@
     "path": "Games/CHIP-8/40741b3e782fab4d896319d944c56f0da016bc081129f908df42abf43e01e685.ch8",
     "sha256": "40741b3e782fab4d896319d944c56f0da016bc081129f908df42abf43e01e685",
     "size": 3579,
-    "crc32": "80433485"
+    "crc32": "80433485",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Octopeg",
@@ -1900,7 +2327,11 @@
     "path": "Games/CHIP-8/3f12cccceacf4545005a876c0959cf3ab1a24143fafa2e1081fce54d0a6439ed.ch8",
     "sha256": "3f12cccceacf4545005a876c0959cf3ab1a24143fafa2e1081fce54d0a6439ed",
     "size": 3512,
-    "crc32": "bc7eb54d"
+    "crc32": "bc7eb54d",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Masquer8",
@@ -1930,7 +2361,11 @@
     "path": "Games/CHIP-8/7a5214ffb0891945efe395e1333618fb3c0fbd95bfa827bd0109df94e6c10020.ch8",
     "sha256": "7a5214ffb0891945efe395e1333618fb3c0fbd95bfa827bd0109df94e6c10020",
     "size": 3166,
-    "crc32": "97cd7896"
+    "crc32": "97cd7896",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Sens8tion",
@@ -1963,7 +2398,11 @@
     "path": "Games/CHIP-8/8ae8367fea4b90cd11e3d2fde9d6844ef273e4e9e8ea86a8cd1b24efffadda0c.ch8",
     "sha256": "8ae8367fea4b90cd11e3d2fde9d6844ef273e4e9e8ea86a8cd1b24efffadda0c",
     "size": 3575,
-    "crc32": "8d462e0c"
+    "crc32": "8d462e0c",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Bad Kaiju Ju",
@@ -1985,7 +2424,12 @@
     "path": "Games/CHIP-8/8ca9074c554d48ebf61242132a58f88c5f7508a1330b5ea16bbb4234a83cbd80.ch8",
     "sha256": "8ca9074c554d48ebf61242132a58f88c5f7508a1330b5ea16bbb4234a83cbd80",
     "size": 346,
-    "crc32": "f26e97f1"
+    "crc32": "f26e97f1",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Piper",
@@ -2016,7 +2460,11 @@
     "path": "Games/CHIP-8/218be109e02a8fe91310b4f48f7075e8e90063a0aacc92da3576ce5c19db18e0.ch8",
     "sha256": "218be109e02a8fe91310b4f48f7075e8e90063a0aacc92da3576ce5c19db18e0",
     "size": 1588,
-    "crc32": "661fc093"
+    "crc32": "661fc093",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Super Square",
@@ -2047,7 +2495,11 @@
     "path": "Games/CHIP-8/5a5eb761cde4e2350a1b82fe3a100db355472e819b186a9300adb894bf39eafe.ch8",
     "sha256": "5a5eb761cde4e2350a1b82fe3a100db355472e819b186a9300adb894bf39eafe",
     "size": 1569,
-    "crc32": "0d5fe155"
+    "crc32": "0d5fe155",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Civiliz8n",
@@ -2080,7 +2532,11 @@
     "path": "Games/CHIP-8/129fa941164b2ff71640b19a97a663c5f2229dc6b3e590be233c7e415856843d.ch8",
     "sha256": "129fa941164b2ff71640b19a97a663c5f2229dc6b3e590be233c7e415856843d",
     "size": 5114,
-    "crc32": "a928c234"
+    "crc32": "a928c234",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Skyward",
@@ -2113,7 +2569,12 @@
     "path": "Games/CHIP-8/669693fd366ab7772838cc0d1238aa9216aafa1be0cc6fd5584cfaac1fab8aa8.ch8",
     "sha256": "669693fd366ab7772838cc0d1238aa9216aafa1be0cc6fd5584cfaac1fab8aa8",
     "size": 55226,
-    "crc32": "6a54d491"
+    "crc32": "6a54d491",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Mini Lights Out",
@@ -2134,7 +2595,11 @@
     "path": "Games/CHIP-8/4a26361e2e0ec7693f8d56b0cbce47f5f39413a5a7e47b2d895cdf4148c04358.ch8",
     "sha256": "4a26361e2e0ec7693f8d56b0cbce47f5f39413a5a7e47b2d895cdf4148c04358",
     "size": 563,
-    "crc32": "f0e63d84"
+    "crc32": "f0e63d84",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "An Evening to Die For",
@@ -2168,7 +2633,11 @@
     "path": "Games/CHIP-8/e6799a6fba5e1c462bddd6d3803646af096d2815f41629e6a20fdfd3c15c3acf.ch8",
     "sha256": "e6799a6fba5e1c462bddd6d3803646af096d2815f41629e6a20fdfd3c15c3acf",
     "size": 23207,
-    "crc32": "4ec3f0df"
+    "crc32": "4ec3f0df",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Horsey Jump",
@@ -2198,7 +2667,12 @@
     "path": "Games/CHIP-8/7e99f4560d8a00001b82dad994b47da4534d183802aba7d7da59044af112f9d5.ch8",
     "sha256": "7e99f4560d8a00001b82dad994b47da4534d183802aba7d7da59044af112f9d5",
     "size": 326,
-    "crc32": "13b8e78e"
+    "crc32": "13b8e78e",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Ghost Escape",
@@ -2231,7 +2705,11 @@
     "path": "Games/CHIP-8/3d214461666880fd60adb7b1563f769de714e891eed0b54b83794fcb7e30e47c.ch8",
     "sha256": "3d214461666880fd60adb7b1563f769de714e891eed0b54b83794fcb7e30e47c",
     "size": 135,
-    "crc32": "e91548e2"
+    "crc32": "e91548e2",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "TOMB STON TIPP",
@@ -2265,7 +2743,11 @@
     "path": "Games/CHIP-8/f3d2e3590aa69c0d98804087c400f5847f956e1aca880effdbdec06b4eac5c41.ch8",
     "sha256": "f3d2e3590aa69c0d98804087c400f5847f956e1aca880effdbdec06b4eac5c41",
     "size": 492,
-    "crc32": "ecd5422f"
+    "crc32": "ecd5422f",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Flutter By",
@@ -2298,7 +2780,11 @@
     "path": "Games/CHIP-8/dee18e875172c52b4dbbc8119a5f171c73784296e58bb35b365ba2c08268c726.ch8",
     "sha256": "dee18e875172c52b4dbbc8119a5f171c73784296e58bb35b365ba2c08268c726",
     "size": 760,
-    "crc32": "981ce388"
+    "crc32": "981ce388",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Br8kout",
@@ -2325,7 +2811,12 @@
     "path": "Games/CHIP-8/a1589caa2cd48904a5f77bae12c6887b7ba196d130daecfc2f4d230d20cb1f6b.ch8",
     "sha256": "a1589caa2cd48904a5f77bae12c6887b7ba196d130daecfc2f4d230d20cb1f6b",
     "size": 199,
-    "crc32": "d5911fb9"
+    "crc32": "d5911fb9",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Red October V",
@@ -2358,7 +2849,11 @@
     "path": "Games/CHIP-8/093ba86058da957440a3e2f0749b86852272ab88bdb969616a23778f9898f14d.ch8",
     "sha256": "093ba86058da957440a3e2f0749b86852272ab88bdb969616a23778f9898f14d",
     "size": 65000,
-    "crc32": "2a63beca"
+    "crc32": "2a63beca",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "SK8 H8 1988",
@@ -2388,7 +2883,11 @@
     "path": "Games/CHIP-8/421f4f252765278a3044cb57b6a194015c378823645d2e03b7345c777255036a.ch8",
     "sha256": "421f4f252765278a3044cb57b6a194015c378823645d2e03b7345c777255036a",
     "size": 3413,
-    "crc32": "4c2dbb8f"
+    "crc32": "4c2dbb8f",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Snake",
@@ -2414,7 +2913,12 @@
     "path": "Games/CHIP-8/8931d9a3b3da181eeadd720d940ee339f36c1a759738aed2a4b6770047017472.ch8",
     "sha256": "8931d9a3b3da181eeadd720d940ee339f36c1a759738aed2a4b6770047017472",
     "size": 1438,
-    "crc32": "c5847648"
+    "crc32": "c5847648",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Spacejam!",
@@ -2444,7 +2948,11 @@
     "path": "Games/CHIP-8/483005486c5590d90810c41e3bc85fd5519cf7c75502f7f2be74e9235aea2faa.ch8",
     "sha256": "483005486c5590d90810c41e3bc85fd5519cf7c75502f7f2be74e9235aea2faa",
     "size": 1490,
-    "crc32": "1672d0eb"
+    "crc32": "1672d0eb",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Mastermind",
@@ -2474,7 +2982,12 @@
     "path": "Games/CHIP-8/eb5328ad73cd25a668befe786ed433a4bf33df5c1907d1d81a1c636c05db6a87.ch8",
     "sha256": "eb5328ad73cd25a668befe786ed433a4bf33df5c1907d1d81a1c636c05db6a87",
     "size": 2853,
-    "crc32": "74f8eff0"
+    "crc32": "74f8eff0",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Space Racer",
@@ -2507,7 +3020,13 @@
     "path": "Games/CHIP-8/409a67b70a0e7d8bde7e38cc4ec5ceb6570b707bded7541f1682c6e7e53c9b90.ch8",
     "sha256": "409a67b70a0e7d8bde7e38cc4ec5ceb6570b707bded7541f1682c6e7e53c9b90",
     "size": 2270,
-    "crc32": "8267bfa6"
+    "crc32": "8267bfa6",
+    "players": 2,
+    "collections": [
+      "CHIP-8 Collection",
+      "Racing Legends",
+      "Multiplayer Essentials"
+    ]
   },
   {
     "name": "down8",
@@ -2533,7 +3052,11 @@
     "path": "Games/CHIP-8/6dd03fda825d52ed42c4e7699cad721658eb1d3fc6ab82b8c7cd6963c6fec566.ch8",
     "sha256": "6dd03fda825d52ed42c4e7699cad721658eb1d3fc6ab82b8c7cd6963c6fec566",
     "size": 1610,
-    "crc32": "407ab08d"
+    "crc32": "407ab08d",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Truck Simul8or",
@@ -2563,7 +3086,11 @@
     "path": "Games/CHIP-8/18f76f594637b3ce651129627267bc4c0e94a2488bc5916e60a9798f50b2fef2.ch8",
     "sha256": "18f76f594637b3ce651129627267bc4c0e94a2488bc5916e60a9798f50b2fef2",
     "size": 2404,
-    "crc32": "cc8cb73d"
+    "crc32": "cc8cb73d",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Danm8ku",
@@ -2593,7 +3120,11 @@
     "path": "Games/CHIP-8/def42689eb25e332302827320c4491d30df4a24b437ec2bc31c0dfddaa0be0ad.ch8",
     "sha256": "def42689eb25e332302827320c4491d30df4a24b437ec2bc31c0dfddaa0be0ad",
     "size": 1319,
-    "crc32": "7a70657e"
+    "crc32": "7a70657e",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Chipcross",
@@ -2626,7 +3157,12 @@
     "path": "Games/CHIP-8/3912bc5273d53a19bf95064dd57452ba422d3ad8f5453f4cad4786eda0a623cd.ch8",
     "sha256": "3912bc5273d53a19bf95064dd57452ba422d3ad8f5453f4cad4786eda0a623cd",
     "size": 800,
-    "crc32": "c2947345"
+    "crc32": "c2947345",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Knight",
@@ -2659,7 +3195,12 @@
     "path": "Games/CHIP-8/47f9dfd486a82818d7bd5182674da514a2f669cd124ad912935f496ebde8286a.ch8",
     "sha256": "47f9dfd486a82818d7bd5182674da514a2f669cd124ad912935f496ebde8286a",
     "size": 2684,
-    "crc32": "6c9503da"
+    "crc32": "6c9503da",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Chipquarium",
@@ -2695,7 +3236,12 @@
     "path": "Games/CHIP-8/233e35651ce2815de3b46e9079ae04d61f648bedf71954946efb624892d812d6.ch8",
     "sha256": "233e35651ce2815de3b46e9079ae04d61f648bedf71954946efb624892d812d6",
     "size": 1748,
-    "crc32": "acae9fe6"
+    "crc32": "acae9fe6",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Glitch Ghost",
@@ -2721,7 +3267,11 @@
     "path": "Games/CHIP-8/2ca92a710e20eff20fe806364afcb9b137bf4787ebfae15df89211148fc45ff0.ch8",
     "sha256": "2ca92a710e20eff20fe806364afcb9b137bf4787ebfae15df89211148fc45ff0",
     "size": 2907,
-    "crc32": "611da88d"
+    "crc32": "611da88d",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Octovore",
@@ -2751,7 +3301,11 @@
     "path": "Games/CHIP-8/e7f920caa5b993acc8edfb563ba6bd37034fedff47cac8e4e85c390ad164c119.ch8",
     "sha256": "e7f920caa5b993acc8edfb563ba6bd37034fedff47cac8e4e85c390ad164c119",
     "size": 3549,
-    "crc32": "1325c13d"
+    "crc32": "1325c13d",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Business Is Contagious",
@@ -2788,7 +3342,12 @@
     "path": "Games/CHIP-8/943cacf9e7af3e999102cfe253c7b9617ec5668ec4ae4dac2a899231f1a4afca.ch8",
     "sha256": "943cacf9e7af3e999102cfe253c7b9617ec5668ec4ae4dac2a899231f1a4afca",
     "size": 16707,
-    "crc32": "13c37748"
+    "crc32": "13c37748",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Racing Legends"
+    ]
   },
   {
     "name": "Expedition.",
@@ -2825,7 +3384,11 @@
     "path": "Games/CHIP-8/10bb4b3e190005e14e24acb21dbda44b010e6a9e6dc06226ee71a3a8ba0ae54f.ch8",
     "sha256": "10bb4b3e190005e14e24acb21dbda44b010e6a9e6dc06226ee71a3a8ba0ae54f",
     "size": 31543,
-    "crc32": "c3a20ac2"
+    "crc32": "c3a20ac2",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Octo Party Mix!",
@@ -2862,7 +3425,12 @@
     "path": "Games/CHIP-8/b5edd1928e4b12d7e67cbc1b5b78e7fcebbd549c5d79ac4046b88f7e717fc88f.ch8",
     "sha256": "b5edd1928e4b12d7e67cbc1b5b78e7fcebbd549c5d79ac4046b88f7e717fc88f",
     "size": 3790,
-    "crc32": "5530bec0"
+    "crc32": "5530bec0",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Chicken Scratch",
@@ -2899,7 +3467,12 @@
     "path": "Games/CHIP-8/ee3edc3897f5a0fc260dba77ec9672687f7690b8b0534c4cce01e91587945550.ch8",
     "sha256": "ee3edc3897f5a0fc260dba77ec9672687f7690b8b0534c4cce01e91587945550",
     "size": 17024,
-    "crc32": "f13c7bc0"
+    "crc32": "f13c7bc0",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Spock Paper Scissors",
@@ -2936,7 +3509,11 @@
     "path": "Games/CHIP-8/f797a0645d771a7d82a92c5da76b6fad9376746775f987442ed22ce367f62f02.ch8",
     "sha256": "f797a0645d771a7d82a92c5da76b6fad9376746775f987442ed22ce367f62f02",
     "size": 1348,
-    "crc32": "f7cc571e"
+    "crc32": "f7cc571e",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Dodge",
@@ -2974,7 +3551,11 @@
     "path": "Games/CHIP-8/3609d0a0827009799b4d5a02e1013523406559a16129229f634d66b099943933.ch8",
     "sha256": "3609d0a0827009799b4d5a02e1013523406559a16129229f634d66b099943933",
     "size": 56,
-    "crc32": "edf2fe36"
+    "crc32": "edf2fe36",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Snek",
@@ -3012,7 +3593,12 @@
     "path": "Games/CHIP-8/09f67a5ef6f3cd9a65edc1e73786bf31a524e279bc1607e1953c6eb80c33b6ee.ch8",
     "sha256": "09f67a5ef6f3cd9a65edc1e73786bf31a524e279bc1607e1953c6eb80c33b6ee",
     "size": 65,
-    "crc32": "ff73793b"
+    "crc32": "ff73793b",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Ordinary Idle Garden",
@@ -3049,7 +3635,11 @@
     "path": "Games/CHIP-8/694e53a93610a293bb3a28dccc409e32a0f0654b41d02af229902c1837b52689.ch8",
     "sha256": "694e53a93610a293bb3a28dccc409e32a0f0654b41d02af229902c1837b52689",
     "size": 4713,
-    "crc32": "10aa105c"
+    "crc32": "10aa105c",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Octoma",
@@ -3086,7 +3676,11 @@
     "path": "Games/CHIP-8/fc74f38127c285711536f1df3c6874655a43c43ce733db7a15957a94aa3af45b.ch8",
     "sha256": "fc74f38127c285711536f1df3c6874655a43c43ce733db7a15957a94aa3af45b",
     "size": 9201,
-    "crc32": "6d13a278"
+    "crc32": "6d13a278",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Super Pong",
@@ -3123,7 +3717,12 @@
     "path": "Games/CHIP-8/98e64a4728f15e969148a503d4176fe803df72307d86f353f2bb472cc3287899.ch8",
     "sha256": "98e64a4728f15e969148a503d4176fe803df72307d86f353f2bb472cc3287899",
     "size": 595,
-    "crc32": "949512fa"
+    "crc32": "949512fa",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "WDL",
@@ -3160,7 +3759,11 @@
     "path": "Games/CHIP-8/63f9c2180ec780e7106d316492a655f52e9a5bfe5bee87338af3ec7ff5148123.ch8",
     "sha256": "63f9c2180ec780e7106d316492a655f52e9a5bfe5bee87338af3ec7ff5148123",
     "size": 2905,
-    "crc32": "7f0d4ee5"
+    "crc32": "7f0d4ee5",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Knumber Knower",
@@ -3197,7 +3800,11 @@
     "path": "Games/CHIP-8/c9da4677a9d81f4a3df15c1b984cab30a181e19029cf6245090bd7778a7bb697.ch8",
     "sha256": "c9da4677a9d81f4a3df15c1b984cab30a181e19029cf6245090bd7778a7bb697",
     "size": 3220,
-    "crc32": "da924def"
+    "crc32": "da924def",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Dino Run",
@@ -3234,7 +3841,12 @@
     "path": "Games/CHIP-8/7663be25d36d057c278ea29f614ccf4a931f82cb57ab7cde0d2ac953932e6c9b.ch8",
     "sha256": "7663be25d36d057c278ea29f614ccf4a931f82cb57ab7cde0d2ac953932e6c9b",
     "size": 520,
-    "crc32": "2d165ad4"
+    "crc32": "2d165ad4",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Tick",
@@ -3271,7 +3883,12 @@
     "path": "Games/CHIP-8/4b6eef53b6261fc57d76766bdd4daa84cba7d715ccf8717b618e747c62a8e132.ch8",
     "sha256": "4b6eef53b6261fc57d76766bdd4daa84cba7d715ccf8717b618e747c62a8e132",
     "size": 826,
-    "crc32": "586fbd42"
+    "crc32": "586fbd42",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Mato8",
@@ -3289,7 +3906,12 @@
     "path": "Games/CHIP-8/271fafca898f34d250c31a076299e6de780372969b58082ac4fcb7da6d934a21.ch8",
     "sha256": "271fafca898f34d250c31a076299e6de780372969b58082ac4fcb7da6d934a21",
     "size": 373,
-    "crc32": "7256fced"
+    "crc32": "7256fced",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Mr Worm",
@@ -3315,7 +3937,12 @@
     "path": "Games/CHIP-8/70fabd963e66c7a43d3119da72928f256d4d6629d0cbc2fc40b3618af1378300.ch8",
     "sha256": "70fabd963e66c7a43d3119da72928f256d4d6629d0cbc2fc40b3618af1378300",
     "size": 507,
-    "crc32": "8951e67c"
+    "crc32": "8951e67c",
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "adjustris",
@@ -3332,7 +3959,11 @@
     "size": 32768,
     "crc32": "70ecd07d",
     "description": "This game was made as an entry for the PDRoms Coding Competition 3.33.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Alien Invasion",
@@ -3349,7 +3980,11 @@
     "size": 32768,
     "crc32": "0b0041fb",
     "description": "Save the earth from an Alien Invasion in this Game Boy game.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Slime Trials",
@@ -3366,7 +4001,11 @@
     "size": 65536,
     "crc32": "a9b371b8",
     "description": "Slime Trials open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Toko",
@@ -3383,7 +4022,11 @@
     "size": 32768,
     "crc32": "152e0bf1",
     "description": "Toko open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "keychan",
@@ -3400,7 +4043,11 @@
     "size": 524288,
     "crc32": "1b1142f6",
     "description": "keychan open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "GB Stadium",
@@ -3417,7 +4064,12 @@
     "size": 1048576,
     "crc32": "d9515abf",
     "description": "GB Studio's platformer-fighter collab.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Abducted",
@@ -3434,7 +4086,11 @@
     "size": 262144,
     "crc32": "ebd7fe7a",
     "description": "Abducted open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Monster Within",
@@ -3451,7 +4107,11 @@
     "size": 32768,
     "crc32": "56e38023",
     "description": "Monster Within open-source homebrew for GameBoyColor.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "7heaven",
@@ -3468,7 +4128,11 @@
     "size": 65536,
     "crc32": "ba8d4847",
     "description": "7heaven open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Hermano (Game Boy)",
@@ -3485,7 +4149,11 @@
     "size": 262144,
     "crc32": "74a0419b",
     "description": "Hermano (Game Boy) open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Gigant Golf",
@@ -3502,7 +4170,11 @@
     "size": 32768,
     "crc32": "c5879051",
     "description": "Gigant Golf open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Rhythm Land",
@@ -3519,7 +4191,12 @@
     "size": 131072,
     "crc32": "4312c7ff",
     "description": "Rhythm Land open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Moki, the Monster Kid - GBCompo23",
@@ -3536,7 +4213,11 @@
     "size": 262144,
     "crc32": "3769e719",
     "description": "Moki, the Monster Kid - GBCompo23 open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Square fall",
@@ -3553,7 +4234,12 @@
     "size": 32768,
     "crc32": "99d4b4a7",
     "description": "Puzzle game for gameboy",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Skeleton Crew",
@@ -3570,7 +4256,11 @@
     "size": 65536,
     "crc32": "89c7dcde",
     "description": "Skeleton Crew open-source homebrew for GameBoy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Tyro Shaman",
@@ -3587,7 +4277,13 @@
     "size": 32768,
     "crc32": "e57024b6",
     "description": "The Sun Festival is about to start! But, alas, people have become sick. You are Naura, the Shaman's apprentice, and you are destined to perform rhythmic rituals on the diseased by healing their spirits with your tambourine. Can you save the Sun Festival? For a detailed description of the game mechanics, please refer to the instruction manual in the GitHub repo.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Arcade Essentials",
+      "Run and Gun"
+    ]
   },
   {
     "name": "Froggy Kong",
@@ -3604,7 +4300,11 @@
     "size": 262144,
     "crc32": "98657eb0",
     "description": "Froggy Kong open-source homebrew for GameBoyColor.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Zypher",
@@ -3621,7 +4321,12 @@
     "size": 32768,
     "crc32": "47721a68",
     "description": "a Gameboy Homebrew Side Shooter",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun"
+    ]
   },
   {
     "name": "2048 Advance",
@@ -3638,7 +4343,12 @@
     "size": 247232,
     "crc32": "82d431a4",
     "description": "2048 Advance open-source homebrew for GameBoyAdvance.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "BLOXORZ.gba",
@@ -3655,7 +4365,12 @@
     "size": 1594972,
     "crc32": "2c39efff",
     "description": "A complete port of the classic flash game Bloxorz",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "GBADEV Containers",
@@ -3672,7 +4387,11 @@
     "size": 2593252,
     "crc32": "4c745756",
     "description": "GBADEV Containers open-source homebrew for GameBoyAdvance.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "BugTris",
@@ -3689,7 +4408,13 @@
     "size": 422596,
     "crc32": "408e6ac5",
     "description": "You're taking part in a Tetris clone development as a tester for some nerd cat programmers.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Arcade Essentials",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Butano Fighter",
@@ -3706,7 +4431,11 @@
     "size": 3482456,
     "crc32": "3c31501c",
     "description": "Butano Fighter open-source homebrew for GameBoyAdvance.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Collie Defence",
@@ -3723,7 +4452,11 @@
     "size": 1207868,
     "crc32": "5cf37b52",
     "description": "New tower defence game for the Game Boy Advance! Protect your sheep!",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Coquiman",
@@ -3740,11 +4473,15 @@
     "size": 330784,
     "crc32": "782c8d62",
     "description": "Title screen for grappling game.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Dungeon Master",
-    "developer": "Maksim Jaroslavcevas, Oskaras Vi\u0161torskis, Aleksandras \u0160ukelovi\u010d",
+    "developer": "Maksim Jaroslavcevas, Oskaras Vištorskis, Aleksandras Šukelovič",
     "genre": "Roguelike",
     "platform": "GameBoyAdvance",
     "license": "MIT",
@@ -3757,7 +4494,12 @@
     "size": 872004,
     "crc32": "0c29e534",
     "description": "Roguelike game for Game Boy Advance. Your goal is to get out of a dangerous dungeon. Several classes can be chosen to play the game: warrior, wizard, archer.  Each has its own characteristics as well as a pool of items. Will you be able to escape from the dungeon with all classes?",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Feline",
@@ -3774,7 +4516,11 @@
     "size": 1504920,
     "crc32": "09b777ea",
     "description": "Ever wondered what its's like to be a cat?",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "GBA Microjam '23 game",
@@ -3791,7 +4537,12 @@
     "size": 11166428,
     "crc32": "d9f34fef",
     "description": "Trick or treat! The GBA Microjam '23 is a spooky microgame collection for the Game Boy Advance created by the members of the gbadev.net community. If you've played WarioWare you'll know what to expect! (If you haven't... then heck, why not download it anyway and see what it's all about!?). This project was a huge collaboration which we've never tried before, and we're super happy with how it turned out! With almost 30 microgames included, there's plenty to surprise you and keep you on your toes. Huge congrats to everyone who took part. We hope you had fun!",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Glacia Dungeon",
@@ -3808,7 +4559,11 @@
     "size": 1224688,
     "crc32": "1d0d448f",
     "description": "Glacia Dungeon open-source homebrew for GameBoyAdvance.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Hero Core GBA port",
@@ -3825,7 +4580,11 @@
     "size": 23642396,
     "crc32": "a58bfa21",
     "description": "A port of Daniel Remar's Hero Core for GBA",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "HEXES",
@@ -3842,7 +4601,13 @@
     "size": 10436680,
     "crc32": "d8d17420",
     "description": "The fast-paced puzzle shoot'em up!",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Run and Gun",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Varooom 3D",
@@ -3859,7 +4624,11 @@
     "size": 7975756,
     "crc32": "c53d474e",
     "description": "Varooom 3D open-source homebrew for GameBoyAdvance.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
   },
   {
     "name": "Thwaite",
@@ -3876,7 +4645,13 @@
     "size": 24592,
     "crc32": "521fc13b",
     "description": "Defend two towns from incoming missiles using fast crosshairs and two players.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Concentration Room",
@@ -3893,7 +4668,13 @@
     "size": 24592,
     "crc32": "a27936db",
     "description": "Card-matching concentration memory puzzle game for the NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "robotfindskitten",
@@ -3910,7 +4691,13 @@
     "size": 32784,
     "crc32": "8d5d0f7b",
     "description": "Two-player Zen simulation where a robot searches non-kitten items to find kitten.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ]
   },
   {
     "name": "Falling",
@@ -3927,7 +4714,12 @@
     "size": 40976,
     "crc32": "1521e46b",
     "description": "Fast-paced vertical falling-down NES obstacle survival game.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics"
+    ]
   },
   {
     "name": "8-Bit Table Tennis",
@@ -3944,7 +4736,14 @@
     "size": 40976,
     "crc32": "1a2884a2",
     "description": "Local two-player table tennis sports game built for the NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Multiplayer Essentials"
+    ]
   },
   {
     "name": "Galaxy Patrol",
@@ -3961,7 +4760,14 @@
     "size": 49168,
     "crc32": "5259710c",
     "description": "Classic arcade space shooter written in 6502 assembly for NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Run and Gun"
+    ]
   },
   {
     "name": "Stallar",
@@ -3978,7 +4784,13 @@
     "size": 73744,
     "crc32": "39e2b64d",
     "description": "Ludum Dare 50 survival action game built for NES hardware.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Tank Battles"
+    ]
   },
   {
     "name": "File Fixers",
@@ -3995,7 +4807,13 @@
     "size": 81936,
     "crc32": "c2dda570",
     "description": "Computer-themed puzzle RPG created for the NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "RoboRun",
@@ -4012,7 +4830,13 @@
     "size": 40976,
     "crc32": "b23a6894",
     "description": "Side-scrolling robot platformer created in C for the NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures"
+    ]
   },
   {
     "name": "Codemaster",
@@ -4029,7 +4853,14 @@
     "size": 24592,
     "crc32": "e085a082",
     "description": "Arcade action-puzzle NES homebrew adventure.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Flappy NES",
@@ -4046,7 +4877,13 @@
     "size": 40976,
     "crc32": "13b6f03b",
     "description": "One-button pipe-dodging arcade flight game for the NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
   },
   {
     "name": "Coco Battle Royale II",
@@ -4063,7 +4900,14 @@
     "size": 24592,
     "crc32": "a4f560b4",
     "description": "Local multiplayer arena survival battle game for NES.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Tank Battles",
+      "Multiplayer Essentials"
+    ]
   },
   {
     "name": "Libbet and the Magic Floor",
@@ -4080,7 +4924,12 @@
     "size": 32768,
     "crc32": "7a9dea01",
     "description": "Logic puzzle adventure navigating shifting maze tiles on Game Boy.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
   },
   {
     "name": "Gothicvania",
@@ -4097,7 +4946,14 @@
     "size": 524288,
     "crc32": "88d63376",
     "description": "Action platformer built with PVSnesLib for Super Nintendo.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Paper.io Genesis",
@@ -4114,7 +4970,14 @@
     "size": 131072,
     "crc32": "313e95c2",
     "description": "Territory-capture arcade action game built with SGDK for Sega Genesis.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Gnome Runner",
@@ -4131,7 +4994,14 @@
     "size": 262144,
     "crc32": "94717ecb",
     "description": "Fast-paced endless runner action game for Sega Genesis / Mega Drive.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Genesis Dungeon",
@@ -4148,7 +5018,13 @@
     "size": 1703936,
     "crc32": "57e9451f",
     "description": "First-person grid-based dungeon crawler for Sega Genesis.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Pac-Man CE DX+ MD",
@@ -4165,7 +5041,15 @@
     "size": 262144,
     "crc32": "4f411c0d",
     "description": "Maze-chase arcade action game written in C with SGDK for Sega Genesis.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Puzzle Classics",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Star Frag 3D MD",
@@ -4182,7 +5066,14 @@
     "size": 2097152,
     "crc32": "fd068c1f",
     "description": "First-person 3D space combat game for Sega Genesis.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Tyrian MD",
@@ -4199,7 +5090,15 @@
     "size": 8388608,
     "crc32": "c4bdb86e",
     "description": "Vertical scrolling arcade space shooter port for Sega Mega Drive.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Juno First SMS",
@@ -4216,7 +5115,15 @@
     "size": 65536,
     "crc32": "376618f5",
     "description": "Horizontal scrolling arcade shooter built for Sega Master System.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Scorched SMS",
@@ -4233,7 +5140,14 @@
     "size": 49152,
     "crc32": "296be982",
     "description": "Turn-based tank artillery battle game for Sega Master System.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Tank Battles",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "2048 (Atari 2600)",
@@ -4250,7 +5164,14 @@
     "size": 2048,
     "crc32": "5bf3e8a7",
     "description": "Sliding number tile puzzle implemented for Atari 2600 VCS.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Puzzle Classics",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "Berta and Butterflies",
@@ -4267,7 +5188,14 @@
     "size": 4096,
     "crc32": "778ec227",
     "description": "Game & Watch inspired handheld-style arcade game for Atari 2600.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "GeneMedic",
@@ -4284,7 +5212,14 @@
     "size": 4096,
     "crc32": "ee97acff",
     "description": "Retro arcade edutainment game about genome medicine for Atari 2600.",
-    "verification": "source license reviewed; binary hash pinned"
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Hidden Gems"
+    ]
   },
   {
     "name": "The Binding of COSMAC",
@@ -4318,7 +5253,12 @@
       "jumpQuirks": false,
       "enableXO": false,
       "screenRotation": 0
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Tank Battles"
+    ]
   },
   {
     "name": "Super Octogon",
@@ -4357,7 +5297,11 @@
       "logicQuirks": 0,
       "fontStyle": "fish",
       "displayScale": "4"
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Carbon8",
@@ -4389,7 +5333,11 @@
       "jumpQuirks": false,
       "enableXO": false,
       "screenRotation": 0
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Pet Dog",
@@ -4420,7 +5368,11 @@
       "loadStoreQuirks": false,
       "vfOrderQuirks": false,
       "enableXO": false
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Horse World Online",
@@ -4448,7 +5400,11 @@
       "shiftQuirks": false,
       "loadStoreQuirks": false,
       "vfOrderQuirks": false
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Kesha Was Bird",
@@ -4479,7 +5435,11 @@
       "loadStoreQuirks": false,
       "vfOrderQuirks": false,
       "enableXO": true
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Kesha Was Biird",
@@ -4513,7 +5473,11 @@
       "jumpQuirks": false,
       "enableXO": true,
       "screenRotation": 0
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "Kesha Was Niiinja",
@@ -4547,7 +5511,11 @@
       "jumpQuirks": false,
       "enableXO": true,
       "screenRotation": 0
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection"
+    ]
   },
   {
     "name": "jub8 Song 1",
@@ -4581,6 +5549,1073 @@
       "jumpQuirks": false,
       "enableXO": true,
       "screenRotation": 0
-    }
+    },
+    "players": 1,
+    "collections": [
+      "CHIP-8 Collection",
+      "Arcade Essentials",
+      "Tank Battles"
+    ]
+  },
+  {
+    "name": "31 in 1 Real Game",
+    "developer": "Mojon Twins",
+    "genre": "Arcade",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/31in1realgame-multicart.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/31in1realgame-multicart.nes",
+    "core": "fceumm",
+    "path": "Games/NES/d8d7e1f61f1961f2ac71e273b9267fe480c220748d740f5160e0388b61a9ca92.nes",
+    "sha256": "d8d7e1f61f1961f2ac71e273b9267fe480c220748d740f5160e0388b61a9ca92",
+    "size": 393232,
+    "crc32": "eec1e108",
+    "description": "Classic Chinese-multicart-inspired 31-in-1 NES anthology tribute with arcade challenges.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
+  },
+  {
+    "name": "Sgt. Helmet - Training Day",
+    "developer": "Mojon Twins",
+    "genre": "Action",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/sgthelmet.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/sgthelmet.nes",
+    "core": "fceumm",
+    "path": "Games/NES/dc7dfe0becee89c9de81c03a68b86cd4e4fab92ae4906dfd58b44fbeed187fbf.nes",
+    "sha256": "dc7dfe0becee89c9de81c03a68b86cd4e4fab92ae4906dfd58b44fbeed187fbf",
+    "size": 40976,
+    "crc32": "44c6ca4d",
+    "description": "Run-and-gun action mission rescue adventure for the NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Run and Gun"
+    ]
+  },
+  {
+    "name": "Jet Paco - Space Agent",
+    "developer": "Mojon Twins",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/jetpaco.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/jetpaco.nes",
+    "core": "fceumm",
+    "path": "Games/NES/45838d03dd83372d70b3636852e9eb0547a9493c7bbad7b5daf4eaa055a35b93.nes",
+    "sha256": "45838d03dd83372d70b3636852e9eb0547a9493c7bbad7b5daf4eaa055a35b93",
+    "size": 40976,
+    "crc32": "b5f18574",
+    "description": "Jetpack-powered arcade sci-fi platformer for the NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Platforming Adventures"
+    ]
+  },
+  {
+    "name": "Lala The Magical",
+    "developer": "Mojon Twins",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/lala.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/lala.nes",
+    "core": "fceumm",
+    "path": "Games/NES/c76222d50efee0ac625a43d0c39ed91870342c02b2a64bd3923698de9551e0eb.nes",
+    "sha256": "c76222d50efee0ac625a43d0c39ed91870342c02b2a64bd3923698de9551e0eb",
+    "size": 81936,
+    "crc32": "496c2e59",
+    "description": "Charming magic puzzle platformer built natively for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Puzzle Classics"
+    ]
+  },
+  {
+    "name": "Sir Ababol Remastered",
+    "developer": "Mojon Twins",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/sir-ababol-remastered.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/sir-ababol-remastered.nes",
+    "core": "fceumm",
+    "path": "Games/NES/849555eaccdd2739ad484084505ad68d66de762f55364ade735d3ab9ad4b0d0a.nes",
+    "sha256": "849555eaccdd2739ad484084505ad68d66de762f55364ade735d3ab9ad4b0d0a",
+    "size": 40976,
+    "crc32": "36d8ca2b",
+    "description": "Sword-wielding medieval side-scrolling platformer for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures"
+    ]
+  },
+  {
+    "name": "Wo Xiang Niao Niao",
+    "developer": "Mojon Twins",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/wo-xiang-niao-niao.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/wo-xiang-niao-niao.nes",
+    "core": "fceumm",
+    "path": "Games/NES/9044af3c0096c99d80bd04c2e6b1e491f16e8f9472ad72293a5d8a417ab2f693.nes",
+    "sha256": "9044af3c0096c99d80bd04c2e6b1e491f16e8f9472ad72293a5d8a417ab2f693",
+    "size": 40976,
+    "crc32": "7063779c",
+    "description": "Precision platformer adventure across vertical stages on NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures"
+    ]
+  },
+  {
+    "name": "Yun",
+    "developer": "Mojon Twins",
+    "genre": "Arcade",
+    "platform": "NES",
+    "license": "LGPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/yun.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/yun.nes",
+    "core": "fceumm",
+    "path": "Games/NES/fb0026dd31b0433dd24e81b7c7bee1dbdaa76e2cde60c81a2cdf4778f8e4b4eb.nes",
+    "sha256": "fb0026dd31b0433dd24e81b7c7bee1dbdaa76e2cde60c81a2cdf4778f8e4b4eb",
+    "size": 65552,
+    "crc32": "04940713",
+    "description": "Bubble-shooting single-screen arcade action game for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
+  },
+  {
+    "name": "Double Action Blaster Guys",
+    "developer": "NovaSquirrel",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "GPL-3.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/dabg.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/dabg.nes",
+    "core": "fceumm",
+    "path": "Games/NES/30a4c063ec8a3d375bb59c62685c4a0ac2c74fbfdf71198115c4ee5cd9ba98a1.nes",
+    "sha256": "30a4c063ec8a3d375bb59c62685c4a0ac2c74fbfdf71198115c4ee5cd9ba98a1",
+    "size": 24592,
+    "crc32": "8f9210ec",
+    "description": "Simultaneous 2-player co-op action platformer with 32 levels and boss battles.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Run and Gun",
+      "Tank Battles",
+      "Multiplayer Essentials"
+    ]
+  },
+  {
+    "name": "F-FF",
+    "developer": "Pubby",
+    "genre": "Racing",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/fff.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/fff.nes",
+    "core": "fceumm",
+    "path": "Games/NES/01b764db2ebd393c37388e89a9e4adef853344eedcc5d1e42110c04a479e8476.nes",
+    "sha256": "01b764db2ebd393c37388e89a9e4adef853344eedcc5d1e42110c04a479e8476",
+    "size": 65552,
+    "crc32": "4637d83c",
+    "description": "High-speed arcade NES racer inspired by classic overhead circuits.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Racing Legends"
+    ]
+  },
+  {
+    "name": "Lunar Limit",
+    "developer": "Pubby",
+    "genre": "Shooter",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/lunarlimit.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/lunarlimit.nes",
+    "core": "fceumm",
+    "path": "Games/NES/675f494d04d0adbe7d926eab70464ad9c12558465f7f6e0849aee80204ce38d3.nes",
+    "sha256": "675f494d04d0adbe7d926eab70464ad9c12558465f7f6e0849aee80204ce38d3",
+    "size": 40976,
+    "crc32": "eb26681e",
+    "description": "Rotating orbital satellite shooter built for 60 FPS NES play.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Run and Gun"
+    ]
+  },
+  {
+    "name": "Star Evil",
+    "developer": "Pubby",
+    "genre": "Shooter",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/starevil.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/starevil.nes",
+    "core": "fceumm",
+    "path": "Games/NES/a1559cc5b15c05109484ab1b1470a4f6160cb0747cb15fad61cbeffe91fb02ff.nes",
+    "sha256": "a1559cc5b15c05109484ab1b1470a4f6160cb0747cb15fad61cbeffe91fb02ff",
+    "size": 40976,
+    "crc32": "fbd4ce1c",
+    "description": "Vertical arcade space shoot-em-up inspired by classic 80s wave shooters.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Run and Gun"
+    ]
+  },
+  {
+    "name": "Ralph 4",
+    "developer": "Pubby",
+    "genre": "Adventure",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/ralph4.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/ralph4.nes",
+    "core": "fceumm",
+    "path": "Games/NES/4e4d1dea5991d3f9d6ba5e6f0b0862e20eb3baf1224a169c34685ea138623639.nes",
+    "sha256": "4e4d1dea5991d3f9d6ba5e6f0b0862e20eb3baf1224a169c34685ea138623639",
+    "size": 24592,
+    "crc32": "af85d620",
+    "description": "Top-down NES maze action adventure.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Puzzle Classics"
+    ]
+  },
+  {
+    "name": "Spacey McRacey",
+    "developer": "Nathan Tolbert",
+    "genre": "Racing",
+    "platform": "NES",
+    "license": "CC-BY-3.0 / CC0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/spaceymcracey.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/spaceymcracey.nes",
+    "core": "fceumm",
+    "path": "Games/NES/e150603ced31fc65c917ea6eae376f085863bdc06a36186409f3a9af6d5b85a0.nes",
+    "sha256": "e150603ced31fc65c917ea6eae376f085863bdc06a36186409f3a9af6d5b85a0",
+    "size": 40976,
+    "crc32": "e7a0d1fc",
+    "description": "4-player chaotic multiplayer space combat racing party game for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Racing Legends",
+      "Multiplayer Essentials"
+    ]
+  },
+  {
+    "name": "NesertBus",
+    "developer": "Fizzer",
+    "genre": "Racing",
+    "platform": "NES",
+    "license": "CC-BY-SA-4.0",
+    "licenseEvidence": "https://github.com/retrobrews/nes-games/blob/master/nesertbus.txt",
+    "source": "https://github.com/retrobrews/nes-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/nesertbus.nes",
+    "core": "fceumm",
+    "path": "Games/NES/cae1cabed04c46aa84682f9666fe0e45df7525e2d8b81807286cc0d49186cdda.nes",
+    "sha256": "cae1cabed04c46aa84682f9666fe0e45df7525e2d8b81807286cc0d49186cdda",
+    "size": 24592,
+    "crc32": "e179272b",
+    "description": "Endurance highway driving simulator built natively for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Racing Legends"
+    ]
+  },
+  {
+    "name": "RHDE: Furniture Fight",
+    "developer": "Damian Yerrick",
+    "genre": "Strategy",
+    "platform": "NES",
+    "license": "FSFAP",
+    "licenseEvidence": "https://github.com/pinobatch/rhde-nes/blob/master/LICENSE.txt",
+    "source": "https://github.com/pinobatch/rhde-nes",
+    "url": "https://raw.githubusercontent.com/nesdev-org/homebrew-db/HEAD/entries/rhde/rhde.nes",
+    "core": "fceumm",
+    "path": "Games/NES/b2c4748a5b3651e393572046daf126213653b58b55472cdfdf4b863834dd0241.nes",
+    "sha256": "b2c4748a5b3651e393572046daf126213653b58b55472cdfdf4b863834dd0241",
+    "size": 32784,
+    "crc32": "2a431940",
+    "description": "2-player simultaneous home-fortification and artillery battle strategy game.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Tank Battles",
+      "Multiplayer Essentials"
+    ]
+  },
+  {
+    "name": "Zap Ruder",
+    "developer": "Damian Yerrick",
+    "genre": "Arcade",
+    "platform": "NES",
+    "license": "FSFAP",
+    "licenseEvidence": "https://github.com/pinobatch/zap-ruder/blob/master/LICENSE.txt",
+    "source": "https://github.com/pinobatch/zap-ruder",
+    "url": "https://raw.githubusercontent.com/nesdev-org/homebrew-db/HEAD/entries/zap-ruder/ruder.nes",
+    "core": "fceumm",
+    "path": "Games/NES/dc007ccbeeb8aebe19e8ec08091c0a1140a22254804d7443dc82f3b955934d8b.nes",
+    "sha256": "dc007ccbeeb8aebe19e8ec08091c0a1140a22254804d7443dc82f3b955934d8b",
+    "size": 24592,
+    "crc32": "363e3f3e",
+    "description": "Classic arcade light-gun & fast-reflex minigame collection for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
+  },
+  {
+    "name": "Cybercoaster",
+    "developer": "Fizzer & noby",
+    "genre": "Racing",
+    "platform": "NES",
+    "license": "CC-BY-4.0",
+    "licenseEvidence": "https://github.com/nesdev-org/homebrew-db/blob/HEAD/entries/cybercoaster/game.json",
+    "source": "https://github.com/nesdev-org/homebrew-db",
+    "url": "https://raw.githubusercontent.com/nesdev-org/homebrew-db/HEAD/entries/cybercoaster/cybercoaster.nes",
+    "core": "fceumm",
+    "path": "Games/NES/40a7631e1ae15b2120437f080b623ea23c11d475429d568f11d33b0f80e234b1.nes",
+    "sha256": "40a7631e1ae15b2120437f080b623ea23c11d475429d568f11d33b0f80e234b1",
+    "size": 49168,
+    "crc32": "2d826113",
+    "description": "Neon high-speed track coaster racer running natively on NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Racing Legends"
+    ]
+  },
+  {
+    "name": "Space Shooter NES",
+    "developer": "Ximer612",
+    "genre": "Shooter",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/Ximer612/Space-Shooter-NES-Homebrew",
+    "source": "https://github.com/Ximer612/Space-Shooter-NES-Homebrew",
+    "url": "https://raw.githubusercontent.com/Ximer612/Space-Shooter-NES-Homebrew/HEAD/SpaceShooter.NES",
+    "core": "fceumm",
+    "path": "Games/NES/2594fa54d67e5ea5dac92b8fa8233d6c2f0f146e54800288cc59e61447f435ad.nes",
+    "sha256": "2594fa54d67e5ea5dac92b8fa8233d6c2f0f146e54800288cc59e61447f435ad",
+    "size": 45072,
+    "crc32": "1f67f919",
+    "description": "Wave-based NES space shooter homebrew.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Run and Gun"
+    ]
+  },
+  {
+    "name": "Annalog",
+    "developer": "Matthew Steele",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "GPL-3.0",
+    "licenseEvidence": "https://github.com/mdsteele/annalog",
+    "source": "https://github.com/mdsteele/annalog",
+    "url": "https://github.com/mdsteele/annalog/releases/download/v1.0.0/annalog-v1.0.0.nes",
+    "core": "fceumm",
+    "path": "Games/NES/4f485e6583b3543ec6976c618c0bcfccd2a164ed7018cf92ff8c0f27b507061d.nes",
+    "sha256": "4f485e6583b3543ec6976c618c0bcfccd2a164ed7018cf92ff8c0f27b507061d",
+    "size": 393232,
+    "crc32": "fa06bbf5",
+    "description": "Full-length open-source NES Metroidvania adventure with interconnected stages.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures"
+    ]
+  },
+  {
+    "name": "Witch n Wiz",
+    "developer": "Matt Hughson",
+    "genre": "Puzzle",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/mhughson/mbh-A53-witchnwiz",
+    "source": "https://github.com/mhughson/mbh-A53-witchnwiz",
+    "url": "https://github.com/mhughson/mbh-A53-witchnwiz/releases/download/v1.0.0-nesdevcompo/witchnwiz_2021_02_22_nes_dev_v_1_0_0.nes",
+    "core": "fceumm",
+    "path": "Games/NES/5ff6c6c633683e43966c24205747a7526bbaa11f5bb0174ef7f33abc20411e16.nes",
+    "sha256": "5ff6c6c633683e43966c24205747a7526bbaa11f5bb0174ef7f33abc20411e16",
+    "size": 65552,
+    "crc32": "bddd6cba",
+    "description": "NESdev Compo 2nd-place grid-pushing puzzle platformer.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Puzzle Classics"
+    ]
+  },
+  {
+    "name": "Minekart Madness",
+    "developer": "Matt Hughson",
+    "genre": "Racing",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/mhughson/mbh-cart",
+    "source": "https://github.com/mhughson/mbh-cart",
+    "url": "https://github.com/mhughson/mbh-cart/releases/download/v1.0/minekart_madness.nes",
+    "core": "fceumm",
+    "path": "Games/NES/1cab52e01173b43fed9d3d44f4f426932a88ec59ada923a812edd25942359327.nes",
+    "sha256": "1cab52e01173b43fed9d3d44f4f426932a88ec59ada923a812edd25942359327",
+    "size": 65552,
+    "crc32": "165519c7",
+    "description": "High-speed minecart jump-and-race NES action game.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Racing Legends"
+    ]
+  },
+  {
+    "name": "MegaMountain",
+    "developer": "AdrianMakesGames & Damian Yerrick",
+    "genre": "Platformer",
+    "platform": "NES",
+    "license": "GPL-3.0",
+    "licenseEvidence": "https://github.com/pinobatch/MegaMountainNES",
+    "source": "https://github.com/pinobatch/MegaMountainNES",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/megamountain.nes",
+    "core": "fceumm",
+    "path": "Games/NES/b3a29bc7d6c272ec9af42a21eea44872f17feadcb866a5098ba28a7fbbc78d2d.nes",
+    "sha256": "b3a29bc7d6c272ec9af42a21eea44872f17feadcb866a5098ba28a7fbbc78d2d",
+    "size": 40976,
+    "crc32": "75d4f808",
+    "description": "Side-scrolling action platformer traversing mountain peaks on NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures"
+    ]
+  },
+  {
+    "name": "MashyMashy",
+    "developer": "Mitch3b",
+    "genre": "Arcade",
+    "platform": "NES",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/mitch3b/MashyMashy",
+    "source": "https://github.com/mitch3b/MashyMashy",
+    "url": "https://raw.githubusercontent.com/retrobrews/nes-games/master/mashymashy.nes",
+    "core": "fceumm",
+    "path": "Games/NES/01e2506e7d8c2273364f9345c699d62239bfbca42d613f434a981c6ff5fbd31d.nes",
+    "sha256": "01e2506e7d8c2273364f9345c699d62239bfbca42d613f434a981c6ff5fbd31d",
+    "size": 24592,
+    "crc32": "65d4057a",
+    "description": "Fast-finger multiplayer speed-mashing arcade challenge for NES.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Multiplayer Essentials"
+    ]
+  },
+  {
+    "name": "Horizontal Shooter",
+    "developer": "The UnDisbeliever",
+    "genre": "Shooter",
+    "platform": "SNES",
+    "license": "MIT / CC0",
+    "licenseEvidence": "https://github.com/retrobrews/snes-games/blob/master/horizontal-shooter.txt",
+    "source": "https://github.com/undisbeliever/horizontal-shooter",
+    "url": "https://raw.githubusercontent.com/retrobrews/snes-games/master/horizontal-shooter.sfc",
+    "core": "snes9x2010",
+    "path": "Games/SNES/3f6f83b5cb0be44dcd1a905cd57a2a8a1a77d320585d1894d0a02c84b33d6067.sfc",
+    "sha256": "3f6f83b5cb0be44dcd1a905cd57a2a8a1a77d320585d1894d0a02c84b33d6067",
+    "size": 109824,
+    "crc32": "cde1dfa9",
+    "description": "16-bit side-scrolling space shoot-em-up with original MIT code and CC0 pixel art.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Gold Rush",
+    "developer": "Andy Grind",
+    "genre": "Arcade",
+    "platform": "SegaGenesis",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/andwn/gold-rush",
+    "source": "https://github.com/andwn/gold-rush",
+    "url": "https://raw.githubusercontent.com/retrobrews/md-games/master/goldrush.bin",
+    "core": "picodrive",
+    "path": "Games/SegaGenesis/ab0b2ab0f7b10d0beba5fe8225b01a49c5b2387a7044c57f911e6cfb79d9faa7.bin",
+    "sha256": "ab0b2ab0f7b10d0beba5fe8225b01a49c5b2387a7044c57f911e6cfb79d9faa7",
+    "size": 2949120,
+    "crc32": "df83e43e",
+    "description": "Sega Genesis action arcade treasure chase.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Griel's Quest for the Sangraal",
+    "developer": "MoonWatcherMD",
+    "genre": "Puzzle",
+    "platform": "SegaGenesis",
+    "license": "Public Domain",
+    "licenseEvidence": "https://github.com/retrobrews/md-games/blob/master/grielsquest.txt",
+    "source": "https://github.com/retrobrews/md-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/md-games/master/grielsquest.bin",
+    "core": "picodrive",
+    "path": "Games/SegaGenesis/9e36ab1cbece7ba2a7df7337af9bc25e90097ef560a0dc750b10cd01d375f2ae.bin",
+    "sha256": "9e36ab1cbece7ba2a7df7337af9bc25e90097ef560a0dc750b10cd01d375f2ae",
+    "size": 2359296,
+    "crc32": "e1c3e75c",
+    "description": "Public-domain dungeon puzzle adventure for Sega Mega Drive / Genesis.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Puzzle Classics",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Scorpion Illuminati",
+    "developer": "Haroldo-OK",
+    "genre": "Arcade",
+    "platform": "SegaGenesis",
+    "license": "Artistic-2.0",
+    "licenseEvidence": "https://github.com/retrobrews/md-games/blob/master/scorpionilluminati.txt",
+    "source": "https://github.com/retrobrews/md-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/md-games/master/scorpionilluminati.bin",
+    "core": "picodrive",
+    "path": "Games/SegaGenesis/14c9d2fa5fcba490f01b14adff6fd43c7ed63805ef68d48f9b599952c280d95d.bin",
+    "sha256": "14c9d2fa5fcba490f01b14adff6fd43c7ed63805ef68d48f9b599952c280d95d",
+    "size": 28120,
+    "crc32": "e6fc4dac",
+    "description": "68000 assembly arcade rhythm action game for Sega Genesis.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Dragon's Castle",
+    "developer": "Sik",
+    "genre": "Platformer",
+    "platform": "SegaGenesis",
+    "license": "Zlib",
+    "licenseEvidence": "https://github.com/sikthehedgehog/dragon",
+    "source": "https://github.com/sikthehedgehog/dragon",
+    "url": "https://raw.githubusercontent.com/retrobrews/md-games/master/dragonscastle.bin",
+    "core": "picodrive",
+    "path": "Games/SegaGenesis/c44c1d349ac7835b9a410ef3f58e9800897726c72be646208cf62dc9c8e0b975.bin",
+    "sha256": "c44c1d349ac7835b9a410ef3f58e9800897726c72be646208cf62dc9c8e0b975",
+    "size": 175708,
+    "crc32": "6995b120",
+    "description": "Side-scrolling Sega Genesis castle platformer by Sik.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Mini Planets",
+    "developer": "Sik",
+    "genre": "Platformer",
+    "platform": "SegaGenesis",
+    "license": "Zlib",
+    "licenseEvidence": "https://github.com/sikthehedgehog/miniplanets",
+    "source": "https://github.com/sikthehedgehog/miniplanets",
+    "url": "https://raw.githubusercontent.com/retrobrews/md-games/master/miniplanets.bin",
+    "core": "picodrive",
+    "path": "Games/SegaGenesis/33688a957c5c857730adde492c52d3095113f82e304f36f63761ef3373b44d73.bin",
+    "sha256": "33688a957c5c857730adde492c52d3095113f82e304f36f63761ef3373b44d73",
+    "size": 262144,
+    "crc32": "8ea40d2f",
+    "description": "Gravity-hopping planetoid platformer for Sega Genesis.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Dragon Blaster",
+    "developer": "Haroldo-OK",
+    "genre": "Shooter",
+    "platform": "SegaMasterSystem",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/haroldo-ok/dragon-blaster",
+    "source": "https://github.com/haroldo-ok/dragon-blaster",
+    "url": "https://github.com/haroldo-ok/dragon-blaster/releases/download/v1.0/dragon_blaster.v1.0.sms.zip",
+    "core": "picodrive",
+    "path": "Games/SegaMasterSystem/27eaa8c0fb7df8d90c75c879279d08bdca8ecce8b39d80a336acfb770a34ee8c.sms",
+    "sha256": "27eaa8c0fb7df8d90c75c879279d08bdca8ecce8b39d80a336acfb770a34ee8c",
+    "size": 147456,
+    "crc32": "6e44aa43",
+    "description": "Dragon-themed side-scrolling shoot-em-up for Sega Master System.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Platform Explorer",
+    "developer": "Steven Boland",
+    "genre": "Platformer",
+    "platform": "SegaMasterSystem",
+    "license": "GPL-2.0",
+    "licenseEvidence": "https://github.com/SteveProXNA/PlatformExplorerSMS",
+    "source": "https://github.com/SteveProXNA/PlatformExplorerSMS",
+    "url": "https://raw.githubusercontent.com/retrobrews/sms-games/master/platformexplorer.sms",
+    "core": "picodrive",
+    "path": "Games/SegaMasterSystem/92ddd35e1ab6473bd7f97eb2551d9c0938802defb82130cd1c7bba6b8770e2ba.sms",
+    "sha256": "92ddd35e1ab6473bd7f97eb2551d9c0938802defb82130cd1c7bba6b8770e2ba",
+    "size": 262144,
+    "crc32": "49b62025",
+    "description": "Retro 8-bit obstacle platformer for Sega Master System.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Platforming Adventures",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Data Storm",
+    "developer": "Haroldo-OK",
+    "genre": "Shooter",
+    "platform": "SegaMasterSystem",
+    "license": "Unlicense",
+    "licenseEvidence": "https://github.com/haroldo-ok/datastorm",
+    "source": "https://github.com/haroldo-ok/datastorm",
+    "url": "https://raw.githubusercontent.com/retrobrews/sms-games/master/datastorm.sms",
+    "core": "picodrive",
+    "path": "Games/SegaMasterSystem/4b0fc42c8ab3d6d073dbc0f902b0fe35709e804613740ab52cb122bdb5082d4f.sms",
+    "sha256": "4b0fc42c8ab3d6d073dbc0f902b0fe35709e804613740ab52cb122bdb5082d4f",
+    "size": 32768,
+    "crc32": "37b775d6",
+    "description": "Defender-inspired high-speed side-scrolling shooter for Sega Master System.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Colossal Cave Adventure SMS",
+    "developer": "Haroldo-OK",
+    "genre": "Adventure",
+    "platform": "SegaMasterSystem",
+    "license": "Unlicense",
+    "licenseEvidence": "https://github.com/retrobrews/sms-games/blob/master/colossalcaveadventure.txt",
+    "source": "https://github.com/retrobrews/sms-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/sms-games/master/colossalcaveadventure.sms",
+    "core": "picodrive",
+    "path": "Games/SegaMasterSystem/105db3289c04699ec9557dcf9c9b38401d96699dcff65cbb34353384691c4b08.sms",
+    "sha256": "105db3289c04699ec9557dcf9c9b38401d96699dcff65cbb34353384691c4b08",
+    "size": 524288,
+    "crc32": "5d77d48c",
+    "description": "Classic interactive fiction adventure adapted for Sega Master System.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "3D City",
+    "developer": "Steven Boland",
+    "genre": "Shooter",
+    "platform": "SegaMasterSystem",
+    "license": "GPL-2.0",
+    "licenseEvidence": "https://github.com/SteveProXNA/3Dcity",
+    "source": "https://github.com/SteveProXNA/3Dcity",
+    "url": "https://raw.githubusercontent.com/retrobrews/sms-games/master/3dcity.sms",
+    "core": "picodrive",
+    "path": "Games/SegaMasterSystem/7d0e2cc26d5f8fd1b6b0652e200782d818b59778e381d5bfb5fd2fdfc7773103.sms",
+    "sha256": "7d0e2cc26d5f8fd1b6b0652e200782d818b59778e381d5bfb5fd2fdfc7773103",
+    "size": 65536,
+    "crc32": "3ebfa51b",
+    "description": "Pseudo-3D arcade target shooter on Sega Master System.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Run and Gun",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "2048 SMS",
+    "developer": "Sanqui",
+    "genre": "Puzzle",
+    "platform": "SegaMasterSystem",
+    "license": "Zlib",
+    "licenseEvidence": "https://github.com/Sanqui/2048-gb",
+    "source": "https://github.com/Sanqui/2048-gb",
+    "url": "https://raw.githubusercontent.com/retrobrews/sms-games/master/2048sanqui.sms",
+    "core": "picodrive",
+    "path": "Games/SegaMasterSystem/5e75173abb1e6d3badc303b14a14160bdc94dd906fc1d771ce3463493e208408.sms",
+    "sha256": "5e75173abb1e6d3badc303b14a14160bdc94dd906fc1d771ce3463493e208408",
+    "size": 32768,
+    "crc32": "4b7a237d",
+    "description": "Number-sliding puzzle edition for Sega Master System.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Puzzle Classics",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Blast Arena Advance",
+    "developer": "Mathew Carr",
+    "genre": "Multiplayer",
+    "platform": "GameBoyAdvance",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/retrobrews/gba-games/blob/master/blastarenaadvance.txt",
+    "source": "https://github.com/retrobrews/gba-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/gba-games/master/blastarenaadvance.gba",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/fa15de57991bc4f2d29663be6b9a901df03e05a182bf44d93dc0a6d26fd6f91a.gba",
+    "sha256": "fa15de57991bc4f2d29663be6b9a901df03e05a182bf44d93dc0a6d26fd6f91a",
+    "size": 1242192,
+    "crc32": "e04e0569",
+    "description": "Bomberman-inspired multiplayer bomb arena action game for GBA.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Multiplayer Essentials"
+    ]
+  },
+  {
+    "name": "Pnakys",
+    "developer": "Torlus",
+    "genre": "Puzzle",
+    "platform": "GameBoyAdvance",
+    "license": "Public Domain",
+    "licenseEvidence": "https://github.com/retrobrews/gba-games/blob/master/pnakys.txt",
+    "source": "https://github.com/retrobrews/gba-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pnakys.bin",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/91632c5ca19622b8bcf26d1640574584f8b89db42f1a102ad092e654a70ee888.gba",
+    "sha256": "91632c5ca19622b8bcf26d1640574584f8b89db42f1a102ad092e654a70ee888",
+    "size": 235252,
+    "crc32": "f0e2476c",
+    "description": "Color-matching arcade puzzle game for Game Boy Advance.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Puzzle Classics"
+    ]
+  },
+  {
+    "name": "Galaxian GBA Demake",
+    "developer": "angelchips13",
+    "genre": "Shooter",
+    "platform": "GameBoyAdvance",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/angelchips13/galaxian-gba-demake",
+    "source": "https://github.com/angelchips13/galaxian-gba-demake",
+    "url": "https://raw.githubusercontent.com/angelchips13/galaxian-gba-demake/HEAD/galaxian-gba-homebrew.gba",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/5971bffa860aab50466c9b670e2ccd7ef625b0379bb68d1ca0dfec159c02374e.gba",
+    "sha256": "5971bffa860aab50466c9b670e2ccd7ef625b0379bb68d1ca0dfec159c02374e",
+    "size": 455428,
+    "crc32": "f5bf388f",
+    "description": "60 FPS fixed arcade alien shooter built natively for GBA.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Run and Gun"
+    ]
+  },
+  {
+    "name": "Gematrix",
+    "developer": "Issung",
+    "genre": "Puzzle",
+    "platform": "GameBoyAdvance",
+    "license": "GPL-3.0",
+    "licenseEvidence": "https://github.com/Issung/Gematrix",
+    "source": "https://github.com/Issung/Gematrix",
+    "url": "https://github.com/Issung/Gematrix/releases/download/v1/GematrixV1.gba",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/e075fc685b9d534e0fa44893b26990492de25750fa10bf32c3fbe81c54dd46c8.gba",
+    "sha256": "e075fc685b9d534e0fa44893b26990492de25750fa10bf32c3fbe81c54dd46c8",
+    "size": 1184496,
+    "crc32": "2af2da4e",
+    "description": "GBA Jam 2024 fast-paced gem-matching arcade puzzle game.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Puzzle Classics"
+    ]
+  },
+  {
+    "name": "Cascade 7",
+    "developer": "Mick Schroeder",
+    "genre": "Puzzle",
+    "platform": "GameBoyAdvance",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/mick-schroeder/gba-cascade7",
+    "source": "https://github.com/mick-schroeder/gba-cascade7",
+    "url": "https://github.com/mick-schroeder/gba-cascade7/releases/download/v1.0.0/CASCADE7.gba",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/24311677e8c24cf1e34f854ec75d706f2f08c0798f4bd8a781a600e439dcf291.gba",
+    "sha256": "24311677e8c24cf1e34f854ec75d706f2f08c0798f4bd8a781a600e439dcf291",
+    "size": 224924,
+    "crc32": "f3550bd4",
+    "description": "Chain-reaction number puzzle inspired by Drop7 for Game Boy Advance.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics"
+    ]
+  },
+  {
+    "name": "Flip",
+    "developer": "a-bpm",
+    "genre": "Arcade",
+    "platform": "GameBoyAdvance",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/a-bpm/Flip",
+    "source": "https://github.com/a-bpm/Flip",
+    "url": "https://github.com/a-bpm/Flip/releases/download/v1.0/flip.gba",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/687ee40663910fc9b5a151aeaadfb949198910cecbc122481b56ced18fb3989e.gba",
+    "sha256": "687ee40663910fc9b5a151aeaadfb949198910cecbc122481b56ced18fb3989e",
+    "size": 6046372,
+    "crc32": "bab286fa",
+    "description": "Arcade gravity-flipping reflex action game for GBA.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials"
+    ]
+  },
+  {
+    "name": "Dino GBA",
+    "developer": "mikhvl",
+    "genre": "Platformer",
+    "platform": "GameBoyAdvance",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/mikhvl/dino-gba",
+    "source": "https://github.com/mikhvl/dino-gba",
+    "url": "https://github.com/mikhvl/dino-gba/releases/download/v0.31/dino.gba",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/a8b347c5987703779a9ce0494af0f6d91ff3e25e9daf663f426ba07352eee49f.gba",
+    "sha256": "a8b347c5987703779a9ce0494af0f6d91ff3e25e9daf663f426ba07352eee49f",
+    "size": 543384,
+    "crc32": "44705eda",
+    "description": "Side-scrolling endless dinosaur runner built with Butano for GBA.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Platforming Adventures"
+    ]
+  },
+  {
+    "name": "AGB Hack",
+    "developer": "Donnie Russell",
+    "genre": "RPG",
+    "platform": "GameBoyAdvance",
+    "license": "GPL-2.0",
+    "licenseEvidence": "https://github.com/retrobrews/gba-games/blob/master/agbhack.txt",
+    "source": "https://github.com/retrobrews/gba-games",
+    "url": "https://raw.githubusercontent.com/retrobrews/gba-games/master/agbhack.bin",
+    "core": "mgba",
+    "path": "Games/GameBoyAdvance/6a93aacd69bac183d87cb6228ba34709f4e138058ed7cae6cf39273537c8b720.gba",
+    "sha256": "6a93aacd69bac183d87cb6228ba34709f4e138058ed7cae6cf39273537c8b720",
+    "size": 543372,
+    "crc32": "83c402d6",
+    "description": "Classic ASCII/tile roguelike dungeon adventure ported to GBA.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase"
+    ]
+  },
+  {
+    "name": "Pipes 2600",
+    "developer": "albf",
+    "genre": "Puzzle",
+    "platform": "Atari2600",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/albf/pipes-2600",
+    "source": "https://github.com/albf/pipes-2600",
+    "url": "https://raw.githubusercontent.com/albf/pipes-2600/HEAD/pipe2600.bin",
+    "core": "stella2014",
+    "path": "Games/Atari2600/5313fe8d2733d7d8e0ce5b53c4708552b8fb4daffe25fb5fb841cee350e7ff60.bin",
+    "sha256": "5313fe8d2733d7d8e0ce5b53c4708552b8fb4daffe25fb5fb841cee350e7ff60",
+    "size": 8192,
+    "crc32": "6bb16847",
+    "description": "Pipe-connecting arcade puzzle written for Atari 2600.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 1,
+    "collections": [
+      "Homebrew Showcase",
+      "Childhood Classics",
+      "Arcade Essentials",
+      "Puzzle Classics",
+      "Hidden Gems"
+    ]
+  },
+  {
+    "name": "Tetrade PSX",
+    "developer": "Logan Campbell",
+    "genre": "Puzzle",
+    "platform": "PlayStation1",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/Logan-Campbell/Tetrade",
+    "source": "https://github.com/Logan-Campbell/Tetrade",
+    "url": "https://github.com/Logan-Campbell/Tetrade/releases/download/v1.0/TETRADE_PSX.bin",
+    "core": "pcsx_rearmed",
+    "path": "Games/PlayStation1/2f41feba2023cbdcd9c1c3d4cfc3d8d1a7f1a2de0afea2e7a050b84640d6eaf8.bin",
+    "sha256": "2f41feba2023cbdcd9c1c3d4cfc3d8d1a7f1a2de0afea2e7a050b84640d6eaf8",
+    "size": 3196368,
+    "crc32": "6ed65a8f",
+    "description": "2-player competitive falling-block puzzle game built with PSn00bSDK for PlayStation 1.",
+    "verification": "source license reviewed; binary hash pinned",
+    "players": 2,
+    "collections": [
+      "Homebrew Showcase",
+      "Puzzle Classics",
+      "Multiplayer Essentials",
+      "Hidden Gems"
+    ]
   }
 ]

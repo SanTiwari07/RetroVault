@@ -1,0 +1,3317 @@
+[
+  {
+    "id": "nessupermariobros",
+    "name": "Super Mario Bros.",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario bros",
+      "smb1",
+      "mario bros (smb)"
+    ],
+    "acquisition": "Nintendo Switch Online NES / Game & Watch: Super Mario Bros.",
+    "description": "Super Mario Bros. (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nessupermariobros2",
+    "name": "Super Mario Bros. 2",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario bros 2",
+      "smb2",
+      "mario madness"
+    ],
+    "acquisition": "Nintendo Switch Online NES / Virtual Console",
+    "description": "Super Mario Bros. 2 (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nessupermariobros3",
+    "name": "Super Mario Bros. 3",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario bros 3",
+      "smb3"
+    ],
+    "acquisition": "Nintendo Switch Online NES / Virtual Console",
+    "description": "Super Mario Bros. 3 (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nessupermariobrosthelostlevels",
+    "name": "Super Mario Bros.: The Lost Levels",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "lost levels",
+      "super mario bros 2 japan"
+    ],
+    "acquisition": "Nintendo Switch Online NES/SNES / Game & Watch",
+    "description": "Super Mario Bros.: The Lost Levels (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmariobros",
+    "name": "Mario Bros.",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario bros",
+      "mario arcade"
+    ],
+    "acquisition": "Nintendo Switch Online NES / Arcade Archives",
+    "description": "Mario Bros. (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdrmario",
+    "name": "Dr. Mario",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "dr mario",
+      "drmario"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Dr. Mario (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neswreckingcrew",
+    "name": "Wrecking Crew",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "wrecking crew"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Wrecking Crew (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmariostimemachine",
+    "name": "Mario's Time Machine",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Educational",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "marios time machine",
+      "mario time machine"
+    ],
+    "acquisition": "Original NES cartridge backup",
+    "description": "Mario's Time Machine (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmarioismissing",
+    "name": "Mario Is Missing!",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Educational",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mario is missing"
+    ],
+    "acquisition": "Original NES cartridge backup",
+    "description": "Mario Is Missing! (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesyoshi",
+    "name": "Yoshi",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "yoshi nes",
+      "mario and yoshi"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Yoshi (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesyoshiscookie",
+    "name": "Yoshi's Cookie",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "yoshis cookie",
+      "yoshi cookie"
+    ],
+    "acquisition": "Original NES/SNES cartridge backup",
+    "description": "Yoshi's Cookie (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdonkeykong",
+    "name": "Donkey Kong",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "donkey kong",
+      "dk nes"
+    ],
+    "acquisition": "Arcade Archives / Nintendo Switch Online",
+    "description": "Donkey Kong (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdonkeykongjr",
+    "name": "Donkey Kong Jr.",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "donkey kong jr",
+      "dk jr"
+    ],
+    "acquisition": "Arcade Archives / Nintendo Switch Online",
+    "description": "Donkey Kong Jr. (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdonkeykongclassics",
+    "name": "Donkey Kong Classics",
+    "franchise": "Mario Universe",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "donkey kong classics"
+    ],
+    "acquisition": "Original NES cartridge backup",
+    "description": "Donkey Kong Classics (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snessupermarioworld",
+    "name": "Super Mario World",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario world",
+      "smw"
+    ],
+    "acquisition": "Nintendo Switch Online SNES / SNES Classic Edition",
+    "description": "Super Mario World (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snessupermarioworld2yoshisisland",
+    "name": "Super Mario World 2: Yoshi's Island",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "yoshis island",
+      "super mario world 2"
+    ],
+    "acquisition": "Nintendo Switch Online SNES / SNES Classic Edition",
+    "description": "Super Mario World 2: Yoshi's Island (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snessupermarioallstars",
+    "name": "Super Mario All-Stars",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario all-stars",
+      "all stars"
+    ],
+    "acquisition": "Nintendo Switch Online SNES",
+    "description": "Super Mario All-Stars (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snessupermariokart",
+    "name": "Super Mario Kart",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Racing",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Racing Legends",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario kart",
+      "smk"
+    ],
+    "acquisition": "Nintendo Switch Online SNES / SNES Classic Edition",
+    "description": "Super Mario Kart (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snessupermariorpglegendofthesevenstars",
+    "name": "Super Mario RPG: Legend of the Seven Stars",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "RPG",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario rpg",
+      "smrpg"
+    ],
+    "acquisition": "SNES Classic Edition / Nintendo Switch remake",
+    "description": "Super Mario RPG: Legend of the Seven Stars (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snesmariopaint",
+    "name": "Mario Paint",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Creative",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mario paint"
+    ],
+    "acquisition": "Original SNES cartridge backup",
+    "description": "Mario Paint (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snesmariossuperpicross",
+    "name": "Mario's Super Picross",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mario super picross",
+      "super picross"
+    ],
+    "acquisition": "Nintendo Switch Online SNES",
+    "description": "Mario's Super Picross (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snesmariowario",
+    "name": "Mario & Wario",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mario and wario",
+      "mario & wario"
+    ],
+    "acquisition": "Nintendo Switch Online Super Famicom / Original cart",
+    "description": "Mario & Wario (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snessupermarioallstarssupermarioworld",
+    "name": "Super Mario All-Stars + Super Mario World",
+    "franchise": "Mario Universe",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "all-stars + super mario world"
+    ],
+    "acquisition": "Original SNES cartridge backup",
+    "description": "Super Mario All-Stars + Super Mario World (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboysupermarioland",
+    "name": "Super Mario Land",
+    "franchise": "Mario Universe",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario land",
+      "sml1"
+    ],
+    "acquisition": "Nintendo Switch Online Game Boy",
+    "description": "Super Mario Land (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboysupermarioland26goldencoins",
+    "name": "Super Mario Land 2: 6 Golden Coins",
+    "franchise": "Mario Universe",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario land 2",
+      "6 golden coins"
+    ],
+    "acquisition": "Nintendo Switch Online Game Boy",
+    "description": "Super Mario Land 2: 6 Golden Coins (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboywariolandsupermarioland3",
+    "name": "Wario Land: Super Mario Land 3",
+    "franchise": "Mario Universe",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "wario land",
+      "super mario land 3"
+    ],
+    "acquisition": "Original Game Boy cartridge backup",
+    "description": "Wario Land: Super Mario Land 3 (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboycolorsupermariobrosdeluxe",
+    "name": "Super Mario Bros. Deluxe",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyColor",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario bros deluxe",
+      "smb deluxe"
+    ],
+    "acquisition": "3DS Virtual Console / Original GBC cartridge backup",
+    "description": "Super Mario Bros. Deluxe (GameBoyColor) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboydrmariogb",
+    "name": "Dr. Mario (GB)",
+    "franchise": "Mario Universe",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "dr mario gb"
+    ],
+    "acquisition": "Nintendo Switch Online Game Boy",
+    "description": "Dr. Mario (GB) (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboymariospicross",
+    "name": "Mario's Picross",
+    "franchise": "Mario Universe",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "marios picross",
+      "mario picross"
+    ],
+    "acquisition": "Nintendo Switch Online Game Boy",
+    "description": "Mario's Picross (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboycolormariotennisgbc",
+    "name": "Mario Tennis (GBC)",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyColor",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario tennis gbc"
+    ],
+    "acquisition": "Nintendo Switch Online GBC",
+    "description": "Mario Tennis (GBC) (GameBoyColor) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboycolormariogolfgbc",
+    "name": "Mario Golf (GBC)",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyColor",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario golf gbc"
+    ],
+    "acquisition": "Nintendo Switch Online GBC",
+    "description": "Mario Golf (GBC) (GameBoyColor) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboycolorwariolandii",
+    "name": "Wario Land II",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyColor",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "wario land ii",
+      "wario land 2"
+    ],
+    "acquisition": "Original GBC cartridge backup",
+    "description": "Wario Land II (GameBoyColor) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboycolorwarioland3",
+    "name": "Wario Land 3",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyColor",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "wario land 3"
+    ],
+    "acquisition": "Nintendo Switch Online GBC",
+    "description": "Wario Land 3 (GameBoyColor) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboydonkeykong1994",
+    "name": "Donkey Kong (1994)",
+    "franchise": "Mario Universe",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "donkey kong 94",
+      "donkey kong gb"
+    ],
+    "acquisition": "Nintendo Switch Online Game Boy",
+    "description": "Donkey Kong (1994) (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancesupermarioadvance",
+    "name": "Super Mario Advance",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario advance"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Super Mario Advance (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancesupermarioadvance2supermarioworld",
+    "name": "Super Mario Advance 2: Super Mario World",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario advance 2"
+    ],
+    "acquisition": "Wii U Virtual Console / GBA cartridge backup",
+    "description": "Super Mario Advance 2: Super Mario World (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancesupermarioadvance3yoshisisland",
+    "name": "Super Mario Advance 3: Yoshi's Island",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario advance 3"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Super Mario Advance 3: Yoshi's Island (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancesupermarioadvance4supermariobros3",
+    "name": "Super Mario Advance 4: Super Mario Bros. 3",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario advance 4"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Super Mario Advance 4: Super Mario Bros. 3 (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemariokartsupercircuit",
+    "name": "Mario Kart: Super Circuit",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Racing",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Racing Legends",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario kart super circuit",
+      "super circuit"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Mario Kart: Super Circuit (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemarioluigisuperstarsaga",
+    "name": "Mario & Luigi: Superstar Saga",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "RPG",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "superstar saga",
+      "mario luigi"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Mario & Luigi: Superstar Saga (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemariovsdonkeykong",
+    "name": "Mario vs. Donkey Kong",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Puzzle Classics",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mario vs donkey kong"
+    ],
+    "acquisition": "Wii U VC / GBA cartridge backup",
+    "description": "Mario vs. Donkey Kong (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemariogolfadvancetour",
+    "name": "Mario Golf: Advance Tour",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario golf advance tour"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Mario Golf: Advance Tour (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemariotennispowertour",
+    "name": "Mario Tennis: Power Tour",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario tennis power tour"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "Mario Tennis: Power Tour (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemariopartyadvance",
+    "name": "Mario Party Advance",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Party",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mario party advance"
+    ],
+    "acquisition": "Original GBA cartridge backup",
+    "description": "Mario Party Advance (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancewarioland4",
+    "name": "Wario Land 4",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "wario land 4"
+    ],
+    "acquisition": "Wii U VC / GBA cartridge backup",
+    "description": "Wario Land 4 (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancewariowareincmegamicrogames",
+    "name": "WarioWare, Inc.: Mega Microgames!",
+    "franchise": "Mario Universe",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Arcade Essentials",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "warioware",
+      "mega microgames"
+    ],
+    "acquisition": "Nintendo Switch Online GBA",
+    "description": "WarioWare, Inc.: Mega Microgames! (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64supermario64",
+    "name": "Super Mario 64",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario 64"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Super Mario 64 (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64mariokart64",
+    "name": "Mario Kart 64",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario kart 64"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Mario Kart 64 (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64marioparty",
+    "name": "Mario Party",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario party"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Mario Party (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64marioparty2",
+    "name": "Mario Party 2",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario party 2"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Mario Party 2 (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64marioparty3",
+    "name": "Mario Party 3",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario party 3"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Mario Party 3 (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64mariotennisn64",
+    "name": "Mario Tennis (N64)",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario tennis (n64)"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Mario Tennis (N64) (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64mariogolfn64",
+    "name": "Mario Golf (N64)",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario golf (n64)"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Mario Golf (N64) (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64papermario",
+    "name": "Paper Mario",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "paper mario"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Paper Mario (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64drmario64",
+    "name": "Dr. Mario 64",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "dr. mario 64"
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Dr. Mario 64 (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo64supersmashbros",
+    "name": "Super Smash Bros.",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo64",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "3D/Party",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super smash bros."
+    ],
+    "acquisition": "Evaluated N64 hardware core currently unsupported on M2101K6I; listed for compatibility tracking.",
+    "description": "Super Smash Bros. (Nintendo64) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsnewsupermariobros",
+    "name": "New Super Mario Bros.",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "new super mario bros."
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "New Super Mario Bros. (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodssupermario64ds",
+    "name": "Super Mario 64 DS",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario 64 ds"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Super Mario 64 DS (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsmariokartds",
+    "name": "Mario Kart DS",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario kart ds"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Mario Kart DS (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsmariopartyds",
+    "name": "Mario Party DS",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario party ds"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Mario Party DS (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsmarioluigipartnersintime",
+    "name": "Mario & Luigi: Partners in Time",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario & luigi: partners in time"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Mario & Luigi: Partners in Time (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsmarioluigibowsersinsidestory",
+    "name": "Mario & Luigi: Bowser's Inside Story",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario & luigi: bowser's inside story"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Mario & Luigi: Bowser's Inside Story (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodssuperprincesspeach",
+    "name": "Super Princess Peach",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super princess peach"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Super Princess Peach (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsyoshisislandds",
+    "name": "Yoshi's Island DS",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "yoshi's island ds"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Yoshi's Island DS (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodsmariovsdonkeykong2marchoftheminis",
+    "name": "Mario vs. Donkey Kong 2: March of the Minis",
+    "franchise": "Mario Universe",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer/RPG",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario vs. donkey kong 2: march of the minis"
+    ],
+    "acquisition": "NDS core requires user ARM7/ARM9/firmware BIOS & dual-screen layout; excluded from default bundle.",
+    "description": "Mario vs. Donkey Kong 2: March of the Minis (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gamecubesupermariosunshine",
+    "name": "Super Mario Sunshine",
+    "franchise": "Mario Universe",
+    "platform": "GameCube",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario sunshine"
+    ],
+    "acquisition": "GameCube emulation outside light ARMv8 2D/PS1 tier on Snapdragon 732G.",
+    "description": "Super Mario Sunshine (GameCube) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gamecubemariokartdoubledash",
+    "name": "Mario Kart: Double Dash!!",
+    "franchise": "Mario Universe",
+    "platform": "GameCube",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Racing",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mario kart: double dash!!"
+    ],
+    "acquisition": "GameCube emulation outside current LibretroDroid scope.",
+    "description": "Mario Kart: Double Dash!! (GameCube) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "wiisupermariogalaxy",
+    "name": "Super Mario Galaxy",
+    "franchise": "Mario Universe",
+    "platform": "Wii",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super mario galaxy"
+    ],
+    "acquisition": "Wii emulation unsupported on current device target.",
+    "description": "Super Mario Galaxy (Wii) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "wiinewsupermariobroswii",
+    "name": "New Super Mario Bros. Wii",
+    "franchise": "Mario Universe",
+    "platform": "Wii",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer",
+    "players": 4,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "new super mario bros. wii"
+    ],
+    "acquisition": "Wii emulation unsupported on current device target.",
+    "description": "New Super Mario Bros. Wii (Wii) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendo3dssupermario3dland",
+    "name": "Super Mario 3D Land",
+    "franchise": "Mario Universe",
+    "platform": "Nintendo3DS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Mario Universe",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "super mario 3d land"
+    ],
+    "acquisition": "3DS emulation unsupported on current device target.",
+    "description": "Super Mario 3D Land (Nintendo3DS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nescontra",
+    "name": "Contra",
+    "franchise": "Contra Collection",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra",
+      "gryzor",
+      "probotector nes"
+    ],
+    "acquisition": "Contra Anniversary Collection / Original NES cart",
+    "description": "Contra (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nessuperc",
+    "name": "Super C",
+    "franchise": "Contra Collection",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super c",
+      "super contra nes",
+      "probotector ii"
+    ],
+    "acquisition": "Contra Anniversary Collection / Original NES cart",
+    "description": "Super C (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "arcadesupercontraarcade",
+    "name": "Super Contra (Arcade)",
+    "franchise": "Contra Collection",
+    "platform": "Arcade",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "super contra arcade"
+    ],
+    "acquisition": "Contra Anniversary Collection (FBNeo excluded from lightweight APK)",
+    "description": "Super Contra (Arcade) (Arcade) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nescontraforce",
+    "name": "Contra Force",
+    "franchise": "Contra Collection",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra force"
+    ],
+    "acquisition": "Original NES cartridge backup",
+    "description": "Contra Force (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snescontraiiithealienwars",
+    "name": "Contra III: The Alien Wars",
+    "franchise": "Contra Collection",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra iii",
+      "contra 3",
+      "super probotector"
+    ],
+    "acquisition": "Contra Anniversary Collection / SNES Classic",
+    "description": "Contra III: The Alien Wars (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "segagenesiscontrahardcorps",
+    "name": "Contra: Hard Corps",
+    "franchise": "Contra Collection",
+    "platform": "SegaGenesis",
+    "core": "picodrive",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra hard corps",
+      "hard corps",
+      "probotector md"
+    ],
+    "acquisition": "Contra Anniversary Collection / Genesis Mini",
+    "description": "Contra: Hard Corps (SegaGenesis) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyoperationc",
+    "name": "Operation C",
+    "franchise": "Contra Collection",
+    "platform": "GameBoy",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 1,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "operation c",
+      "probotector gb"
+    ],
+    "acquisition": "Contra Anniversary Collection / GB cart",
+    "description": "Operation C (GameBoy) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancecontraadvancethealienwarsex",
+    "name": "Contra Advance: The Alien Wars EX",
+    "franchise": "Contra Collection",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra advance",
+      "alien wars ex"
+    ],
+    "acquisition": "Original GBA cartridge backup",
+    "description": "Contra Advance: The Alien Wars EX (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "playstation1contralegacyofwar",
+    "name": "Contra: Legacy of War",
+    "franchise": "Contra Collection",
+    "platform": "PlayStation1",
+    "core": "pcsx_rearmed",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra legacy of war"
+    ],
+    "acquisition": "Original PS1 disc backup (pcsx_rearmed)",
+    "description": "Contra: Legacy of War (PlayStation1) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "playstation1cthecontraadventure",
+    "name": "C: The Contra Adventure",
+    "franchise": "Contra Collection",
+    "platform": "PlayStation1",
+    "core": "pcsx_rearmed",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 1,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "c the contra adventure"
+    ],
+    "acquisition": "Original PS1 disc backup (pcsx_rearmed)",
+    "description": "C: The Contra Adventure (PlayStation1) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nintendodscontra4",
+    "name": "Contra 4",
+    "franchise": "Contra Collection",
+    "platform": "NintendoDS",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra 4"
+    ],
+    "acquisition": "NDS dual-screen BIOS gated",
+    "description": "Contra 4 (NintendoDS) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "ps2contrashatteredsoldier",
+    "name": "Contra: Shattered Soldier",
+    "franchise": "Contra Collection",
+    "platform": "PS2",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "contra shattered soldier"
+    ],
+    "acquisition": "PS2 unsupported on target hardware tier",
+    "description": "Contra: Shattered Soldier (PS2) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "ps2neocontra",
+    "name": "Neo Contra",
+    "franchise": "Contra Collection",
+    "platform": "PS2",
+    "core": "unsupported",
+    "supported": false,
+    "status": "unsupported_platform",
+    "genre": "Run and Gun",
+    "players": 2,
+    "collections": [
+      "Contra Collection",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "neo contra"
+    ],
+    "acquisition": "PS2 unsupported on target hardware tier",
+    "description": "Neo Contra (PS2) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesbattlecity",
+    "name": "Battle City",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Tank Action",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Tank Battles",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "battle city",
+      "battlecity"
+    ],
+    "acquisition": "Namco Museum / Famicom original cart",
+    "description": "Battle City (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nestank1990",
+    "name": "Tank 1990",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Tank Action",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Tank Battles",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "tank 1990",
+      "tank1990",
+      "battle city 1990"
+    ],
+    "acquisition": "Famicom multicart / original backup",
+    "description": "Tank 1990 (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nescircuscharlie",
+    "name": "Circus Charlie",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "circus charlie",
+      "circus"
+    ],
+    "acquisition": "Arcade Archives / Konami Famicom cart",
+    "description": "Circus Charlie (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesroadfighter",
+    "name": "Road Fighter",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Racing",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Racing Legends",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "road fighter",
+      "roadfighter"
+    ],
+    "acquisition": "Konami Classics / Famicom cart",
+    "description": "Road Fighter (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesadventureisland",
+    "name": "Adventure Island",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "adventure island",
+      "takahashi meijin"
+    ],
+    "acquisition": "Hudson Selection / NES cart",
+    "description": "Adventure Island (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesadventureislandii",
+    "name": "Adventure Island II",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "adventure island ii",
+      "adventure island 2"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Adventure Island II (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesadventureislandiii",
+    "name": "Adventure Island III",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "adventure island iii",
+      "adventure island 3"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Adventure Island III (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesadventureislandiv",
+    "name": "Adventure Island IV",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "adventure island iv",
+      "adventure island 4"
+    ],
+    "acquisition": "Original Famicom cart",
+    "description": "Adventure Island IV (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesbomberman",
+    "name": "Bomberman",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Puzzle Classics",
+      "Arcade Essentials",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "bomberman",
+      "eric and the floaters"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Bomberman (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesbombermanii",
+    "name": "Bomberman II",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Multiplayer",
+    "players": 3,
+    "collections": [
+      "Childhood 999-in-1",
+      "Puzzle Classics",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "bomberman ii",
+      "bomberman 2",
+      "dynablaster"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Bomberman II (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesduckhunt",
+    "name": "Duck Hunt",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "duck hunt"
+    ],
+    "acquisition": "Wii U VC / Original NES cart (Zapper/pointer)",
+    "description": "Duck Hunt (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neswildgunman",
+    "name": "Wild Gunman",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "wild gunman"
+    ],
+    "acquisition": "Wii U VC / Original NES cart",
+    "description": "Wild Gunman (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neshogansalley",
+    "name": "Hogan's Alley",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "hogans alley",
+      "hogan alley"
+    ],
+    "acquisition": "Wii U VC / Original NES cart",
+    "description": "Hogan's Alley (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesexcitebike",
+    "name": "Excitebike",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Racing",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Racing Legends",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "excitebike"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Excitebike (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesiceclimber",
+    "name": "Ice Climber",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "ice climber"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Ice Climber (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesballoonfight",
+    "name": "Balloon Fight",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "balloon fight"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Balloon Fight (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nespopeye",
+    "name": "Popeye",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "popeye"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Popeye (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nespacman",
+    "name": "Pac-Man",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "pac-man",
+      "pacman"
+    ],
+    "acquisition": "Namco Museum Archives Vol. 1",
+    "description": "Pac-Man (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmspacman",
+    "name": "Ms. Pac-Man",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "ms pac-man",
+      "ms pacman"
+    ],
+    "acquisition": "Arcade Game Series / Original cart",
+    "description": "Ms. Pac-Man (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesgalaga",
+    "name": "Galaga",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "galaga"
+    ],
+    "acquisition": "Namco Museum Archives Vol. 1",
+    "description": "Galaga (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesgalaxian",
+    "name": "Galaxian",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "galaxian"
+    ],
+    "acquisition": "Namco Museum / Famicom cart",
+    "description": "Galaxian (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdigdug",
+    "name": "Dig Dug",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "dig dug",
+      "digdug"
+    ],
+    "acquisition": "Namco Museum Archives",
+    "description": "Dig Dug (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesloderunner",
+    "name": "Lode Runner",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Puzzle Classics",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "lode runner"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Lode Runner (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesspartanxkungfu",
+    "name": "Spartan X / Kung Fu",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Fighting",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "kung fu",
+      "spartan x"
+    ],
+    "acquisition": "Original NES/Famicom cart",
+    "description": "Spartan X / Kung Fu (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neskarateka",
+    "name": "Karateka",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Fighting",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "karateka"
+    ],
+    "acquisition": "Original Famicom cart",
+    "description": "Karateka (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesninjagaiden",
+    "name": "Ninja Gaiden",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "ninja gaiden",
+      "shadow warriors"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Ninja Gaiden (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesninjagaideniithedarkswordofchaos",
+    "name": "Ninja Gaiden II: The Dark Sword of Chaos",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "ninja gaiden ii",
+      "ninja gaiden 2"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Ninja Gaiden II: The Dark Sword of Chaos (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesninjagaideniiitheancientshipofdoom",
+    "name": "Ninja Gaiden III: The Ancient Ship of Doom",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "ninja gaiden iii",
+      "ninja gaiden 3"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Ninja Gaiden III: The Ancient Ship of Doom (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdoubledragon",
+    "name": "Double Dragon",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Beat Em Up",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "double dragon"
+    ],
+    "acquisition": "Nintendo Switch Online / Double Dragon Collection",
+    "description": "Double Dragon (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdoubledragoniitherevenge",
+    "name": "Double Dragon II: The Revenge",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Beat Em Up",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "double dragon ii",
+      "double dragon 2"
+    ],
+    "acquisition": "Nintendo Switch Online / Original NES cart",
+    "description": "Double Dragon II: The Revenge (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesdoubledragoniiithesacredstones",
+    "name": "Double Dragon III: The Sacred Stones",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Beat Em Up",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "double dragon iii",
+      "double dragon 3"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Double Dragon III: The Sacred Stones (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesteenagemutantninjaturtles",
+    "name": "Teenage Mutant Ninja Turtles",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Action",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "teenage mutant ninja turtles",
+      "tmnt nes"
+    ],
+    "acquisition": "TMNT: The Cowabunga Collection",
+    "description": "Teenage Mutant Ninja Turtles (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nestmntiithearcadegame",
+    "name": "TMNT II: The Arcade Game",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Beat Em Up",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "tmnt ii",
+      "tmnt 2",
+      "arcade game"
+    ],
+    "acquisition": "TMNT: The Cowabunga Collection",
+    "description": "TMNT II: The Arcade Game (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neschipndalerescuerangers",
+    "name": "Chip 'n Dale Rescue Rangers",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "chip n dale",
+      "rescue rangers"
+    ],
+    "acquisition": "The Disney Afternoon Collection",
+    "description": "Chip 'n Dale Rescue Rangers (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neschipndalerescuerangers2",
+    "name": "Chip 'n Dale Rescue Rangers 2",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "chip n dale 2",
+      "rescue rangers 2"
+    ],
+    "acquisition": "The Disney Afternoon Collection",
+    "description": "Chip 'n Dale Rescue Rangers 2 (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nessnowbros",
+    "name": "Snow Bros.",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "snow bros",
+      "snow brothers"
+    ],
+    "acquisition": "Toaplan Arcade / Original NES cart",
+    "description": "Snow Bros. (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nestetrisnes",
+    "name": "Tetris (NES)",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Puzzle Classics",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "tetris nes"
+    ],
+    "acquisition": "Nintendo Switch Online / Tetris Forever",
+    "description": "Tetris (NES) (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesgradius",
+    "name": "Gradius",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Run and Gun",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "gradius",
+      "nemesis nes"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Gradius (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "neslifeforce",
+    "name": "Life Force",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Run and Gun",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "life force",
+      "salamander"
+    ],
+    "acquisition": "Konami Classics / Original NES cart",
+    "description": "Life Force (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmegaman",
+    "name": "Mega Man",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Run and Gun",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mega man",
+      "rockman"
+    ],
+    "acquisition": "Mega Man Legacy Collection",
+    "description": "Mega Man (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmegaman2",
+    "name": "Mega Man 2",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Run and Gun",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "mega man 2",
+      "rockman 2"
+    ],
+    "acquisition": "Mega Man Legacy Collection",
+    "description": "Mega Man 2 (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nescastlevania",
+    "name": "Castlevania",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "castlevania"
+    ],
+    "acquisition": "Castlevania Anniversary Collection",
+    "description": "Castlevania (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nescastlevaniaiiidraculascurse",
+    "name": "Castlevania III: Dracula's Curse",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "castlevania iii",
+      "castlevania 3"
+    ],
+    "acquisition": "Castlevania Anniversary Collection",
+    "description": "Castlevania III: Dracula's Curse (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmetroid",
+    "name": "Metroid",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Adventure",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "metroid"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Metroid (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesthelegendofzelda",
+    "name": "The Legend of Zelda",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Adventure",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "legend of zelda",
+      "zelda 1"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "The Legend of Zelda (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "segagenesissonicthehedgehog",
+    "name": "Sonic the Hedgehog",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SegaGenesis",
+    "core": "picodrive",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "sonic the hedgehog",
+      "sonic 1"
+    ],
+    "acquisition": "Sonic Origins / Sega Mega Drive Classics",
+    "description": "Sonic the Hedgehog (SegaGenesis) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "segagenesissonicthehedgehog2",
+    "name": "Sonic the Hedgehog 2",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SegaGenesis",
+    "core": "picodrive",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "sonic 2",
+      "sonic the hedgehog 2"
+    ],
+    "acquisition": "Sonic Origins / Sega Mega Drive Classics",
+    "description": "Sonic the Hedgehog 2 (SegaGenesis) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snesstreetfighteriiturbo",
+    "name": "Street Fighter II Turbo",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Fighting",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "street fighter ii",
+      "sf2"
+    ],
+    "acquisition": "Street Fighter 30th Anniversary Collection",
+    "description": "Street Fighter II Turbo (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "segagenesismortalkombatii",
+    "name": "Mortal Kombat II",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SegaGenesis",
+    "core": "picodrive",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Fighting",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mortal kombat ii",
+      "mk2"
+    ],
+    "acquisition": "Original Genesis cartridge backup",
+    "description": "Mortal Kombat II (SegaGenesis) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "gameboyadvancemetalslugadvance",
+    "name": "Metal Slug Advance",
+    "franchise": "Childhood 999-in-1",
+    "platform": "GameBoyAdvance",
+    "core": "mgba",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Run and Gun",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Run and Gun",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "metal slug advance",
+      "metal slug"
+    ],
+    "acquisition": "Original GBA cartridge backup",
+    "description": "Metal Slug Advance (GameBoyAdvance) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snesprinceofpersia",
+    "name": "Prince of Persia",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "prince of persia"
+    ],
+    "acquisition": "Original SNES/NES cartridge backup",
+    "description": "Prince of Persia (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "segagenesisdisneysaladdingenesis",
+    "name": "Disney's Aladdin (Genesis)",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SegaGenesis",
+    "core": "picodrive",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "aladdin genesis",
+      "aladdin md"
+    ],
+    "acquisition": "Disney Classic Games Collection",
+    "description": "Disney's Aladdin (Genesis) (SegaGenesis) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "snesthelionking",
+    "name": "The Lion King",
+    "franchise": "Childhood 999-in-1",
+    "platform": "SNES",
+    "core": "snes9x2010",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Platformer",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Platforming Adventures",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "lion king"
+    ],
+    "acquisition": "Disney Classic Games Collection",
+    "description": "The Lion King (SNES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesjurassicpark",
+    "name": "Jurassic Park",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Action",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "jurassic park"
+    ],
+    "acquisition": "Jurassic Park Classic Games Collection",
+    "description": "Jurassic Park (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nescaptaintsubasa",
+    "name": "Captain Tsubasa",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Hidden Gems",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "captain tsubasa"
+    ],
+    "acquisition": "Original Famicom cartridge backup",
+    "description": "Captain Tsubasa (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nessoccer",
+    "name": "Soccer",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "soccer nes"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Soccer (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nestennis",
+    "name": "Tennis",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "tennis nes"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Tennis (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesbaseball",
+    "name": "Baseball",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "baseball nes"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "Baseball (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nestrackfield",
+    "name": "Track & Field",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Sports",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "track and field",
+      "hyper olympic"
+    ],
+    "acquisition": "Arcade Archives / Original NES cart",
+    "description": "Track & Field (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesantarcticadventure",
+    "name": "Antarctic Adventure",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Racing",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Racing Legends",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "antarctic adventure"
+    ],
+    "acquisition": "Original Famicom cartridge backup",
+    "description": "Antarctic Adventure (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nestwinbee",
+    "name": "TwinBee",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Run and Gun",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "twinbee",
+      "twin bee"
+    ],
+    "acquisition": "Nintendo Switch Online NES",
+    "description": "TwinBee (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesmappy",
+    "name": "Mappy",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "mappy"
+    ],
+    "acquisition": "Namco Museum Archives Vol. 1",
+    "description": "Mappy (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesbinaryland",
+    "name": "Binary Land",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Puzzle",
+    "players": 1,
+    "collections": [
+      "Childhood 999-in-1",
+      "Puzzle Classics",
+      "Childhood Classics"
+    ],
+    "aliases": [
+      "binary land"
+    ],
+    "acquisition": "Original Famicom multicart backup",
+    "description": "Binary Land (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nespooyan",
+    "name": "Pooyan",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "pooyan"
+    ],
+    "acquisition": "Original Famicom cart",
+    "description": "Pooyan (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesyiearkungfu",
+    "name": "Yie Ar Kung-Fu",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Fighting",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "yie ar kung-fu",
+      "yie ar kung fu"
+    ],
+    "acquisition": "Konami Classics / Famicom cart",
+    "description": "Yie Ar Kung-Fu (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesstarforce",
+    "name": "Star Force",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Shooter",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Run and Gun",
+      "Arcade Essentials",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "star force"
+    ],
+    "acquisition": "Nintendo Switch Online / Tecmo Arcade",
+    "description": "Star Force (NES) reference entry for legal user import and auto-organization."
+  },
+  {
+    "id": "nesarkanoid",
+    "name": "Arkanoid",
+    "franchise": "Childhood 999-in-1",
+    "platform": "NES",
+    "core": "fceumm",
+    "supported": true,
+    "status": "awaiting_legal_import",
+    "genre": "Arcade",
+    "players": 2,
+    "collections": [
+      "Childhood 999-in-1",
+      "Arcade Essentials",
+      "Puzzle Classics",
+      "Childhood Classics",
+      "Multiplayer Essentials"
+    ],
+    "aliases": [
+      "arkanoid"
+    ],
+    "acquisition": "Original NES cart",
+    "description": "Arkanoid (NES) reference entry for legal user import and auto-organization."
+  }
+]
