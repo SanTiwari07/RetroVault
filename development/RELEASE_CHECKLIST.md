@@ -9,5 +9,5 @@
 - [x] Run 60s calibration (`60.11 FPS`, `Excellent`), 10-console gameplay/save E2E, and 8-min soak test (`0` crashes, `<=35.3 °C`)
 - [x] Pass `python -m unittest discover -s tests -v` (`11/11`), `python tests/browser_review.py` (`PASS`), `packaging/build.py`, and security grep checks
 - [x] Organize repo, update `CONTRIBUTING.md`, `README.md`, `CHANGELOG.md`, `docs/TEST_REPORT.md`, and generate `assets/demo.gif`
-- [ ] User approval of MIUI **Install via USB** dialog if migrating from debug to signed release APK on connected phone
-- [ ] Push clean batched commits to `origin/main`, confirm GitHub Actions CI passes, and publish GitHub Release `v0.3.0`
+- [x] Verify both signed release APKs (`Core-arm64` & `Complete`), in-place `Core -> Complete` save preservation, and 100% offline mode directly on `M2101K6I` hardware
+- [x] Push batched commits to `origin/main`, confirm GitHub Actions CI passes, and publish GitHub Release `v0.3.0`

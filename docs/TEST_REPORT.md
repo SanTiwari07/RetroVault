@@ -14,9 +14,9 @@ All real-device tests below ran directly on a physical **Xiaomi `M2101K6I`** (Re
 | **60-Second Frame-Time Calibration (`device_e2e.py --calibrate`)** | **PASS** | `Super Tilt Bro.` (`NES`, `fceumm`): `3599` samples, **60.11 FPS**, P50 `16.64 ms`, P95 `16.82 ms`, P99 `17.36 ms`, grade **`Excellent`**, `35.3 C` |
 | **Sustained 8-Minute Gameplay Soak (`tests/soak_test.py 8`)** | **PASS** | `498.1 s` continuous play across `NES` -> `SNES` -> `SegaGenesis` -> `PlayStation1`: **0 crashes**, max battery **`35.3 C`** (`Thermal Status: 0`), max PSS **`148.9 MiB`** |
 | **4-Player Concurrent `PhonePad` & Security (`device_e2e.py`)** | **PASS** | **4 concurrent WebSocket clients** (`80` `ping:<seq>` probes): **6.42 ms** avg RTT (`7.82 ms` P95, `8.20 ms` P99, `0.74 ms` jitter); 5th player `409`, bad token `1008`, bad opcode `1008`, brute-force `429` |
-| **Signed R8 Release APKs (`assemble{Core,Complete}Release`)** | **BUILT & SIGNED** | `Core-arm64`: **`6,821,049 B`** (6.50 MiB); `Complete`: **`103,826,028 B`** (99.02 MiB, smaller than v0.2.0 `105,340,592 B`); `apksigner verify` OK (`CN=RetroVault Open Source`) |
-| **Windows Automated Tests & Packaging** | **PASS** | `python -m unittest discover -s tests -v` (`11/11`), `python tests/browser_review.py` (`PASS`), `windows.ps1` AST parse (`0` errors), `compileall` + JS `--check` clean |
-| **On-Device Signed Release Migration Install** | **BLOCKED (User USB Prompt)** | MIUI rejected fresh certificate install after debug uninstall with `INSTALL_FAILED_USER_RESTRICTED` awaiting user on-screen tap (`Install via USB`) |
+| **Signed R8 Release APKs (`Core-arm64` & `Complete`)** | **PASS (ON-DEVICE)** | `Core-arm64`: **`6,821,049 B`** (`424 ms` cold start, `60.3 MiB` idle PSS); `Complete`: **`103,826,028 B`** (`482 ms` cold start, `64.8 MiB` idle PSS); `apksigner verify` OK |
+| **In-Place `Core -> Complete` Upgrade & Offline Mode** | **PASS (ON-DEVICE)** | `adb install -r` preserved `F5` save state (`RESUME` on `31 in 1 Real Game`); PS1 `Tetrade PSX` (`F5`/`F11` HUD/`RESUME`) & `PhonePad` (`4.43-4.56 ms` RTT) verified; 100% offline launch verified |
+| **Windows Automated Tests & Packaging** | **PASS** | `python -m unittest discover -s tests -v` (`11/11`), `python tests/browser_review.py` (`PASS`), `console.py doctor`, backup `restore`, `windows.ps1` AST (`0` errors) |
 | **`scrcpy 5.0.1` Audio Forwarding on MIUI 13** | **UNSUPPORTED (OEM Policy)** | `--audio-source=playback`, `output`, and `mic` all failed on `M2101K6I` (`registerAudioPolicy failed`); phone speaker / 3.5mm jack / BT audio work reliably |
 | **Hardware Absent / Physical Peripherals** | **NOT TESTED** | `M2101K6I` lacks DisplayPort Alt Mode (`displays=1`); physical BT/OTG gamepads & multi-handset 2nd/3rd phones untested physically |
 
@@ -67,11 +67,11 @@ All real-device tests below ran directly on a physical **Xiaomi `M2101K6I`** (Re
 
 ## 5. Release Variant Size Comparison
 
-| Artifact | Edition Scope | ABIs | Build Mode | File Size |
-|---|---|---|---|---|
-| `RetroVault-v0.2.0-android-debug.apk` | 205 games / 9 consoles (PNG) | `arm64-v8a`, `armeabi-v7a` | Debug | 105,340,592 B (100.46 MiB) |
-| **`RetroVault-v0.3.0-Core-arm64-release.apk`** | 9 starter cartridges + full 10-console engine + 150 ref guide | `arm64-v8a` | R8 + ShrinkResources (Signed) | **6,821,049 B (6.50 MiB)** |
-| **`RetroVault-v0.3.0-Complete-release.apk`** | All 250 games / 10 consoles + 250 WebP art + 150 ref guide | `arm64-v8a`, `armeabi-v7a` | R8 + ShrinkResources (Signed) | **103,826,028 B (99.02 MiB)** |
+| Artifact | Edition Scope | ABIs | Build Mode | File Size | Cold Start / Idle RAM |
+|---|---|---|---|---|---|
+| `RetroVault-v0.2.0-android-debug.apk` | 205 games / 9 consoles (PNG) | `arm64-v8a`, `armeabi-v7a` | Debug | 105,340,592 B (100.46 MiB) | — |
+| **`RetroVault-v0.3.0-Core-arm64-release.apk`** | 9 starter + 10-console engine + 150 ref | `arm64-v8a` | R8 + ShrinkResources (Signed) | **6,821,049 B (6.50 MiB)** | `424 ms` / `60.3 MiB` PSS |
+| **`RetroVault-v0.3.0-Complete-release.apk`** | 250 games / 10 consoles + 250 WebP + 150 ref | `arm64-v8a`, `armeabi-v7a` | R8 + ShrinkResources (Signed) | **103,826,028 B (99.02 MiB)** | `482 ms` / `64.8 MiB` PSS |
 
 ---
 
