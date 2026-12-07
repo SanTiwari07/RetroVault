@@ -1,129 +1,70 @@
-<div align="center">
+[![RetroVault. A retro console for the phone in your drawer. Nova the Squirrel running on Android with touch controls.](assets/readme-cover.png)](#quick-start)
 
-![RetroVault banner](assets/banner.svg)
+<p align="center">
+  <strong><a href="https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Complete-release.apk">Download for Android</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Windows.zip">Windows launcher</a>
+  &nbsp; · &nbsp; <a href="assets/demo.gif">Watch the demo</a>
+  &nbsp; · &nbsp; <a href="docs/INSTALLATION.md">Documentation</a>
+</p>
 
-# RetroVault
+**RetroVault turns a spare Android phone into an offline game console.** Open a cartridge and play on the touchscreen. Plug the phone into a Windows PC and the same game appears on your monitor. For a two-player match, a friend can scan a QR code and use their phone as the second controller.
 
-**Give the phone in your drawer a second life as a retro console.**
+The Complete edition includes **250 games across 10 platforms**. The phone runs the emulator in all three setups. No root required.
 
-[Download v0.3.0](https://github.com/SanTiwari07/RetroVault/releases/tag/v0.3.0) · [Pick a game](#pick-your-first-game) · [Connect a controller](#bring-a-second-player) · [Set up with AI](#set-up-with-ai)
+## Quick start
 
-[![Verify RetroVault](https://github.com/SanTiwari07/RetroVault/actions/workflows/verify.yml/badge.svg)](https://github.com/SanTiwari07/RetroVault/actions/workflows/verify.yml)
+**On Android**, install the [Complete APK](https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Complete-release.apk) (99.11 MiB). Open the NES shelf, choose **Nova the Squirrel**, tap **Play**, then press **Start** on the touch pad. After installation you can play offline.
 
-![RetroVault running on a Redmi Note 10 Pro Max](assets/demo.gif)
-
-</div>
-
-The Android phone runs the games. Play on its touchscreen, plug it into a Windows PC to use the monitor and keyboard, or hand a friend a second phone to use as a controller. Once installed, the starter library works offline.
-
-## Pick your first game
-
-Open a cartridge below for a game to try in the Complete edition.
+**On Windows**, extract the [portable ZIP](https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Windows.zip). Connect the phone with a USB data cable, enable USB debugging, and approve the computer on the phone. Run **Setup.bat** once, then **Play.bat** whenever you want to play. Use the arrow keys to move, **Z / X** for A / B, and **F5 / F8** to save and load.
 
 <details>
-<summary><b>I want a two-player duel</b></summary>
+<summary><strong>Already have a ROM library?</strong></summary>
 
-Search the NES shelf for **Super Tilt Bro.** Pick an arena and try to knock your rival off the platform. Have a spare phone? Pair it before starting the match.
+The [Core APK](https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Core-arm64-release.apk) is 6.60 MiB and includes nine starters for 64-bit ARM phones. Choose **Settings → Import Game Folder** and select your folder. On Windows, put your files in `RetroVault-Library/Imports/` and run **ImportGames.bat**.
 
-[Connect Player 2](#bring-a-second-player)
+Looking for Mario, Contra or Battle City? The childhood collections index those titles. Cards marked **AWAITING LEGAL IMPORT** become playable when you supply a compatible, legally obtained copy.
+
+[Supported formats](#inside-the-vault) · [Game sourcing](docs/LEGAL.md) · [Release checksums](https://github.com/SanTiwari07/RetroVault/releases/tag/v0.3.0)
 
 </details>
 
 <details>
-<summary><b>Give me a puzzle for the bus ride</b></summary>
+<summary><strong>Set it up with Claude Code, Codex or another AI assistant</strong></summary>
 
-Open **2048gb** on the Game Boy shelf. Slide the numbered tiles with the D-pad and combine matching pairs. The first few moves are easy. Keeping a corner free takes practice.
-
-[See the handheld controls](screenshots/phone-touchpad-nes.png)
-
-</details>
-
-<details>
-<summary><b>Show me what the PlayStation core can do</b></summary>
-
-Try **Tetrade PSX**, a competitive falling-block puzzle game. It is the PlayStation starter in the Complete edition. Use quick save before a tricky board and try a different placement.
-
-[See the PS1 game running on the Redmi](screenshots/phone-gameplay-ps1.png)
-
-</details>
-
-## Choose your setup
-
-| What you have | Where to start |
-| --- | --- |
-| An Android phone and an empty game shelf | [Complete APK, 99.11 MiB](https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Complete-release.apk) includes 250 games across 10 platforms. Install it, open the library, pick a title and tap **Play**. |
-| A 64-bit ARM Android phone and your own ROM folder | [Core APK, 6.60 MiB](https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Core-arm64-release.apk) includes nine starters and the same console engines. Use **Settings → Import Game Folder** to add your cartridges. |
-| A Windows PC, a monitor and a USB data cable | [Windows portable ZIP](https://github.com/SanTiwari07/RetroVault/releases/download/v0.3.0/RetroVault-v0.3.0-Windows.zip) includes the one-click launchers. Expand the USB walkthrough below. |
-
-<details>
-<summary><b>Play on a Windows monitor</b></summary>
-
-1. Extract the ZIP on a 64-bit Windows 10 or 11 PC.
-2. Enable **USB debugging** on the phone, connect the cable and approve the computer on the phone.
-3. Double-click **Setup.bat**. On a Xiaomi phone, approve **Install via USB** if prompted.
-4. Double-click **Play.bat**. Select a cartridge with the mouse or keyboard. Audio stays on the phone by default.
-
-| Action | Keys |
-| --- | --- |
-| Move | Arrow keys, or enable WASD in settings |
-| A / B | Z / X |
-| X / Y and L / R | A / S and Q / E |
-| Start / Select | Enter / Shift |
-| Quick save / load | F5 / F8 |
-| In-game HUD / mirror fullscreen | F11 / Left Alt + F |
-
-[USB troubleshooting](docs/TROUBLESHOOTING.md)
-
-</details>
-
-### Bring a second player
-
-1. Put the host and controller phone on the same Wi-Fi network or hotspot.
-2. Open **PhonePad** on the host. Scan its QR code with the other phone and enter the six-digit PIN in the browser.
-3. Choose a controller layout. Check that the player appears on the host, then launch a multiplayer game. PhonePad accepts up to four controllers. Each game determines how many can play.
-
-[View the pairing screen](screenshots/phone-phonepad.png)
-
-<details>
-<summary><b>Where are Mario, Contra and the 999-in-1 classics?</b></summary>
-
-The collections include 150 reference entries for finding childhood favorites. A card marked **AWAITING LEGAL IMPORT** needs your own legally obtained game file. Tap the card to select a folder on Android, or copy the file into `RetroVault-Library/Imports/` on Windows and run **ImportGames.bat**.
-
-[Browse the classics screen](screenshots/phone-classics.png) · [Game sourcing guide](docs/LEGAL.md)
-
-</details>
-
-## Set up with AI
-
-Open Claude Code, Codex, Cursor or another assistant with terminal access on your PC. Copy this prompt into a session where it can use your RetroVault folder.
+Copy this into a terminal-enabled assistant on your Windows PC.
 
 ```text
-Help me play my first RetroVault game on my Windows PC using my Android phone.
-Use the official SanTiwari07/RetroVault repository and v0.3.0 release.
+Set up RetroVault from https://github.com/SanTiwari07/RetroVault.
+I want my Android phone to run the games and my PC to display them.
 
-Ask whether I want the 250-game Complete edition or the smaller arm64 Core
-edition for my own ROMs. Check the phone's ABI and available storage.
-Verify the download against its matching release SHA-256 file.
-Preserve my installed games and saves when updating.
-
-Walk me through any USB approval that must happen on the phone. Run Setup.bat,
-then Play.bat. Help me launch one starter game, move, save and reload it.
-If I have a second phone, guide me through PhonePad pairing on my local Wi-Fi.
-Tell me which checks passed and where my games and backups are stored.
+Read the installation guide. Check the connected phone's ABI and storage.
+Help me choose Complete (250 games) or Core (arm64, nine starters).
+Verify the APK against its release checksum and preserve my saves.
+Run Setup.bat and Play.bat. Tell me when the phone needs my approval.
+Help me start one game, move, save, and load it. Report what you verified.
 ```
 
-## Explore the console
+</details>
 
-Select a screenshot to open the full-size capture.
+## Hand a friend Player 2
 
-| [![Android game shelf](screenshots/phone-home.png)](screenshots/phone-home.png) | [![NES game with touch controls](screenshots/phone-touchpad-nes.png)](screenshots/phone-touchpad-nes.png) |
+| On the host phone | On your friend's phone |
 | --- | --- |
-| **Home** · Resume a session or browse a console. | **Handheld** · Use the D-pad and action buttons together. |
-| [![PS1 gameplay](screenshots/phone-gameplay-ps1.png)](screenshots/phone-gameplay-ps1.png) | [![PhonePad pairing screen](screenshots/phone-phonepad.png)](screenshots/phone-phonepad.png) |
-| **PlayStation** · Open the HUD for save and load. | **PhonePad** · See connected players and round-trip latency. |
+| Open **PhonePad** and show the QR code. | Join the same Wi-Fi network or hotspot, scan the code, then enter the six-digit PIN. |
+| Look for the new player in the roster. Launch **Super Tilt Bro.** on the NES shelf for a duel. | Keep the browser open. The D-pad and buttons send input directly to the host over the local network. |
+
+PhonePad has four controller slots. The game determines the player count.
+
+[![The host's PhonePad pairing screen on the Redmi](screenshots/phone-phonepad.png)](screenshots/phone-phonepad.png)
+
+## Inside the vault
+
+| [![RetroVault cartridge library](screenshots/phone-library.png)](screenshots/phone-library.png) | [![PlayStation gameplay on the Redmi](screenshots/phone-gameplay-ps1.png)](screenshots/phone-gameplay-ps1.png) |
+| --- | --- |
+| **Browse the shelf.** Pick a platform, inspect a cartridge, or return to a recent game. | **Try Tetrade PSX.** The PlayStation starter is a competitive falling-block puzzle game. |
 
 <details>
-<summary><b>Which consoles and file types can I play?</b></summary>
+<summary><strong>Explore all 10 platforms, game counts and file formats</strong></summary>
 
 | Platform | Libretro Core | Starter Games | Verified Containers & Saves |
 |---|---|---|---|
@@ -138,42 +79,24 @@ Select a screenshot to open the full-size capture.
 | **SNES** | `snes9x2010` | 2 | `.sfc`, `.smc` (`state-v1`) |
 | **PlayStation 1** | `pcsx_rearmed` | 1 | `.pbp`, `.chd`, `.cue` (`state-v1`, `battery.sav`, `pcsx-card2.mcd`) |
 
-</details>
-
-<details>
-<summary><b>What was tested on the Redmi Note 10 Pro Max?</b></summary>
-
-On the Android 13 test phone, all **250 cartridges booted and rendered**. The artwork audit found a game-specific image for every title. A separate 60-second calibration measured **60.11 FPS**. The eight-minute soak test rotated through NES, SNES, Genesis and PS1 with zero crashes.
-
-Four simultaneous WebSocket clients measured **4.43 to 6.42 ms** average round-trip latency. Physical four-handset play and Bluetooth/OTG gamepads still need testing. The Redmi uses USB mirroring through Windows for monitor output and keeps audio on the phone.
-
-[Device test report](docs/TEST_REPORT.md) · [Compatibility matrix](docs/COMPATIBILITY_MATRIX.md)
+[Full game catalog](library/native-catalog.json) · [Artwork provenance](library/artwork-sources.json)
 
 </details>
 
-<details>
-<summary><b>What runs on the phone, and what runs on the PC?</b></summary>
+## Tested on a real phone
 
-```mermaid
-flowchart LR
-    Pad["PhonePad browser controller"] -->|Local Wi-Fi input| Phone["Android phone: LibretroDroid and game cores"]
-    ROM["Selected ROM folder"] -->|Verified staging cache| Phone
-    Phone -->|USB video via scrcpy| PC["Windows monitor"]
-    PC -->|Keyboard and mouse via USB| Phone
-```
+On a **Redmi Note 10 Pro Max running Android 13**, all 250 bundled cartridges booted and rendered. A separate eight-minute session switched between NES, SNES, Genesis and PlayStation with zero crashes. USB mirroring on this device keeps audio on the phone.
 
-[Architecture](docs/ARCHITECTURE.md) · [Installation guide](docs/INSTALLATION.md) · [User guide](docs/USER_GUIDE.md)
+The PhonePad test connected four simultaneous WebSocket clients and measured average round-trip times of **4.43 to 6.42 ms**. A session with four physical controller phones is still unverified. [Device test report](docs/TEST_REPORT.md) · [Compatibility matrix](docs/COMPATIBILITY_MATRIX.md)
 
-</details>
+## Behind the project
 
-## About the author
+I'm **Sanskar Tiwari**, a developer in India. I missed flipping through the menus on childhood 999-in-1 cartridges. RetroVault started with a simpler question: could the spare phone in my drawer give me that experience again? [GitHub](https://github.com/SanTiwari07) · [Personal site](https://santiwari07.qzz.io/)
 
-I'm **Sanskar Tiwari**, a developer in India. I built RetroVault because I wanted the feeling of browsing a childhood 999-in-1 cartridge again. The console I wanted to build was already in my drawer.
+**Have a different phone?** A [device profile](docs/COMMUNITY_PROFILES.md) helps the next person with that model decide what to try. To contribute a game, a fix or a controller layout, start with the [contributor guide](CONTRIBUTING.md). Developers can follow a cartridge from storage to the emulator in the [architecture guide](docs/ARCHITECTURE.md).
 
-[GitHub](https://github.com/SanTiwari07) · [Personal site](https://santiwari07.qzz.io/)
+[Windows tools (MIT)](LICENSE) · [Android host (GPL-3.0)](android/LICENSE) · [Game and dependency credits](THIRD_PARTY_NOTICES.md) · [Security](SECURITY.md)
 
-Tried RetroVault on a different phone? Share its device profile so the next person with that model can see what to expect. [Contribute a device profile](docs/COMMUNITY_PROFILES.md) · [Other ways to contribute](CONTRIBUTING.md)
+Cover game: [Nova the Squirrel by NovaSquirrel](https://github.com/NovaSquirrel/NovaTheSquirrel). Captured in RetroVault on Android.
 
-**Topics** · `retro-gaming` · `android` · `emulator` · `libretro` · `libretrodroid` · `scrcpy` · `nes` · `playstation` · `multiplayer` · `gamepad` · `offline-first` · `kotlin` · `python` · `open-source`
-
-The Windows tools use the MIT license. The native Android host uses GPL-3.0. Individual games, cores and artwork carry their own terms. [MIT license](LICENSE) · [Android license](android/LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Security and privacy](SECURITY.md)
+**Topics** · `retro-gaming` · `android` · `libretro` · `scrcpy` · `multiplayer` · `offline-first` · `kotlin` · `python`
